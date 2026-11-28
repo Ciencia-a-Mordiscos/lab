@@ -12,7 +12,7 @@ fecha: 2026-11-25
 categoria: tecnologia
 tags: [cemento, clinker, plasma, microondas, descarbonizacion, co2, economia-circular, electrificacion]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/I-VOglCPpPA"
 fuentes:
   - doi: "10.1038/s41586-026-11313-w"
     titulo: "Sustainable cement production via a liquid-phase pathway"
@@ -53,5 +53,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "composición Rietveld de 3 clínkeres y salidas estáticas del modelo de costos y CO₂ de los autores"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3215
+  corto_video: "https://youtube.com/shorts/I-VOglCPpPA"
