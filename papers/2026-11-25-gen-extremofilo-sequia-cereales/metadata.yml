@@ -11,7 +11,7 @@ fecha: 2026-11-25
 categoria: biologia
 tags: [agricultura, sequia, trigo, arroz, maiz, transgenicos, liquenes, cambio-climatico]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/1itgHJmvOa0"
 fuentes:
   - doi: "10.1038/s41586-026-11151-w"
     titulo: "An extremophile transgene improves drought resistance and yield in cereals"
@@ -52,5 +52,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "ensayos de campo: rendimiento por parcela y por planta, con y sin el gen, en dos riegos"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3216
+  corto_video: "https://youtube.com/shorts/1itgHJmvOa0"
