@@ -4,6 +4,11 @@ chapters:
 - file: categorias/ecologia
   title: "Ecología"
   sections:
+  - file: papers/2026-11-28-neumaticos-oscurecen-nieve-hielo/README
+    title: "Neumáticos sobre la nieve"
+    sections:
+    - file: papers/2026-11-28-neumaticos-oscurecen-nieve-hielo/notebook
+      title: Notebook
   - file: papers/2026-11-27-dioxido-azufre-brillo-nubes/README
     title: "SO₂ y brillo de nubes"
     sections:

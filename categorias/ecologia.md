@@ -1,5 +1,18 @@
 # Ecología
 
+## Neumáticos que oscurecen la nieve
+
+*Nature Climate Change* · Cada frenada deja polvo de neumático que puede viajar y caer sobre la nieve. Según el modelo
+climático de los autores (60 simulaciones), ese polvo aporta 0,015 W/m² de forzamiento sobre la
+nieve y el hielo, el 17,1 % del que causa el carbono negro (17,4 % en el paper). Solo lo iguala o
+supera en 33 de 5.783 celdas, casi todas entre 30 y 60°N. ⚠️ Son estimaciones de modelo, la
+fracción de polvo que llega al aire mueve el resultado de 0,001 a 0,031 W/m², y la nieve típica
+tiene mucho menos que la media (mediana 0,0007 ng/g frente a 1,22).
+
+[Ver notebook](../papers/2026-11-28-neumaticos-oscurecen-nieve-hielo/notebook) · [Leer más](../papers/2026-11-28-neumaticos-oscurecen-nieve-hielo/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-11-28-neumaticos-oscurecen-nieve-hielo/notebook.ipynb)
+
+---
+
 ## Volcanes que pintan rayas en las nubes
 
 *Nature Geoscience* · Cuatro volcanes en islas remotas y dos fuentes industriales dejan estelas de nube más

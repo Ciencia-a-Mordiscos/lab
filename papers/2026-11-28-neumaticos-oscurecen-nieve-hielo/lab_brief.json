@@ -1,0 +1,347 @@
+{
+  "version": "1.0",
+  "paper_id": 3237,
+  "doi": "10.1038/s41558-026-02800-z",
+  "paper_type": "computational",
+  "study_design": "observational",
+  "species": "n/a",
+  "verification_table": [
+    {
+      "claim": "Las partículas de neumático absorben luz con fuerza: entre 2,74 y 3,82 m²/g a 550 nm según el tamaño",
+      "supported": "yes",
+      "detail": "Cálculo del paper a partir del índice de refracción medido; coincide con el SI. Albedo de dispersión simple 0,27-0,45",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "effect_size": null,
+      "metric": "mac_550_por_modo_m2_g",
+      "supported_by_data": true
+    },
+    {
+      "claim": "Absorben cerca de la mitad de lo que absorbe el carbono negro por unidad de masa",
+      "supported": "partial",
+      "detail": "Cifra del paper; su valor de carbono negro está en el cuerpo con paywall. Con 7,5 m²/g de referencia: 0,44× (0,51× la distribución más fina)",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "effect_size": null,
+      "metric": null,
+      "supported_by_data": false
+    },
+    {
+      "claim": "El modelo estima una concentración media de 1,22 ng/g en nieve y hielo",
+      "supported": "yes",
+      "detail": "Media por área 1,216 ng/g; salida de modelo; media simple 0,637",
+      "certainty_tier": "T2",
+      "abstract_verb": "imply",
+      "effect_size": null,
+      "metric": "conc_media_ng_g",
+      "supported_by_data": true
+    },
+    {
+      "claim": "En el modelo, la nieve típica tiene mucho menos que la media",
+      "supported": "yes",
+      "detail": "Mediana por celda 0,0007 ng/g (IQR 0,00001-0,0087); 10 celdas = 70 % de la media; 6,2 % del área > 1 ng/g",
+      "certainty_tier": "T2",
+      "abstract_verb": "imply",
+      "effect_size": null,
+      "metric": "conc_mediana_ng_g",
+      "supported_by_data": true
+    },
+    {
+      "claim": "El modelo estima que el forzamiento del neumático es cerca del 17 % del que causa el carbono negro",
+      "supported": "yes",
+      "detail": "Ratio de medias por área 17,1 % (paper 17,4 %); 0,0147 W/m² vs 0,015",
+      "certainty_tier": "T2",
+      "abstract_verb": "imply",
+      "effect_size": null,
+      "metric": "ratio_rf_pct",
+      "supported_by_data": true
+    },
+    {
+      "claim": "El modelo estima que el albedo baja un 0,16 % y que la nieve se derrite 0,19 mm de agua equivalente más por día",
+      "supported": "yes",
+      "detail": "Medias por área 0,163 % y 0,192 mm/día",
+      "certainty_tier": "T2",
+      "abstract_verb": "imply",
+      "effect_size": null,
+      "metric": "albedo_red_media_pct",
+      "supported_by_data": true
+    },
+    {
+      "claim": "En el modelo, el neumático iguala o supera al carbono negro solo en zonas puntuales",
+      "supported": "yes",
+      "detail": "33 de 5.783 celdas (1,15 % del área), 30 entre 30 y 60°N; ninguna banda pasa del 21,0 %",
+      "certainty_tier": "T2",
+      "abstract_verb": "rivals or locally exceeds",
+      "effect_size": null,
+      "metric": "rf_celdas_ratio_ge_100",
+      "supported_by_data": true
+    },
+    {
+      "claim": "En los mapas del modelo, más partículas en una celda no implican más forzamiento en esa celda",
+      "supported": "partial",
+      "detail": "Sur de 60°S: 0,00011 ng/g y 0,0122 W/m²; Spearman ρ = 0,37 por celda (n = 5.753); dentro del sur de 60°S 0,41 (n = 2.192), fuera −0,10 (n = 3.561); causa no verificable sin métodos",
+      "certainty_tier": "T2",
+      "abstract_verb": "imply",
+      "effect_size": null,
+      "metric": "spearman_celda_conc_vs_rf",
+      "supported_by_data": true
+    },
+    {
+      "claim": "De las dos dudas que la tabla del paper desglosa en forzamiento (generación y fracción en el aire), la que más pesa es la fracción del polvo que llega al aire",
+      "supported": "yes",
+      "detail": "Forzamiento 0,001-0,031 W/m² (1-30 % en el aire) frente a 0,011-0,019 al variar la generación (Extended Data Table 1)",
+      "certainty_tier": "T2",
+      "abstract_verb": "imply",
+      "effect_size": null,
+      "metric": "esc_rf_rango_fraccion_aerea_w_m2",
+      "supported_by_data": false
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 4.88,
+      "unit": "millones de toneladas al año",
+      "metric": "gen_total_mt",
+      "context": "generación mundial estimada de polvo de neumático",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "4.88 ± 1.39 Mt/año (SI)",
+        "our_calculation": "4,882",
+        "discrepancy_pct": 0.0,
+        "reason": "suma de 180 países"
+      }
+    },
+    {
+      "value": 43.8,
+      "unit": "por ciento",
+      "metric": "gen_top3_pct",
+      "context": "Estados Unidos + China + India sobre la generación mundial, calculado del Source Data: (1,139 + 0,747 + 0,250) / 4,882 Mt = 43,8 %; el SI dice «más del 44 %» y el notebook declara la discrepancia",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": ">44 % (SI)",
+        "our_calculation": "43,8 %",
+        "discrepancy_pct": 0.5,
+        "reason": "con los datos por país del Source Data la suma no llega al 44 %; se usa 43,8 % y se declara la diferencia"
+      }
+    },
+    {
+      "value": 0.015,
+      "unit": "W/m²",
+      "metric": "rf_media_w_m2",
+      "context": "forzamiento radiativo medio sobre nieve y hielo (modelo)",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "0.015",
+        "our_calculation": "0,0147",
+        "discrepancy_pct": 2.0,
+        "reason": "media por área cos(lat)"
+      }
+    },
+    {
+      "value": 0.16,
+      "unit": "por ciento",
+      "metric": "albedo_red_media_pct",
+      "context": "reducción media del albedo (modelo)",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "0.16",
+        "our_calculation": "0,163",
+        "discrepancy_pct": 1.8,
+        "reason": "redondeo"
+      }
+    },
+    {
+      "value": 0.19,
+      "unit": "mm de agua equivalente por día",
+      "metric": "melt_media_mm_dia",
+      "context": "derretimiento extra medio (modelo)",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "0.19",
+        "our_calculation": "0,192",
+        "discrepancy_pct": 1.0,
+        "reason": "redondeo"
+      }
+    },
+    {
+      "value": 17.1,
+      "unit": "por ciento",
+      "metric": "ratio_rf_pct",
+      "context": "forzamiento del neumático frente al del carbono negro (ratio de medias por área)",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "17.4",
+        "our_calculation": "17,1",
+        "discrepancy_pct": 1.8,
+        "reason": "BC reconstruido por celda = TWP/(ratio/100)"
+      }
+    },
+    {
+      "value": 21.0,
+      "unit": "por ciento",
+      "metric": "ratio_rf_pct_por_banda",
+      "context": "cociente neumático/carbono negro entre 30 y 60°N, calculado por nosotros como ratio de medias por área en la banda (el paper no da la cifra)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 33,
+      "unit": "celdas",
+      "metric": "rf_celdas_ratio_ge_100",
+      "context": "celdas donde el forzamiento del neumático iguala o supera al del carbono negro (1,15 % del área)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.031,
+      "unit": "W/m²",
+      "metric": "esc_rf_rango_fraccion_aerea_w_m2",
+      "context": "forzamiento con 1 % vs 30 % del polvo en el aire (0,001 a 0,031)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.019,
+      "unit": "W/m²",
+      "metric": "esc_rf_rango_generacion_w_m2",
+      "context": "forzamiento al variar la generación del 100 al 180 % (0,011 a 0,019)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 3.82,
+      "unit": "m²/g",
+      "metric": "mac_550_por_modo_m2_g",
+      "context": "absorción por masa a 550 nm, de 2,74 (distribución gruesa) a 3,82 (fina)",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "3.82/3.54/3.19/2.74 (SI)",
+        "our_calculation": "3,82/3,54/3,19/2,74",
+        "discrepancy_pct": 0.0,
+        "reason": "interpolación lineal 545-555 nm"
+      }
+    },
+    {
+      "value": 0.44,
+      "unit": "veces",
+      "metric": "mac_ratio_vs_bc_7p5",
+      "context": "cociente nuestro: 3,32 / 7,5 (media de las 4 distribuciones entre el carbono negro de Bond y Bergstrom 2006); no es el valor de carbono negro del paper",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.22,
+      "unit": "ng/g",
+      "metric": "conc_media_ng_g",
+      "context": "concentración media en nieve y hielo (modelo, media por área)",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "1.22",
+        "our_calculation": "1,216",
+        "discrepancy_pct": 0.3,
+        "reason": "media por área cos(lat); la simple da 0,637"
+      }
+    },
+    {
+      "value": 0.0007,
+      "unit": "ng/g",
+      "metric": "conc_mediana_ng_g",
+      "context": "mediana por celda de la concentración",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 70,
+      "unit": "por ciento",
+      "metric": "conc_frac_media_top10_celdas",
+      "context": "aporte de las 10 celdas más cargadas (concentración × área) al total",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 6.2,
+      "unit": "por ciento",
+      "metric": "conc_pct_area_ge_1ng",
+      "context": "área con nieve o hielo por encima de 1 ng/g",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.0122,
+      "unit": "W/m²",
+      "metric": "antartida",
+      "context": "al sur de 60°S: 0,00011 ng/g de concentración media y 0,0122 W/m² de forzamiento",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.37,
+      "unit": "rho de Spearman",
+      "metric": "spearman_celda_conc_vs_rf",
+      "context": "concentración vs forzamiento por celda (n = 5.753); dentro del sur de 60°S ρ = 0,41 (n = 2.192), fuera ρ = −0,10 (n = 3.561)",
+      "source": "fact_sheet",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "show",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa — SOLO para la absorción óptica medida ('absorben luz con fuerza')"
+    },
+    {
+      "abstract_verb": "implies (imply)",
+      "tier": "T2",
+      "cam_attenuator": "'el modelo estima' / 'según las simulaciones' — NO 'confirma'"
+    },
+    {
+      "abstract_verb": "produces",
+      "tier": "T1-dentro-del-modelo",
+      "cam_attenuator": "'en el modelo, este oscurecimiento produce' — heredar el T2 de 'implies'"
+    },
+    {
+      "abstract_verb": "rivals or locally exceeds",
+      "tier": "T2",
+      "cam_attenuator": "'en algunas zonas de latitudes medias y altas iguala o supera localmente'"
+    },
+    {
+      "abstract_verb": "highlighting ... important contributor",
+      "tier": "T2 meta-claim",
+      "cam_attenuator": "'los autores lo señalan como un contribuyente importante' — NO 'un gran culpable' ni 'la nueva amenaza'"
+    },
+    {
+      "abstract_verb": "can enter / undergo",
+      "tier": "T3",
+      "cam_attenuator": "'pueden llegar a la atmósfera y viajar lejos' (capacidad, no medición de transporte)"
+    }
+  ],
+  "narrative_hooks": [
+    "Según las estimaciones del paper, el mundo genera unos 4,88 millones de toneladas de polvo de neumático al año, y parte puede acabar sobre la nieve.",
+    "En el modelo, ese polvo aporta el 17 % del forzamiento del carbono negro sobre nieve y hielo; solo lo iguala o supera en el 1,15 % del área.",
+    "La media engaña: 1,22 ng/g de media, pero la mediana por celda es 0,0007 ng/g y 10 celdas suman el 70 % de la media."
+  ],
+  "limitations": [
+    "Todas las cifras globales son salidas de un solo modelo (CESM2) sobre 60 simulaciones; el ± es dispersión entre escenarios, no error de medición.",
+    "La absorción por masa es un cálculo del paper a partir del índice de refracción medido en 12 muestras de 6 fabricantes.",
+    "Paywall: métodos inaccesibles; unidades de los mapas inferidas de leyendas y paneles; el valor de carbono negro del «la mitad» no es verificable.",
+    "La fracción del polvo que llega al aire mueve el forzamiento de 0,001 a 0,031 W/m².",
+    "No hay mediciones de partículas de neumático en nieve real en estos datos.",
+    "Varias cifras recalculadas no casan exacto con el paper: 17,1 % frente a 17,4 % (forzamiento relativo), 13,0 % frente a 13,5 % (concentración relativa), 0,0147 frente a 0,015 W/m², SSA 0,27 frente a ~0,26 y 43,8 % frente a «más del 44 %» del SI (peso de EE. UU., China e India)."
+  ],
+  "suggested_word_range": {
+    "min": 220,
+    "max": 270,
+    "reason": "7 claims yes, 18 números clave"
+  },
+  "notebook_slug": "2026-11-28-neumaticos-oscurecen-nieve-hielo",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-11-28-neumaticos-oscurecen-nieve-hielo/notebook.html",
+  "generated_at": "2026-11-29T16:10:56+00:00"
+}

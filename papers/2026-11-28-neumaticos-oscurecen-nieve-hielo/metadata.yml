@@ -1,0 +1,44 @@
+titulo: "Neumáticos que oscurecen la nieve"
+titulo_corto: "Neumáticos sobre la nieve"
+card_descripcion: |
+  Cada frenada deja polvo de neumático que puede viajar y caer sobre la nieve. Según el modelo
+  climático de los autores (60 simulaciones), ese polvo aporta 0,015 W/m² de forzamiento sobre la
+  nieve y el hielo, el 17,1 % del que causa el carbono negro (17,4 % en el paper). Solo lo iguala o
+  supera en 33 de 5.783 celdas, casi todas entre 30 y 60°N. ⚠️ Son estimaciones de modelo, la
+  fracción de polvo que llega al aire mueve el resultado de 0,001 a 0,031 W/m², y la nieve típica
+  tiene mucho menos que la media (mediana 0,0007 ng/g frente a 1,22).
+fecha: 2026-11-28
+categoria: ecologia
+tags: [criosfera, microplasticos, contaminacion, nieve, modelos-climaticos, carbono-negro]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1038/s41558-026-02800-z"
+    titulo: "Tyre wear particles as important contributors to cryosphere darkening"
+    journal: Nature Climate Change
+    autores: "Liu et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "mapas_criosfera.csv"
+    descripcion: "Rejilla CESM2 de concentración, albedo, forzamiento y derretimiento del polvo de neumático y su cociente frente al carbono negro, media del ensemble"
+    fuente: "Source Data Figs. 2 y 3 (Zenodo 10.5281/zenodo.23299235)"
+  - nombre: "escenarios_ensemble.csv"
+    descripcion: "7 escenarios de sensibilidad a la generación y a la fracción que llega al aire, media ± DE"
+    fuente: "Extended Data Table 1 (Zenodo 10.5281/zenodo.23299235)"
+  - nombre: "propiedades_opticas_por_tamano.csv"
+    descripcion: "Absorción por masa y albedo de dispersión simple de 205 a 1.005 nm en 4 modos de tamaño"
+    fuente: "Source Data Extended Data Fig. 2 (Zenodo 10.5281/zenodo.23299235)"
+  - nombre: "generacion_por_pais.csv"
+    descripcion: "Generación anual de polvo de neumático en 180 países (Mt/año)"
+    fuente: "Source Data Extended Data Fig. 3 (Zenodo 10.5281/zenodo.23299235)"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "mapas_criosfera.csv (salidas promediadas de CESM2, sin la dinámica de transporte y depósito que las produce)"
+  falta: null
+  corto_id: null
+  corto_video: null

@@ -1,0 +1,8 @@
+grupo,escenario,escalado_generacion_pct,fraccion_aerotransportada_pct,deposito_pg_m2_s,deposito_pg_m2_s_sd,twp_nieve_ng_g,twp_nieve_ng_g_sd,reduccion_albedo_pct,reduccion_albedo_pct_sd,rf_w_m2,rf_w_m2_sd,derretimiento_mm_we_dia,derretimiento_mm_we_dia_sd
+Source-strength sensitivity,Baseline generation case,100,1–30,17.94,15.55,0.89,0.63,0.12,0.08,0.011,0.008,0.14,0.09
+Source-strength sensitivity,Moderately higher generation case,140,1–30,23.81,19.94,1.22,0.87,0.16,0.12,0.015,0.011,0.19,0.13
+Source-strength sensitivity,High generation case,180,1–30,30.09,25.66,1.54,1.08,0.21,0.15,0.019,0.014,0.25,0.16
+Airborne-fraction sensitivity,Low airborne case,100–180,1,4.18,2.24,0.12,0.04,0.02,0.01,0.001,0.001,0.02,0.01
+Airborne-fraction sensitivity,Reference airborne case,100–180,10,20.16,10.07,1.12,0.33,0.14,0.05,0.013,0.004,0.2,0.07
+Airborne-fraction sensitivity,High airborne case,100–180,30,49.1,21.72,2.48,0.59,0.33,0.09,0.031,0.008,0.35,0.1
+Expanded ensemble estimate,Full ensemble,100–180,1–30,23.95,21.05,1.22,0.91,0.16,0.12,0.015,0.012,0.19,0.14
