@@ -1,0 +1,52 @@
+titulo: "La caída de agua de 2023–2024: ¿cuánta agua dejaron de llevar los ríos del mundo?"
+titulo_corto: "Caída abrupta del agua 2023–2024"
+card_descripcion: |
+  En 2023 los ríos del planeta llevaron 2.356 km³ menos que la media de 1991–2020, el año más bajo
+  desde 1991; la media de 2023–2024 (−2.038 km³/año, −5,72 %) no la alcanza ninguna de las 496 parejas
+  de años previas, y quitando la tendencia queda 2.057 km³/año por debajo de lo esperado (paper: −2.061).
+  Sudamérica pone el 72,6 % de la caída del caudal con la fórmula de la Fig. S4C (paper: 70,4 ± 4,2 %), y su balance hídrico apunta a
+  la lluvia (82,5 %). En 2023–2024, lagos y embalses perdieron en promedio un 9,5 % de su volumen activo, pero ahí manda
+  Norteamérica. ⚠️ Los caudales son reconstrucción de un ensemble de modelos, no mediciones.
+  ⚠️ Las cuencas húmedas suman −1.965 km³/año, el 96,4 % de la caída neta (1.965 ÷ 2.038), pero cuenca a cuenca no caen más que las
+  áridas (p = 0,48); el mecanismo El Niño + Atlántico es del paper, no se reproduce aquí.
+fecha: 2026-11-27
+categoria: ecologia
+tags: [hidrologia, rios, caudal, sequia, lagos, embalses, el-nino, sudamerica, cambio-climatico]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1126/science.aei2575"
+    titulo: "Abrupt surface water decline during 2023–2024 record warming"
+    journal: Science
+    autores: "Zhang et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "serie_global_anual.csv"
+    descripcion: "Caudal, precipitación, temperatura y volumen activo de lagos y embalses, suma de las cuencas, 1991–2025 (35 años)"
+    fuente: "Zenodo 10.5281/zenodo.24117426 (agregado de 986 CSV por cuenca)"
+  - nombre: "serie_continental_anual.csv"
+    descripcion: "Caudal, precipitación y volumen activo por continente y año, 1991–2025 (210 filas)"
+    fuente: "Zenodo 10.5281/zenodo.24117426 (agregado)"
+  - nombre: "anomalias_por_cuenca.csv"
+    descripcion: "Anomalía 2023–2024 de caudal y volumen activo de 986 cuencas HydroSHEDS nivel 4, con índice de aridez"
+    fuente: "Zenodo 10.5281/zenodo.24117426 (agregado)"
+  - nombre: "atribucion_continentes_1991.csv"
+    descripcion: "Balance hídrico de los autores por continente (lluvia, evaporación, agua guardada), referencia 1991–2020"
+    fuente: "Zenodo 10.5281/zenodo.24117426"
+  - nombre: "atribucion_continentes_2003.csv"
+    descripcion: "El mismo balance con referencia 2003–2020 (sensibilidad)"
+    fuente: "Zenodo 10.5281/zenodo.24117426"
+  - nombre: "atribucion_cuencas_l3.csv"
+    descripcion: "Balance hídrico y factor dominante de 193 cuencas HydroSHEDS nivel 3"
+    fuente: "Zenodo 10.5281/zenodo.24117426"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "series anuales reconstruidas de caudal y volumen activo por cuenca, continente y global (1991–2025) y el balance hídrico de los autores"
+  falta: null
+  corto_id: null
+  corto_video: null

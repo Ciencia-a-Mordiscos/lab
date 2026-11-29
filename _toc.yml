@@ -9,6 +9,11 @@ chapters:
     sections:
     - file: papers/2026-11-27-dioxido-azufre-brillo-nubes/notebook
       title: Notebook
+  - file: papers/2026-11-27-caida-abrupta-agua-superficial-2023-2024/README
+    title: "Caída abrupta del agua 2023–2024"
+    sections:
+    - file: papers/2026-11-27-caida-abrupta-agua-superficial-2023-2024/notebook
+      title: Notebook
   - file: papers/2026-10-21-amazonia-emisiones-carbono-incendios-sequia/README
     title: "Amazonía, fuego y sequía"
     sections:

@@ -1,0 +1,396 @@
+{
+  "version": "1.0",
+  "paper_id": 3229,
+  "doi": "10.1126/science.aei2575",
+  "paper_type": "observational",
+  "study_design": "observational",
+  "species": "n/a",
+  "verification_table": [
+    {
+      "claim": "En 2023–2024 el caudal de los ríos del mundo cayó a su nivel más bajo desde 1991",
+      "supported": "yes",
+      "detail": "2023 es el año más bajo de 1991–2025 (−2.356 km³); 2024 es el tercero (−1.721 km³) y la media de ambos (−2.038 km³/año) es más baja que la de cualquier pareja de años de 1991–2022 (la peor: −1.728). No es la pareja más baja si se mezcla 2023 con 2005 (−2.111)",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "metric": "rank_caudal_2023",
+      "supported_by_data": true,
+      "effect_size": null
+    },
+    {
+      "claim": "La caída de 2023–2024 se sale de la variación normal de 1991–2022",
+      "supported": "yes",
+      "detail": "Pulso sobre la tendencia: −2.057 km³/año (paper: −2.061), p = 0,0015; 0 de 496 parejas de años previas llegan tan bajo. Solo 35 años de serie",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "metric": "pares_pre_le_obs",
+      "supported_by_data": true,
+      "effect_size": null
+    },
+    {
+      "claim": "Sudamérica explica el 70,4 ± 4,2 % de la caída del caudal",
+      "supported": "partial",
+      "detail": "Nuestro cálculo con la fórmula de la Fig. S4C da 72,6 % para la media 2023–2024, dentro del margen; con solo 2023, como en esa figura, da 55,8 %, y contada como parte de la caída neta sería el 98,7 %. No podemos confirmar qué fórmula ni qué periodo usa el resumen. La asignación de cuencas a continentes es nuestra (primer dígito del código HydroSHEDS)",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "metric": "sa_cuota_abs_pct",
+      "supported_by_data": true,
+      "effect_size": null
+    },
+    {
+      "claim": "Lagos y embalses también perdieron agua en 2023–2024",
+      "supported": "yes",
+      "detail": "Volumen activo −9,5 % (−642 km³); 2023 y 2024 son los dos peores años. Pero aquí domina Norteamérica (−631 km³), no Sudamérica, y en 2025 seguía en −8,15 %",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "metric": "anom_almacen_2023_24_km3",
+      "supported_by_data": true,
+      "effect_size": null
+    },
+    {
+      "claim": "Según el balance de los autores, la falta de lluvia es lo que más pesa en la caída del caudal de Sudamérica",
+      "supported": "yes",
+      "detail": "Balance hídrico de los autores: lluvia 82,5 ± 6,6 %, agua guardada 15,2 %, evaporación 2,3 %. Lo leemos de sus CSV, no lo recalculamos",
+      "certainty_tier": "T2",
+      "abstract_verb": "driven by",
+      "metric": "attr_sa_cuotas_pct",
+      "supported_by_data": true,
+      "effect_size": null
+    },
+    {
+      "claim": "El calor extremo puede provocar pérdidas bruscas de agua incluso en regiones húmedas",
+      "supported": "partial",
+      "detail": "Las cuencas húmedas suman −1.965 km³/año, el 96,4 % de la caída neta (1.965 ÷ 2.038), pero la anomalía típica por cuenca no difiere de las áridas (p = 0,48; δ de Cliff = 0,03): la caída la concentran las cuencas húmedas de Sudamérica (el 89,7 % de lo que pierden las húmedas; sin ellas, −1,08 %). Que el calor sea la causa es la lectura del paper; nuestros datos no lo prueban",
+      "certainty_tier": "T3",
+      "abstract_verb": "can induce",
+      "metric": "humedo_agg_pct",
+      "supported_by_data": true,
+      "effect_size": {
+        "measure": "cliff_delta",
+        "value": 0.027,
+        "interpretation": "despreciable"
+      }
+    },
+    {
+      "claim": "Los autores atribuyen la caída a El Niño coincidiendo con un Atlántico Norte tropical más cálido",
+      "supported": "partial",
+      "detail": "No verificable con estos datos: según los autores, ambos frenaron la subida de aire húmedo y agravaron la sequía. Es su análisis de la atmósfera, que el notebook no reproduce",
+      "certainty_tier": "T2",
+      "abstract_verb": "triggered",
+      "metric": null,
+      "supported_by_data": false,
+      "effect_size": null
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": -2355.6,
+      "unit": "km³",
+      "metric": "anom_caudal_2023_km3",
+      "context": "2023: −2.356 km³ (−6,61 %) frente a la media 1991–2020; el año de menos caudal de 1991–2025",
+      "notebook_text": "2023 es el peor año de la serie, con −2.356 km³ (−6,61 %)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": -1720.9,
+      "unit": "km³",
+      "metric": "anom_caudal_2024_km3",
+      "context": "2024: −1.721 km³, el tercero más bajo de 35 (2005 queda segundo)",
+      "notebook_text": "2024 se queda en −1.721 km³, el tercero más bajo",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": -2038.3,
+      "unit": "km³/año",
+      "metric": "anom_caudal_2023_24_km3",
+      "context": "media 2023–2024: −2.038 km³/año, −5,72 % del caudal medio 1991–2020 (35.645 km³/año)",
+      "notebook_text": "Promediados, los dos años dan −2.038 km³/año, un 5,72 % menos que la media",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 353.6,
+      "unit": "km³",
+      "metric": "anom_caudal_2025_km3",
+      "context": "2025: +353,6 km³, un 0,99 % por encima de la media 1991–2020",
+      "notebook_text": "en 2025 el caudal ya estaba un 0,99 % por encima de la media",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 792,
+      "unit": "km³",
+      "metric": "caudal_sd_2023_2024_km3",
+      "context": "desviación estándar entre los cinco modelos de aprendizaje automático: 792 km³ en 2023 y 774 km³ en 2024 (columna caudal_sd_km3; cálculo: raíz de la suma de las varianzas de las 986 cuencas)",
+      "notebook_text": "Su desviación fue de 792 km³ en 2023 y 774 km³ en 2024",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": -2012.1,
+      "unit": "km³/año",
+      "metric": "continentes_anom_caudal_km3",
+      "context": "Sudamérica 2023–2024: −2.012 km³/año, −17,8 % de su caudal medio",
+      "notebook_text": "Sudamérica perdió 2.012 km³/año, un 17,8 % de su caudal medio",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 72.6,
+      "unit": "por ciento",
+      "metric": "sa_cuota_abs_pct",
+      "context": "cuota de Sudamérica con la fórmula de la Fig. S4C: 72,6 % = 2.012,1 ÷ Σ|ΔQᵢ| de los seis continentes (2.012,1 + 249,3 + 106,6 + 37,5 + 108,3 + 258,9 = 2.772,7 km³/año); como parte de la caída neta sería 98,7 % (2.012,1 ÷ 2.038,3); con 2023 solo, como en la Fig. S4C, la misma fórmula da 55,8 % (2024 solo: 66,6 %)",
+      "notebook_text": "se lleva el 72,6 % de la suma de anomalías de los seis continentes en valor absoluto",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "70,4 ± 4,2 %",
+        "our_calculation": "72,6 %",
+        "discrepancy_pct": 3.1,
+        "reason": "continentes asignados por el primer dígito del HYBAS_ID, no por geometría; no se puede confirmar qué fórmula usa el abstract (paywall)"
+      }
+    },
+    {
+      "value": 70.4,
+      "unit": "por ciento",
+      "metric": "sa_cuota_paper",
+      "context": "el abstract da 70,4 ± 4,2 % para Sudamérica",
+      "notebook_text": "El paper da 70,4 ± 4,2 %",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 75.2,
+      "unit": "por ciento",
+      "metric": "sa_cuencas_neg",
+      "context": "91 de 121 cuencas sudamericanas bajan = 75,2 %; en el mundo 544 de 986 = 55,2 %",
+      "notebook_text": "el 75,2 % de las cuencas sudamericanas bajaron, frente al 55,2 % en el mundo",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": -9.5,
+      "unit": "por ciento",
+      "metric": "anom_almacen_2023_24_pct",
+      "context": "volumen activo de lagos y embalses, media 2023–2024: −642,4 km³ ÷ 6.760,7 km³ (media 1991–2020) = −9,5 %",
+      "notebook_text": "lagos y embalses guardaron en promedio un 9,5 % menos de su volumen activo",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": -9.91,
+      "unit": "por ciento",
+      "metric": "rank_almacen",
+      "context": "volumen activo: 2023 −9,91 % y 2024 −9,09 %, los dos peores años de 1991–2025",
+      "notebook_text": "2023 (−9,91 %) y 2024 (−9,09 %) son los dos peores años de la serie",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": -8.15,
+      "unit": "por ciento",
+      "metric": "anom_almacen_2025_km3",
+      "context": "volumen activo 2025: −551,0 km³, −8,15 %",
+      "notebook_text": "en 2025 el volumen seguía en −8,15 %",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": -631.3,
+      "unit": "km³",
+      "metric": "continentes_anom_almacen_km3",
+      "context": "volumen activo 2023–2024 por continente: Norteamérica −631 de los −642 km³ netos (suma de los seis continentes)",
+      "notebook_text": "Norteamérica pone −631 de los −642 km³ netos que se perdieron",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 82.5,
+      "unit": "por ciento",
+      "metric": "attr_sa_cuotas_pct",
+      "context": "balance hídrico de los autores (CSV de Zenodo), Sudamérica: lluvia 82,5 ± 6,6 %, agua guardada 15,2 %, evaporación 2,3 %",
+      "notebook_text": "en Sudamérica, la falta de precipitación pesa un 82,5 % en la anomalía del caudal",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 127,
+      "unit": "cuencas",
+      "metric": "attr_dominante",
+      "context": "factor dominante en 127 de las 193 cuencas nivel 3 es la lluvia (48 evaporación, 18 agua guardada)",
+      "notebook_text": "la lluvia es el factor dominante en 127 de las 193 grandes cuencas que analizaron",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": -1965.2,
+      "unit": "km³/año",
+      "metric": "humedo_anom_km3",
+      "context": "cuencas húmedas: −1.965 km³/año (−1.965,2) = suma de anom_caudal_km3 de las 377 cuencas con índice de aridez ≥ 0,65 en anomalias_por_cuenca.csv (las 609 áridas suman −73,0)",
+      "notebook_text": "Sumadas, las 377 cuencas húmedas pierden 1.965 km³/año",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 96.4,
+      "unit": "por ciento",
+      "metric": "humedo_cuota_anom_global_pct",
+      "context": "cifra derivada: 96,4 % = 1.965,2 ÷ 2.038,3 (suma de las húmedas ÷ caída neta de las 986 cuencas)",
+      "notebook_text": "Dividido entre la caída neta de las 986 cuencas (2.038 km³/año), es el 96,4 % de la caída neta",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": -6.71,
+      "unit": "por ciento",
+      "metric": "humedo_agg_pct",
+      "context": "en conjunto, húmedas −6,71 % de su caudal (−1.965,2 ÷ 29.272) y áridas −1,15 %",
+      "notebook_text": "en conjunto perdieron un 6,71 % de su caudal, frente al 1,15 % de las áridas",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": -1.08,
+      "unit": "por ciento",
+      "metric": "humedo_sin_SA_agg_pct",
+      "context": "húmedas sin Sudamérica: −201,7 km³, −1,08 %; cifra derivada: las húmedas de Sudamérica ponen el 89,7 % de la caída de las húmedas = (1.965,2 − 201,7) ÷ 1.965,2",
+      "notebook_text": "sin ellas, las húmedas pierden 201,7 km³, un 1,08 %",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": -1.69,
+      "unit": "por ciento",
+      "metric": "humedo_mediana_pct",
+      "context": "mediana de la anomalía por cuenca: −1,69 % en las 377 húmedas y −2,71 % en las 609 áridas",
+      "notebook_text": "la mediana es −1,69 % en las 377 húmedas y −2,71 % en las 609 áridas",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.48,
+      "unit": "p",
+      "metric": "humedo_vs_arido_mwu_p",
+      "context": "Mann-Whitney húmedas vs áridas: p = 0,48 (0,476); δ de Cliff = 0,03 (0,027)",
+      "notebook_text": "prueba de Mann-Whitney, p = 0,48; δ de Cliff = 0,03",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0,
+      "unit": "parejas",
+      "metric": "pares_pre_le_obs",
+      "context": "0 de 496 parejas de años de 1991–2022 llegan a −2.038; la peor se queda en −1.728 km³/año",
+      "notebook_text": "Ninguna de las 496 parejas de años entre 1991 y 2022 llega tan abajo: la peor se queda en −1.728 km³/año",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "Pboot < 0.001",
+        "our_calculation": "0 de 496 (y 0 de 20.000 sorteos)",
+        "discrepancy_pct": 0,
+        "reason": "enumeración exacta de las parejas"
+      }
+    },
+    {
+      "value": -2057.3,
+      "unit": "km³/año",
+      "metric": "co_gamma_km3",
+      "context": "pulso 2023–2024 sobre la tendencia (Cochrane–Orcutt): −2.057 km³/año, p = 0,0015, ρ = 0,63 (paper: −2.061, P = 0,002)",
+      "notebook_text": "el par 2023–2024 queda 2.057 km³/año por debajo de lo esperado",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "2.061 km³/año, P = 0,002",
+        "our_calculation": "2.057,3 km³/año, p = 0,0015",
+        "discrepancy_pct": 0.2,
+        "reason": "mismo modelo AR(1); diferencia de redondeo en la serie"
+      }
+    },
+    {
+      "value": -2111.2,
+      "unit": "km³/año",
+      "metric": "pares_todos_top3",
+      "context": "mezclando cualquier pareja de 1991–2025: 2005+2023 = −2.111, por debajo de 2023+2024 = −2.038",
+      "notebook_text": "si mezclamos 2023 con 2005 la pareja baja aún más (−2.111)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 150,
+      "unit": "cuencas",
+      "metric": "n_cuencas_aforadas_paper",
+      "context": "150 cuencas aforadas que cubren el 34,2 % de la tierra emergida (material suplementario)",
+      "notebook_text": "150 cuencas aforadas, que cubren el 34,2 % de la tierra emergida",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 1221441,
+      "unit": "cuerpos de agua",
+      "metric": "n_cuerpos_agua_paper",
+      "context": "1.221.441 cuerpos de agua (1.218.772 lagos y 2.669 embalses), material suplementario",
+      "notebook_text": "estimaron el volumen de 1.221.441 cuerpos de agua",
+      "source": "paper",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "show",
+      "tier": "T1",
+      "cam_attenuator": "«los datos muestran» — diseño observacional: solo asociación/diferencia, sin verbos causales"
+    },
+    {
+      "abstract_verb": "reveal",
+      "tier": "T1",
+      "cam_attenuator": "«los resultados muestran» para el descenso; la frase entera lleva «can» (T3)"
+    },
+    {
+      "abstract_verb": "can induce",
+      "tier": "T3",
+      "cam_attenuator": "«el calor extremo puede provocar» — NO «provoca»"
+    },
+    {
+      "abstract_verb": "driven by",
+      "tier": "T2",
+      "cam_attenuator": "«los autores lo atribuyen a» el forzamiento combinado océano–atmósfera — atribución diagnóstica, no experimento"
+    },
+    {
+      "abstract_verb": "triggered",
+      "tier": "T2",
+      "cam_attenuator": "«según el análisis de los autores, El Niño y el calentamiento del Atlántico Norte tropical desencadenaron» — el notebook no lo recalcula"
+    },
+    {
+      "abstract_verb": "underscoring",
+      "tier": "T2",
+      "cam_attenuator": "meta-claim de los autores: «los autores lo ven como una vulnerabilidad» — no escalar a «crisis»"
+    },
+    {
+      "abstract_verb": "is uncertain",
+      "tier": "T3",
+      "cam_attenuator": "marco de partida: «no estaba claro cómo»"
+    }
+  ],
+  "narrative_hooks": [
+    "En 2023 los ríos del planeta llevaron 2.356 km³ menos de agua que en un año promedio de 1991–2020: el año más bajo de 35.",
+    "Ninguna de las 496 parejas de años entre 1991 y 2022 llega tan abajo como 2023–2024.",
+    "Los ríos se recuperaron en 2025; lagos y embalses todavía no (−8,15 %).",
+    "Sudamérica pone la caída del caudal; Norteamérica, la de lagos y embalses."
+  ],
+  "limitations": [
+    "los caudales de 1991–2025 no son medidos, son la reconstrucción de un conjunto de modelos (ensemble) entrenado con 150 cuencas aforadas; el resto del planeta está extrapolado.",
+    "La desviación entre modelos (unos 790 km³ en 2023 y 2024) suma la de cada cuenca como si fueran independientes y probablemente subestima la incertidumbre.",
+    "El volumen de lagos y embalses es activo (por encima del mínimo observado), no total, y solo cubre 916 de las 986 cuencas.",
+    "La temperatura de estos CSV es la media de las cuencas, no la temperatura global oficial.",
+    "Y la anomalía % por cuenca es muy asimétrica, por eso usamos medianas."
+  ],
+  "suggested_word_range": {
+    "min": 190,
+    "max": 250,
+    "reason": "4 claims verificados, 26 números clave"
+  },
+  "notebook_slug": "2026-11-27-caida-abrupta-agua-superficial-2023-2024",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-11-27-caida-abrupta-agua-superficial-2023-2024/notebook.html",
+  "generated_at": "2026-11-29T15:49:52+00:00"
+}

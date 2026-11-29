@@ -42,6 +42,21 @@ proyección del paper; aquí no se evalúa.
 
 ---
 
+### La caída de agua de 2023–2024: ¿cuánta agua dejaron de llevar los ríos del mundo?
+
+**Ecología** · *Science* · En 2023 los ríos del planeta llevaron 2.356 km³ menos que la media de 1991–2020, el año más bajo
+desde 1991; la media de 2023–2024 (−2.038 km³/año, −5,72 %) no la alcanza ninguna de las 496 parejas
+de años previas, y quitando la tendencia queda 2.057 km³/año por debajo de lo esperado (paper: −2.061).
+Sudamérica pone el 72,6 % de la caída del caudal con la fórmula de la Fig. S4C (paper: 70,4 ± 4,2 %), y su balance hídrico apunta a
+la lluvia (82,5 %). En 2023–2024, lagos y embalses perdieron en promedio un 9,5 % de su volumen activo, pero ahí manda
+Norteamérica. ⚠️ Los caudales son reconstrucción de un ensemble de modelos, no mediciones.
+⚠️ Las cuencas húmedas suman −1.965 km³/año, el 96,4 % de la caída neta (1.965 ÷ 2.038), pero cuenca a cuenca no caen más que las
+áridas (p = 0,48); el mecanismo El Niño + Atlántico es del paper, no se reproduce aquí.
+
+[Ver notebook](papers/2026-11-27-caida-abrupta-agua-superficial-2023-2024/notebook) · [Leer más](papers/2026-11-27-caida-abrupta-agua-superficial-2023-2024/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-11-27-caida-abrupta-agua-superficial-2023-2024/notebook.ipynb)
+
+---
+
 ### Péptidos de doble diana diseñados por IA: ¿cuántos le ganan a las hormonas naturales?
 
 **Tecnología** · *Nature* · ORIDTP, una plataforma de IA, diseña péptidos que apuntan a dos receptores a la vez: en el filtro
