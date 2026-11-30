@@ -1,0 +1,256 @@
+{
+  "version": "1.0",
+  "paper_id": 3241,
+  "doi": "10.1038/s44221-026-00744-4",
+  "paper_type": "observational",
+  "study_design": "observational",
+  "species": "human",
+  "verification_table": [
+    {
+      "claim": "Cuando el agua llegó otro día del esperado, los niños tenían 47 % más odds de diarrea",
+      "supported": "yes",
+      "detail": "OR ajustado 1,47 (IC 95 % 1,25–1,74), p < 0,001. En crudo, 10,5 % frente a 7,1 % de observaciones con diarrea (casos/N recalculados de la Table 1). Entre 1,46 y 1,47 en las cuatro versiones del modelo. Es una asociación: el diseño es observacional",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "metric": "or_dia",
+      "supported_by_data": true,
+      "effect_size": {
+        "measure": "odds_ratio_ajustado",
+        "value": 1.47,
+        "interpretation": "asociación moderada"
+      }
+    },
+    {
+      "claim": "Que el agua llegara a otra hora no se asoció con más diarrea de forma detectable",
+      "supported": "yes",
+      "detail": "OR ajustado 1,09 (0,90–1,32), p = 0,36, y su intervalo cruza el 1 en las cuatro versiones. En crudo sale 1,22 (IC ingenuo 1,04–1,45), pero esa cifra no está ajustada y su intervalo ignora que las observaciones se repiten por hogar",
+      "certainty_tier": "T2",
+      "abstract_verb": "no greater odds",
+      "metric": "or_hora",
+      "supported_by_data": true,
+      "effect_size": null
+    },
+    {
+      "claim": "Con agua el día esperado no se detectó diferencia frente al agua continua",
+      "supported": "partial",
+      "detail": "OR 0,89 (0,71–1,12), p = 0,33. No es una prueba de equivalencia: el IC 95 % va de 0,71 a 1,12, compatible tanto con algo menos como con algo más de *odds*",
+      "certainty_tier": "T2",
+      "abstract_verb": "similar",
+      "metric": "or_predecible_vs_continuo",
+      "supported_by_data": true,
+      "effect_size": null
+    },
+    {
+      "claim": "El resultado del día se mantiene al cambiar el modelo",
+      "supported": "yes",
+      "detail": "Con lluvia, monzón o efecto por niño, el OR del día queda entre 1,46 y 1,47 y su intervalo excluye el 1 en las cuatro versiones",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "metric": "robustez_dia",
+      "supported_by_data": true,
+      "effect_size": null
+    },
+    {
+      "claim": "Los autores plantean que mejorar la puntualidad del reparto podría ser una vía inmediata y barata para reducir la carga de enfermedad",
+      "supported": "partial",
+      "detail": "Es la propuesta del paper (*could offer*), no un resultado: ninguna intervención se probó en el estudio",
+      "certainty_tier": "T3",
+      "abstract_verb": "could",
+      "metric": null,
+      "supported_by_data": true,
+      "effect_size": null
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 2000,
+      "unit": "hogares",
+      "metric": "hogares_iws",
+      "context": "casi 2.000 hogares con suministro intermitente (IWS) en Hubli–Dharwad, seguidos en 4 rondas; ronda 1 de la Fig. S1: 1.897 hogares",
+      "notebook_text": "El equipo siguió a casi 2.000 hogares con IWS durante cuatro rondas de encuestas",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 1.47,
+      "unit": "odds ratio",
+      "metric": "or_dia",
+      "context": "OR ajustado 1,47 (IC 95 % 1,25–1,74), p < 0,001: 47 % más odds de diarrea si el agua llega otro día del esperado (vs. el día esperado)",
+      "notebook_text": "OR = 1,47; intervalo de confianza del 95 %, IC 95 %: 1,25–1,74",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 1.09,
+      "unit": "odds ratio",
+      "metric": "or_hora",
+      "context": "OR ajustado 1,09 (IC 95 % 0,90–1,32), p = 0,36: agua a otra hora vs. a la hora esperada",
+      "notebook_text": "Que el agua llegara a otra hora no se asoció con más diarrea de forma detectable (OR 1,09; IC 95 % 0,90–1,32)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 0.89,
+      "unit": "odds ratio",
+      "metric": "or_predecible_vs_continuo",
+      "context": "OR 0,89 (IC 95 % 0,71–1,12), p = 0,33: IWS el día esperado vs. agua continua; no es prueba de equivalencia",
+      "notebook_text": "no se detectó diferencia frente a los hogares con agua continua (OR 0,89; IC 95 % 0,71–1,12)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 10.5,
+      "unit": "por ciento",
+      "metric": "prev_otro_dia",
+      "context": "prevalencia de diarrea a 7 días: otro día 10,5 % (395/3.763) frente a día esperado 7,1 % (434/6.106), Table 1",
+      "notebook_text": "10,5 % de las observaciones con diarrea cuando el agua llegó otro día, frente a 7,1 % cuando llegó el día esperado",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "10,5 % y 7,1 %",
+        "our_calculation": "10,50 % y 7,11 % (casos/N)",
+        "discrepancy_pct": 0.1,
+        "reason": "redondeo"
+      }
+    },
+    {
+      "value": 3.4,
+      "unit": "puntos porcentuales",
+      "metric": "dif_pp_dia",
+      "context": "cifra derivada: 3,4 pp = 10,5 % − 7,1 % (10,50 − 7,11 = 3,39)",
+      "notebook_text": "Son 3,4 puntos porcentuales más",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.5,
+      "unit": "puntos porcentuales",
+      "metric": "dif_pp_hora",
+      "context": "cifra derivada: 1,5 pp = 8,8 % (646/7.305) − 7,3 % (195/2.655)",
+      "notebook_text": "Con la hora, la diferencia se queda en 1,5 puntos (8,8 % frente a 7,3 %)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 38.1,
+      "unit": "por ciento",
+      "metric": "pct_obs_otro_dia",
+      "context": "cifra derivada: 38,1 % = 3.763 ÷ 9.869 observaciones IWS con agua otro día; 73,3 % = 7.305 ÷ 9.960 con agua a otra hora",
+      "notebook_text": "el agua llegó otro día en el 38,1 % de las observaciones con IWS, y a otra hora en el 73,3 %",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 11.8,
+      "unit": "por ciento",
+      "metric": "prev_dia_hora",
+      "context": "cruce día × hora: otro día/hora esperada 11,8 % (75/638), otro día/otra hora 10,2 % (320/3.124), día esperado/otra hora 7,7 %, día y hora esperados 6,0 %",
+      "notebook_text": "las dos filas con «otro día» son las más altas (11,8 % y 10,2 %)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 638,
+      "unit": "observaciones",
+      "metric": "n_otro_dia_hora_esperada",
+      "context": "638 observaciones en «otro día, hora esperada», el grupo más pequeño; IC de Wilson 9,48–14,49 % frente a 9,23–11,36 % en «otro día y otra hora»",
+      "notebook_text": "es el grupo más pequeño (638 observaciones)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.48,
+      "unit": "razón",
+      "metric": "razon_prevalencias_dia",
+      "context": "cifra derivada: razón de prevalencias cruda 1,48 = 10,50 % ÷ 7,11 %; OR crudo 1,53 = (395 × 5.672) ÷ (3.368 × 434)",
+      "notebook_text": "el OR sale 1,53 y la razón de prevalencias 1,48",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.46,
+      "unit": "odds ratio",
+      "metric": "robustez_dia",
+      "context": "OR del día en 4 versiones del modelo (Table 1, S2 lluvia, S3 monzón, S4 efecto por niño): 1,46–1,47, IC excluye 1 en las 4",
+      "notebook_text": "El OR del día queda entre 1,46 y 1,47 en las cuatro versiones",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.07,
+      "unit": "odds ratio",
+      "metric": "robustez_hora",
+      "context": "OR de la hora en las 4 versiones: 1,07–1,09, IC cruza el 1 en las 4",
+      "notebook_text": "El de la hora se mueve entre 1,07 y 1,09",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.53,
+      "unit": "odds ratio",
+      "metric": "or_crudo_dia",
+      "context": "cifra derivada: OR crudo del día 1,53 (2×2 de la Table 1) frente a ajustado 1,47; −4,1 % = 1,47 ÷ 1,533 − 1",
+      "notebook_text": "el OR crudo es 1,53 y el ajustado 1,47 (−4,1 %)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.22,
+      "unit": "odds ratio",
+      "metric": "or_crudo_hora",
+      "context": "cifra derivada: OR crudo de la hora 1,22 = (646 × 2.460) ÷ (6.659 × 195), IC ingenuo 1,04–1,45 (ignora la repetición por hogar), frente a ajustado 1,09 (0,90–1,32)",
+      "notebook_text": "La hora sí: crudo da 1,22",
+      "source": "fact_sheet",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "may",
+      "tier": "T3",
+      "cam_attenuator": "\"podría\" — 'may pose critical but underrecognized health risks' es la premisa, no el resultado"
+    },
+    {
+      "abstract_verb": "associations",
+      "tier": "T2",
+      "cam_attenuator": "\"se asocia con\" / \"los niños tenían más probabilidades\" — el paper evalúa asociaciones"
+    },
+    {
+      "abstract_verb": "show",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa SOLO del dato ('los datos muestran 47 % más odds'); 'key determinant' se atribuye a los autores ('los autores concluyen que el día es clave')"
+    },
+    {
+      "abstract_verb": "could",
+      "tier": "T3",
+      "cam_attenuator": "\"los autores plantean que podría ser una vía barata\" — no se probó ninguna intervención"
+    },
+    {
+      "abstract_verb": "similar (no greater odds)",
+      "tier": "T2",
+      "cam_attenuator": "\"no se detectó diferencia\" — NO \"es igual\" / \"igual de seguro\""
+    }
+  ],
+  "narrative_hooks": [
+    "Cuando el agua llegó otro día del esperado, los niños menores de 5 años tenían 47 % más odds de diarrea; a otra hora, no se detectó aumento (OR 1,09; IC 95 % 0,90–1,32).",
+    "En crudo: 10,5 % de las observaciones con diarrea cuando el agua llegó otro día, frente a 7,1 % cuando llegó el día esperado.",
+    "Los autores plantean (no probaron) que mejorar la puntualidad del reparto podría ser una vía inmediata y barata para reducir la carga de enfermedad."
+  ],
+  "limitations": [
+    "Estudio observacional: el tipo de suministro no se asignó, así que no podemos decir que los atrasos causen la diarrea.",
+    "La diarrea la reporta el cuidador para los últimos 7 días; no es un diagnóstico clínico.",
+    "Los N son observaciones que se repiten por hogar y por niño, no hogares ni niños.",
+    "No tenemos los microdatos: el depósito de Figshare no estaba publicado el 30 de noviembre de 2026, así que no podemos replicar el modelo mixto; trabajamos con tablas agregadas.",
+    "Las variables con las que ajustaron el modelo (covariables) están en la sección de métodos (Methods), tras el muro de pago.",
+    "La pregunta sobre el día cambió entre rondas (en las rondas 1–2 se preguntó por el último mes, en las 3–4 por la última entrega).",
+    "Las Tables S2–S4 dicen 759 casos en agua continua y 124 en «día y hora esperados»; usamos los de la Table 1 (795 y 120), los únicos que casan con sus porcentajes."
+  ],
+  "suggested_word_range": {
+    "min": 190,
+    "max": 250,
+    "reason": "3 claims yes, 15 números clave"
+  },
+  "notebook_slug": "2026-11-30-agua-impredecible-diarrea-infantil-india",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-11-30-agua-impredecible-diarrea-infantil-india/notebook.html",
+  "generated_at": "2026-11-30T15:51:12+00:00"
+}

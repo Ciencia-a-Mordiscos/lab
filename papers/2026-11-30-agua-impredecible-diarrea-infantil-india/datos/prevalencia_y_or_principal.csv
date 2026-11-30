@@ -1,0 +1,10 @@
+esquema,categoria,categoria_paper,n_obs,casos_diarrea,prevalencia_pct_paper,prevalencia_pct_calc,prev_wilson_inf_pct,prev_wilson_sup_pct,or_vs_predecible,or_vs_predecible_ic_inf,or_vs_predecible_ic_sup,p_vs_predecible,or_vs_continuo,or_vs_continuo_ic_inf,or_vs_continuo_ic_sup,p_vs_continuo
+continuo,Suministro continuo,Continuous supply,10057,795,7.9,7.9,7.39,8.45,,,,,1.0,,,
+dia,Predecible (día esperado),Predictable (same day),6106,434,7.1,7.11,6.49,7.78,1.0,,,,0.89,0.71,1.12,0.33
+dia,Impredecible (otro día),Unpredictable (different day),3763,395,10.5,10.5,9.56,11.52,1.47,1.25,1.74,<0.001,1.29,1.02,1.64,0.03
+hora,Predecible (hora esperada),Predictable (same hour),2655,195,7.3,7.34,6.41,8.4,1.0,,,,0.96,0.73,1.27,0.80
+hora,Impredecible (otra hora),Unpredictable (different hour),7305,646,8.8,8.84,8.21,9.52,1.09,0.9,1.32,0.36,1.07,0.85,1.36,0.57
+dia_hora,Día y hora esperados,"Predictable (same day, same hour)",2009,120,6.0,5.97,5.02,7.1,1.0,,,,0.78,0.59,1.04,0.09
+dia_hora,"Día esperado, otra hora",Same day at different hour,4053,312,7.7,7.7,6.92,8.56,1.19,0.94,1.52,0.15,0.95,0.75,1.21,0.70
+dia_hora,"Otro día, hora esperada",Different day at same hour,638,75,11.8,11.76,9.48,14.49,2.17,1.54,3.05,<0.001,1.66,1.17,2.34,0.004
+dia_hora,Otro día y otra hora,Different day and different hour,3124,320,10.2,10.24,9.23,11.36,1.57,1.23,2.01,<0.001,1.22,0.95,1.56,0.11

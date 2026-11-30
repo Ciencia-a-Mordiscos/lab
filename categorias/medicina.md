@@ -1,5 +1,13 @@
 # Medicina
 
+## 47 % más odds de diarrea infantil cuando el agua llega otro día
+
+*Nature Water* · En Hubli–Dharwad (India), cuando el agua intermitente llegó otro día del esperado, los niños menores de 5 años tenían 47 % más odds de diarrea (OR 1,47; IC 95 % 1,25–1,74); que llegara a otra hora no se asoció con más diarrea de forma detectable (OR 1,09; 0,90–1,32). En crudo, 10,5 % frente a 7,1 % de observaciones con diarrea, y el resultado del día aguanta en las cuatro versiones del modelo. ⚠️ Estudio observacional, diarrea reportada por el cuidador y sin microdatos: trabajamos con la Table 1 y las Tables S2–S4.
+
+[Ver notebook](../papers/2026-11-30-agua-impredecible-diarrea-infantil-india/notebook) · [Leer más](../papers/2026-11-30-agua-impredecible-diarrea-infantil-india/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-11-30-agua-impredecible-diarrea-infantil-india/notebook.ipynb)
+
+---
+
 ## 1 de cada 2.078. ¿Por qué una variante de cáncer de pulmón se concentra en los Apalaches?
 
 *Science* · Una variante heredada de EGFR que en el mundo lleva 1 de cada 15.850 personas aparece en 1 de cada 2.078 en los Apalaches del sur. En 3,37 millones de participantes de 23andMe, los portadores tienen 25 veces más probabilidades de cáncer de pulmón (OR 25,18) — en absoluto, 3,784% frente a 0,325%. En 41 familias, la variante acompaña al cáncer en 24 pares de hermanos y en 0 va al revés. ⚠️ Estudio observacional; el 29 de 29 del test de transmisión incluye 13 probandos (sin ellos, 16 de 16).

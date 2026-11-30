@@ -1,0 +1,53 @@
+modelo,esquema,categoria,comparacion,odds_ratio,ic95_inf,ic95_sup,p_valor
+T1_principal,dia,Predecible (día esperado),vs_continuo,0.89,0.71,1.12,0.33
+S2_lluvia,dia,Predecible (día esperado),vs_continuo,0.89,0.71,1.12,0.33
+S3_monzon,dia,Predecible (día esperado),vs_continuo,0.89,0.71,1.12,0.33
+S4_efecto_nino,dia,Predecible (día esperado),vs_continuo,0.89,0.71,1.12,0.33
+T1_principal,dia,Impredecible (otro día),vs_predecible,1.47,1.25,1.74,<0.001
+T1_principal,dia,Impredecible (otro día),vs_continuo,1.29,1.02,1.64,0.03
+S2_lluvia,dia,Impredecible (otro día),vs_predecible,1.46,1.24,1.73,<0.001
+S2_lluvia,dia,Impredecible (otro día),vs_continuo,1.29,1.02,1.64,0.03
+S3_monzon,dia,Impredecible (otro día),vs_predecible,1.46,1.24,1.73,<0.001
+S3_monzon,dia,Impredecible (otro día),vs_continuo,1.29,1.02,1.63,0.03
+S4_efecto_nino,dia,Impredecible (otro día),vs_predecible,1.47,1.25,1.73,<0.001
+S4_efecto_nino,dia,Impredecible (otro día),vs_continuo,1.29,1.02,1.64,0.03
+T1_principal,hora,Predecible (hora esperada),vs_continuo,0.96,0.73,1.27,0.80
+S2_lluvia,hora,Predecible (hora esperada),vs_continuo,0.96,0.73,1.27,0.78
+S3_monzon,hora,Predecible (hora esperada),vs_continuo,0.96,0.74,1.27,0.82
+S4_efecto_nino,hora,Predecible (hora esperada),vs_continuo,0.96,0.73,1.27,0.80
+T1_principal,hora,Impredecible (otra hora),vs_predecible,1.09,0.9,1.32,0.36
+T1_principal,hora,Impredecible (otra hora),vs_continuo,1.07,0.85,1.36,0.57
+S2_lluvia,hora,Impredecible (otra hora),vs_predecible,1.08,0.9,1.31,0.44
+S2_lluvia,hora,Impredecible (otra hora),vs_continuo,1.07,0.85,1.36,0.56
+S3_monzon,hora,Impredecible (otra hora),vs_predecible,1.07,0.88,1.3,0.47
+S3_monzon,hora,Impredecible (otra hora),vs_continuo,1.07,0.84,1.36,0.57
+S4_efecto_nino,hora,Impredecible (otra hora),vs_predecible,1.09,0.9,1.32,0.36
+S4_efecto_nino,hora,Impredecible (otra hora),vs_continuo,1.07,0.84,1.36,0.56
+T1_principal,dia_hora,Día y hora esperados,vs_continuo,0.78,0.59,1.04,0.09
+S2_lluvia,dia_hora,Día y hora esperados,vs_continuo,0.77,0.58,1.03,0.08
+S3_monzon,dia_hora,Día y hora esperados,vs_continuo,0.78,0.59,1.04,0.09
+S4_efecto_nino,dia_hora,Día y hora esperados,vs_continuo,0.78,0.58,1.04,0.09
+T1_principal,dia_hora,"Día esperado, otra hora",vs_predecible,1.19,0.94,1.52,0.15
+T1_principal,dia_hora,"Día esperado, otra hora",vs_continuo,0.95,0.75,1.21,0.70
+S2_lluvia,dia_hora,"Día esperado, otra hora",vs_predecible,1.19,0.93,1.52,0.16
+S2_lluvia,dia_hora,"Día esperado, otra hora",vs_continuo,0.95,0.75,1.21,0.70
+S3_monzon,dia_hora,"Día esperado, otra hora",vs_predecible,1.19,0.93,1.51,0.17
+S3_monzon,dia_hora,"Día esperado, otra hora",vs_continuo,0.95,0.75,1.21,0.70
+S4_efecto_nino,dia_hora,"Día esperado, otra hora",vs_predecible,1.19,0.94,1.52,0.15
+S4_efecto_nino,dia_hora,"Día esperado, otra hora",vs_continuo,0.95,0.75,1.21,0.70
+T1_principal,dia_hora,"Otro día, hora esperada",vs_predecible,2.17,1.54,3.05,<0.001
+T1_principal,dia_hora,"Otro día, hora esperada",vs_continuo,1.66,1.17,2.34,0.004
+S2_lluvia,dia_hora,"Otro día, hora esperada",vs_predecible,2.16,1.53,3.04,<0.001
+S2_lluvia,dia_hora,"Otro día, hora esperada",vs_continuo,1.66,1.18,2.35,0.004
+S3_monzon,dia_hora,"Otro día, hora esperada",vs_predecible,2.14,1.52,3.03,<0.001
+S3_monzon,dia_hora,"Otro día, hora esperada",vs_continuo,1.66,1.18,2.34,0.004
+S4_efecto_nino,dia_hora,"Otro día, hora esperada",vs_predecible,2.17,1.54,3.05,<0.001
+S4_efecto_nino,dia_hora,"Otro día, hora esperada",vs_continuo,1.66,1.17,2.36,0.004
+T1_principal,dia_hora,Otro día y otra hora,vs_predecible,1.57,1.23,2.01,<0.001
+T1_principal,dia_hora,Otro día y otra hora,vs_continuo,1.22,0.95,1.56,0.11
+S2_lluvia,dia_hora,Otro día y otra hora,vs_predecible,1.56,1.22,2.01,<0.001
+S2_lluvia,dia_hora,Otro día y otra hora,vs_continuo,1.22,0.95,1.57,0.11
+S3_monzon,dia_hora,Otro día y otra hora,vs_predecible,1.55,1.21,2.0,<0.001
+S3_monzon,dia_hora,Otro día y otra hora,vs_continuo,1.22,0.95,1.56,0.11
+S4_efecto_nino,dia_hora,Otro día y otra hora,vs_predecible,1.57,1.23,2.01,<0.001
+S4_efecto_nino,dia_hora,Otro día y otra hora,vs_continuo,1.22,0.95,1.57,0.11

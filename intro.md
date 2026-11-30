@@ -14,6 +14,14 @@ Aquí sí. Cada notebook toma un paper de Nature, Science o revistas similares, 
 
 <!-- LAB-INDEX:START — generado por lab-reindex.py; no editar a mano -->
 
+### 47 % más odds de diarrea infantil cuando el agua llega otro día
+
+**Medicina** · *Nature Water* · En Hubli–Dharwad (India), cuando el agua intermitente llegó otro día del esperado, los niños menores de 5 años tenían 47 % más odds de diarrea (OR 1,47; IC 95 % 1,25–1,74); que llegara a otra hora no se asoció con más diarrea de forma detectable (OR 1,09; 0,90–1,32). En crudo, 10,5 % frente a 7,1 % de observaciones con diarrea, y el resultado del día aguanta en las cuatro versiones del modelo. ⚠️ Estudio observacional, diarrea reportada por el cuidador y sin microdatos: trabajamos con la Table 1 y las Tables S2–S4.
+
+[Ver notebook](papers/2026-11-30-agua-impredecible-diarrea-infantil-india/notebook) · [Leer más](papers/2026-11-30-agua-impredecible-diarrea-infantil-india/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-11-30-agua-impredecible-diarrea-infantil-india/notebook.ipynb)
+
+---
+
 ### Neumáticos que oscurecen la nieve
 
 **Ecología** · *Nature Climate Change* · Cada frenada deja polvo de neumático que puede viajar y caer sobre la nieve. Según el modelo
