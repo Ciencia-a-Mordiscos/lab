@@ -37,7 +37,7 @@ Todo sale del mismo DOI que el paper: el Source Data de las figuras 2 a 5 y las 
 
 ## Links
 
-- **Video:** [Pendiente]
+- **Video:** [Ver en YouTube](https://youtube.com/shorts/KhpD3L3vh5s)
 - **Paper:** [Nature — DOI: 10.1038/s41586-026-11338-1](https://doi.org/10.1038/s41586-026-11338-1)
 - **Datos originales:** [Source Data y Supplementary Information (Springer Nature)](https://doi.org/10.1038/s41586-026-11338-1)
 - **Pesos del modelo (no abiertos aquí, 12,2 GB):** [Zenodo 10.5281/zenodo.15597537](https://doi.org/10.5281/zenodo.15597537)

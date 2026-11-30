@@ -13,7 +13,7 @@ fecha: 2026-11-26
 categoria: tecnologia
 tags: [peptidos, inteligencia-artificial, diseno-de-farmacos, glp-1, glucagon, obesidad, inmunoterapia, pd-1, ctla-4]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/KhpD3L3vh5s"
 fuentes:
   - doi: "10.1038/s41586-026-11338-1"
     titulo: "De novo design of high-potency dual-target therapeutic peptides with ORIDTP"
@@ -66,5 +66,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "benchmark de hit rate, EC50 medidos, curvas de bloqueo y series de peso y volumen tumoral; el paper no publica ecuaciones ni dinámica"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3219
+  corto_video: "https://youtube.com/shorts/KhpD3L3vh5s"
