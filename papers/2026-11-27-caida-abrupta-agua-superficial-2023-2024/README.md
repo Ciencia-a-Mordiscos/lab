@@ -30,6 +30,6 @@ Los CSV son agregados de los 986 archivos anuales por cuenca que publicaron los 
 
 ## Links
 
-- **Video:** [Pendiente]
+- **Video:** [Ver en YouTube](https://youtube.com/shorts/286YlkZsp5U)
 - **Paper:** [Science — DOI: 10.1126/science.aei2575](https://doi.org/10.1126/science.aei2575)
 - **Datos originales:** [Zenodo — 10.5281/zenodo.24117426](https://doi.org/10.5281/zenodo.24117426)
