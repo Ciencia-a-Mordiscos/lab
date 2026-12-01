@@ -525,6 +525,11 @@ chapters:
 - file: categorias/medicina
   title: "Medicina"
   sections:
+  - file: papers/2026-12-01-respiracion-nocturna-detecta-antidepresivos/README
+    title: "Respiración nocturna y antidepresivos"
+    sections:
+    - file: papers/2026-12-01-respiracion-nocturna-detecta-antidepresivos/notebook
+      title: Notebook
   - file: papers/2026-11-30-agua-impredecible-diarrea-infantil-india/README
     title: "Agua impredecible y diarrea infantil"
     sections:

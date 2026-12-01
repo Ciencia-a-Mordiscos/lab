@@ -1,5 +1,13 @@
 # Medicina
 
+## La respiración nocturna separa a quienes toman antidepresivos con un AUROC de 0,84
+
+*Nature Biomedical Engineering* · Un modelo de IA lee la respiración nocturna y, promediando las noches de cada persona, separa a quienes toman antidepresivos con un AUROC medio de 0,836 ± 0,033 en 4 cohortes (0,871 en la externa WSC). Va de 0,90–0,99 con ISRS e IRSN a 0,612 con bupropión, el puntaje sube con la dosis (ρ = 0,47, n = 48) y el primer REM llega 64 minutos más tarde en los usuarios (d = 0,88). ⚠️ Clasificador, no diagnóstico: con umbral 0,25 se escapa el 28 % de los usuarios y sale marcado el 15 % de los controles, y el 38,5 % de quienes toman benzodiacepinas. Estudio observacional; el modelo no es público y trabajamos con su Source Data.
+
+[Ver notebook](../papers/2026-12-01-respiracion-nocturna-detecta-antidepresivos/notebook) · [Leer más](../papers/2026-12-01-respiracion-nocturna-detecta-antidepresivos/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-01-respiracion-nocturna-detecta-antidepresivos/notebook.ipynb)
+
+---
+
 ## 47 % más odds de diarrea infantil cuando el agua llega otro día
 
 *Nature Water* · En Hubli–Dharwad (India), cuando el agua intermitente llegó otro día del esperado, los niños menores de 5 años tenían 47 % más odds de diarrea (OR 1,47; IC 95 % 1,25–1,74); que llegara a otra hora no se asoció con más diarrea de forma detectable (OR 1,09; 0,90–1,32). En crudo, 10,5 % frente a 7,1 % de observaciones con diarrea, y el resultado del día aguanta en las cuatro versiones del modelo. ⚠️ Estudio observacional, diarrea reportada por el cuidador y sin microdatos: trabajamos con la Table 1 y las Tables S2–S4.

@@ -1,0 +1,259 @@
+{
+  "version": "1.0",
+  "paper_id": 3243,
+  "doi": "10.1038/s41551-026-01830-4",
+  "paper_type": "observational",
+  "study_design": "observational",
+  "species": "human",
+  "verification_table": [
+    {
+      "claim": "El modelo alcanza un AUROC medio de 0,84 ± 0,03 entre cohortes",
+      "supported": "yes",
+      "detail": "0,836 ± 0,033 en las 4 cohortes del Source Data; HCHS y MIT no están en esos datos",
+      "certainty_tier": "T1",
+      "abstract_verb": "achieved",
+      "metric": "auroc_media_4_datasets",
+      "supported_by_data": true
+    },
+    {
+      "claim": "Generaliza a una cohorte que no vio al entrenar",
+      "supported": "yes",
+      "detail": "WSC, holdout externo: 0,871 (paper 0,87)",
+      "certainty_tier": "T1",
+      "abstract_verb": "achieved",
+      "metric": "auroc_wsc_holdout",
+      "supported_by_data": true
+    },
+    {
+      "claim": "El 0,84 sale de una sola noche de sueño",
+      "supported": "partial",
+      "detail": "El AUROC se calcula por persona promediando sus noches; con umbral 0,25 especificidad 84,8 % y sensibilidad 71,9 %. Clasificador, no diagnóstico",
+      "certainty_tier": "T1",
+      "abstract_verb": "detects",
+      "metric": "umbral_025_pooled_fig3a",
+      "supported_by_data": true
+    },
+    {
+      "claim": "Supera a modelos con rasgos de sueño clásicos",
+      "supported": "yes",
+      "detail": "Paper 0,75 y 0,77; con el Source Data 0,735 y 0,740 de media por cohorte",
+      "certainty_tier": "T1",
+      "abstract_verb": "suggests",
+      "metric": "baseline_rf_paper",
+      "supported_by_data": true
+    },
+    {
+      "claim": "Funciona en todas las clases de antidepresivos",
+      "supported": "partial",
+      "detail": "ISRS 0,904–0,926 e IRSN 0,950–0,987; tricíclicos 0,761–0,814; mirtazapina 0,716 y bupropión 0,612. Controles compartidos",
+      "certainty_tier": "T1",
+      "abstract_verb": "generalized",
+      "metric": "auroc_por_farmaco",
+      "supported_by_data": true
+    },
+    {
+      "claim": "El score sube con la dosis",
+      "supported": "partial",
+      "detail": "Mediana 0,125 → 0,866; ρ = 0,470 entre 48 usuarios; una cohorte, tramos altos con 8 y 4 personas",
+      "certainty_tier": "T1",
+      "abstract_verb": "scaled with",
+      "metric": "dosis_spearman_solo_usuarios",
+      "supported_by_data": true
+    },
+    {
+      "claim": "Quien toma antidepresivos tarda más en entrar en REM",
+      "supported": "yes",
+      "detail": "77 vs 141 min de mediana (EEG), d = 0,88; desde la respiración d = 0,87. Observacional: asociación, no causa",
+      "certainty_tier": "T1",
+      "abstract_verb": "showed",
+      "metric": "rasgos_sueno",
+      "supported_by_data": true
+    },
+    {
+      "claim": "No lo confunde con otros psicofármacos",
+      "supported": "partial",
+      "detail": "Mann-Whitney p < 0,05 y d = 0,84–1,65 contra cada grupo, pero con umbral 0,25 marca al 38,5 % con benzodiacepinas y al 45,5 % con antipsicóticos (n=11)",
+      "certainty_tier": "T1",
+      "abstract_verb": "demonstrated",
+      "metric": "confusores",
+      "supported_by_data": true
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 62606,
+      "unit": "noches",
+      "metric": "n_total_paper",
+      "context": "El paper reúne 62.606 noches de 20.013 personas, 1.842 de ellas con antidepresivo, en 6 bases de datos",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 0.836,
+      "unit": "AUROC",
+      "metric": "auroc_media_4_datasets",
+      "context": "AUROC medio de 0,836 ± 0,033 en las 4 cohortes del Source Data (CFS 0,797 · MrOS 0,821 · SHHS 0,854 · WSC 0,871)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.871,
+      "unit": "AUROC",
+      "metric": "auroc_wsc_holdout",
+      "context": "AUROC de 0,871 en WSC, la cohorte externa que el modelo no vio al entrenar",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.846,
+      "unit": "AUROC",
+      "metric": "auroc_pooled_4_datasets",
+      "context": "AUROC de 0,846 con las 4 cohortes juntas (9.311 controles y 1.331 usuarios)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.57,
+      "unit": "d de Cohen",
+      "metric": "auroc_pooled_4_datasets",
+      "context": "Mediana del puntaje 0,088 en controles y 0,683 en usuarios, d de Cohen = 1,57",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 84.8,
+      "unit": "por ciento",
+      "metric": "umbral_025_pooled_fig3a",
+      "context": "Con umbral 0,25, especificidad del 84,8 %: el 15 % de los controles sale marcado",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 71.9,
+      "unit": "por ciento",
+      "metric": "umbral_025_pooled_fig3a",
+      "context": "Con umbral 0,25, sensibilidad del 71,9 %: el 28 % de los usuarios no sale marcado",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.75,
+      "unit": "AUROC",
+      "metric": "baseline_rf_paper",
+      "context": "Los modelos clásicos con rasgos de sueño de expertos llegan a 0,75 y 0,77 según el paper (0,735 y 0,740 con el Source Data)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 0.95,
+      "unit": "AUROC",
+      "metric": "auroc_por_farmaco",
+      "context": "AUROC de 0,950 para venlafaxina (n=38) y 0,987 para duloxetina (n=10)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.612,
+      "unit": "AUROC",
+      "metric": "auroc_por_farmaco",
+      "context": "AUROC de 0,716 para mirtazapina (n=14) y 0,612 para bupropión (n=67)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.47,
+      "unit": "rho de Spearman",
+      "metric": "dosis_spearman_solo_usuarios",
+      "context": "Mediana del puntaje de 0,125 sin fármaco a 0,866 con 2,75 o más veces la dosis estándar; Spearman ρ = 0,470 entre 48 usuarios (p = 7,4 × 10⁻⁴)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 141.25,
+      "unit": "minutos",
+      "metric": "rasgos_sueno",
+      "context": "Latencia hasta el primer REM: mediana de 77 min sin antidepresivo y 141 min con antidepresivo, d = 0,88 (EEG) y 0,87 (respiración)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 38.5,
+      "unit": "por ciento",
+      "metric": "confusores",
+      "context": "Con umbral 0,25 sale marcado el 38,5 % de quienes toman benzodiacepinas y el 45,5 % con antipsicóticos (n=11), frente al 72,9 % con antidepresivos",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.826,
+      "unit": "puntaje",
+      "metric": "titulacion_venlafaxina_1_persona",
+      "context": "Una persona que sube la venlafaxina: mediana 0,091 sin fármaco, 0,073 con 37,5 mg, 0,506 con 75 mg y 0,826 con 150 mg",
+      "source": "fact_sheet",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "present",
+      "tier": "T1",
+      "cam_attenuator": "\"presentan\" / \"construyeron\""
+    },
+    {
+      "abstract_verb": "achieved",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa con el número: \"alcanzó un AUROC de 0,84\""
+    },
+    {
+      "abstract_verb": "demonstrated",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa — pero ver regla 42 y diseño observacional"
+    },
+    {
+      "abstract_verb": "generalized",
+      "tier": "T1",
+      "cam_attenuator": "\"se mantuvo en las clases de fármacos\" — con los AUROC por clase, no \"funciona con todos\""
+    },
+    {
+      "abstract_verb": "scaled with",
+      "tier": "T1",
+      "cam_attenuator": "\"el score sube con la dosis\" — n chico por tramo"
+    },
+    {
+      "abstract_verb": "captured",
+      "tier": "T2",
+      "cam_attenuator": "\"capturó\" en 4 casos individuales — scope: 4 personas, no validación"
+    },
+    {
+      "abstract_verb": "important step",
+      "tier": "T2",
+      "cam_attenuator": "\"un paso\" — NO \"revolución\"/\"hito\""
+    },
+    {
+      "abstract_verb": "potential",
+      "tier": "T3",
+      "cam_attenuator": "\"podría mejorar\" el cuidado de la depresión — no probado"
+    }
+  ],
+  "narrative_hooks": [
+    "Una noche de sueño, sin pinchazos: un modelo lee la respiración y separa a quien toma antidepresivos con un AUROC de 0,84",
+    "Con antidepresivo, el primer REM llega más de una hora después: 141 minutos contra 77",
+    "Se le escapa el bupropión: AUROC de 0,612, casi azar, frente a 0,95 con venlafaxina"
+  ],
+  "limitations": [
+    "Clasificador, no diagnóstico: con umbral 0,25 se escapa el 28 % de los usuarios y sale marcado el 15 % de los controles",
+    "El AUROC se calcula por persona promediando sus noches, no sobre noches sueltas",
+    "Estudio observacional retrospectivo: quien toma antidepresivos también difiere en depresión, edad y otros factores",
+    "El modelo y los registros crudos no son públicos; el Source Data cubre 4 de las 6 cohortes",
+    "Dosis: una sola cohorte (MIT) con 8 y 4 personas en los tramos altos; seguimiento longitudinal de 4 personas",
+    "Benzodiacepinas y antipsicóticos dan falsas alarmas frecuentes (38,5 % y 45,5 % sobre el umbral)"
+  ],
+  "suggested_word_range": {
+    "min": 190,
+    "max": 250,
+    "reason": "4 claims verificados como yes, 14 números clave"
+  },
+  "notebook_slug": "2026-12-01-respiracion-nocturna-detecta-antidepresivos",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-12-01-respiracion-nocturna-detecta-antidepresivos/notebook.html",
+  "generated_at": "2026-12-01T15:55:32+00:00"
+}
