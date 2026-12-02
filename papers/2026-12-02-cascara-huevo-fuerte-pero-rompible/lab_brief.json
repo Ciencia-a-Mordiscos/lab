@@ -1,0 +1,297 @@
+{
+  "version": "1.0",
+  "paper_id": 3254,
+  "doi": "10.1038/s41586-026-11323-8",
+  "paper_type": "experimental",
+  "study_design": "experimental",
+  "species": "n/a",
+  "verification_table": [
+    {
+      "claim": "Las tiras de cáscara aguantan más cargadas desde dentro que desde fuera",
+      "supported": "yes",
+      "detail": "36,09 frente a 22,54 MPa con membrana (1,60 veces); Welch p = 1,7×10⁻⁵, d = 3,00; sin membrana, d = 4,82; ninguna tira se solapa; n = 9-10 por grupo",
+      "metric": "welch_fuera_vs_dentro",
+      "certainty_tier": "T1",
+      "abstract_verb": "demonstrate",
+      "effect_size": {
+        "measure": "cohen_d",
+        "value": 3.0,
+        "interpretation": "muy grande"
+      },
+      "supported_by_data": true
+    },
+    {
+      "claim": "Con o sin membrana, la resistencia de la cáscara no cambia de forma detectable",
+      "supported": "partial",
+      "detail": "p = 0,14 desde fuera y p = 0,46 desde dentro; la estimación puntual es d = 0,73 desde fuera y d = 0,34 desde dentro: con 9-10 tiras no se puede descartar un efecto moderado",
+      "metric": "efecto_membrana_resistencia",
+      "certainty_tier": "T1",
+      "abstract_verb": "n/a",
+      "supported_by_data": true
+    },
+    {
+      "claim": "Desde fuera, la membrana disipa más energía que la cáscara",
+      "supported": "yes",
+      "detail": "10,30 frente a 3,80 kJ/m³; en 9 de 9 tiras; Wilcoxon pareado p = 0,0039, d pareado (d_z) = 1,37 (mismas tiras, n = 9)",
+      "metric": "fraccion_energia_membrana",
+      "certainty_tier": "T1",
+      "abstract_verb": "demonstrate",
+      "supported_by_data": true
+    },
+    {
+      "claim": "Romper la tira desde fuera cuesta más energía que desde dentro",
+      "supported": "yes",
+      "detail": "14,09 frente a 6,31 kJ/m³ (2,23 veces); Welch p = 0,002, d = 1,99; 9 y 10 tiras",
+      "metric": "energia_total",
+      "certainty_tier": "T1",
+      "abstract_verb": "demonstrate",
+      "effect_size": {
+        "measure": "cohen_d",
+        "value": 1.99,
+        "interpretation": "grande"
+      },
+      "supported_by_data": true
+    },
+    {
+      "claim": "La membrana del emú está entre los materiales blandos más sensibles a la muesca",
+      "supported": "partial",
+      "detail": "puesto 3 de 16 con Γ de desgarro (0,33 mm); con Γ de tensión (0,86 mm) el puesto mezcla definiciones distintas de Γ; los otros 15 materiales son valores de literatura",
+      "metric": "indice_muesca_membrana",
+      "certainty_tier": "T1",
+      "abstract_verb": "demonstrate",
+      "supported_by_data": true
+    },
+    {
+      "claim": "La capa de conos ocupa cerca de un tercio del grosor de la cáscara en 61 especies",
+      "supported": "yes",
+      "detail": "f = 0,3156, R² ajustado = 0,9549; mediana por especie 0,318 (IQR 0,267-0,379); un fragmento por especie",
+      "metric": "f_regresion",
+      "certainty_tier": "T1",
+      "abstract_verb": "n/a",
+      "supported_by_data": true
+    },
+    {
+      "claim": "La geometría del huevo entero compensa la debilidad desde fuera",
+      "supported": "partial",
+      "detail": "lo afirman los autores con un modelo; las tablas del suplemento no permiten reproducirlo (no refutado, no verificable aquí)",
+      "metric": null,
+      "certainty_tier": "T1",
+      "abstract_verb": "demonstrate",
+      "supported_by_data": false
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 37,
+      "unit": "ensayos",
+      "metric": "n_flexion",
+      "context": "Tabla S3: 37 ensayos de flexión a tres puntos en tiras de cáscara de emú: 9 desde fuera con membrana, 9 desde fuera sin membrana, 10 desde dentro con membrana y 9 desde dentro sin membrana",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 22.54,
+      "unit": "MPa",
+      "metric": "resistencia_fuera_con_membrana",
+      "context": "resistencia a la flexión desde fuera con membrana: 22,54 ± 2,41 MPa (n = 9); desde dentro con membrana: 36,09 ± 5,76 MPa (n = 10)",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "22,54 ± 2,41 MPa (Tabla S3)",
+        "our_calculation": "22,54 ± 2,41 MPa",
+        "discrepancy_pct": 0.0,
+        "reason": "réplica exacta"
+      }
+    },
+    {
+      "value": 36.09,
+      "unit": "MPa",
+      "metric": "resistencia_dentro_con_membrana",
+      "context": "resistencia a la flexión desde dentro con membrana: 36,09 ± 5,76 MPa (n = 10), frente a 22,54 MPa desde fuera; cociente 1,60 veces (36,09 ÷ 22,54)",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "36,09 ± 5,76 MPa (Tabla S3)",
+        "our_calculation": "36,09 ± 5,77 MPa",
+        "discrepancy_pct": 0.0,
+        "reason": "la SD del SI está truncada"
+      }
+    },
+    {
+      "value": 1.6,
+      "unit": "veces",
+      "metric": "ratio_resistencia_dentro_fuera",
+      "context": "cociente de resistencias dentro/fuera: 1,60 = 36,09 ÷ 22,54 con membrana (1,6 redondeado); 1,66 = 34,51 ÷ 20,76 sin membrana",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 25.94,
+      "unit": "MPa",
+      "metric": "solapamiento_resistencia",
+      "context": "sin solapamiento: máximo desde fuera 25,94 MPa (con membrana) y 23,58 (sin membrana); mínimo desde dentro 27,61 MPa (con membrana) y 29,72 (sin membrana)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 3.0,
+      "unit": "d de Cohen",
+      "metric": "cohens_d_fuera_vs_dentro",
+      "context": "d de Cohen con SD combinada, dentro vs fuera: 3,00 con membrana y 4,82 sin membrana",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.7e-05,
+      "unit": "p",
+      "metric": "welch_fuera_vs_dentro",
+      "context": "Welch dentro vs fuera con membrana: t = 6,80, p = 1,7×10⁻⁵ (paper: t = −6,80164, Tabla S4); sin membrana: t = 10,23, p = 3,7×10⁻⁸",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "t = −6,80164",
+        "our_calculation": "t = −6,80",
+        "discrepancy_pct": 0.0,
+        "reason": "mismo test de Welch"
+      }
+    },
+    {
+      "value": 1.78,
+      "unit": "MPa",
+      "metric": "efecto_membrana_resistencia",
+      "context": "efecto de la membrana en la resistencia: +1,78 MPa desde fuera (22,54 − 20,76; p = 0,14; d = 0,73) y +1,59 MPa desde dentro (36,09 − 34,51; p = 0,46; d = 0,34); el paper: \"Cannot reject null\"",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 2.23,
+      "unit": "veces",
+      "metric": "energia_total",
+      "context": "energía específica disipada: 14,09 ± 5,34 kJ/m³ desde fuera frente a 6,31 ± 1,86 kJ/m³ desde dentro; cociente 2,23 = 14,09 ÷ 6,31; Welch p = 0,002 (0,0021), d = 1,99",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "14,09 ± 5,34 y 6,31 ± 1,86 kJ/m³ (Tabla S3)",
+        "our_calculation": "igual",
+        "discrepancy_pct": 0.0,
+        "reason": "réplica exacta"
+      }
+    },
+    {
+      "value": 71,
+      "unit": "por ciento",
+      "metric": "fraccion_energia_membrana",
+      "context": "desde fuera, la membrana disipa 10,30 ± 4,92 kJ/m³ y la cáscara 3,80 ± 1,14 kJ/m³; parte de la membrana tira a tira: media 71 %, mediana 68 %, rango 60–85 %; 73 % con el cociente de medias (10,30 ÷ 14,09); membrana > cáscara en 9 de 9 tiras; Wilcoxon pareado p = 0,0039; d pareado (d_z) = 1,37, n = 9",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.33,
+      "unit": "mm",
+      "metric": "indice_muesca_membrana",
+      "context": "longitud de sensibilidad a la muesca Γ/σ de la membrana del emú: 0,33 mm = 0,526 kJ/m² ÷ 1,60 MPa (Γ de desgarro), puesto 3 de 16 materiales blandos tras corion (0,067 mm) y amnios (0,13 mm); con Γ de tensión (1,372 kJ/m²) 0,86 mm, que daría el puesto 6 de 16, pero frente a Γ de desgarro en casi todos los demás materiales (definiciones distintas)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 61,
+      "unit": "especies",
+      "metric": "especies_n",
+      "context": "Tabla S6: 62 filas = 61 especies de aves (el emú con 2 cáscaras: a/t = 0,282 y 0,331); la regresión usa la cáscara 2 del emú",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.3156,
+      "unit": "fracción",
+      "metric": "f_regresion",
+      "context": "recta por el origen a = f·t en 61 especies: f = 0,3156 (32 %), R² ajustado = 0,9549 (paper: 0,32 y 0,9549)",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "f = 0,32; R² ajustado = 0,9549",
+        "our_calculation": "f = 0,3156; R² ajustado = 0,9549",
+        "discrepancy_pct": 0.0,
+        "reason": "réplica exacta"
+      }
+    },
+    {
+      "value": 81,
+      "unit": "veces",
+      "metric": "rango_grosor",
+      "context": "grosor de cáscara de 25,5 µm (Metallura tyrianthina, colibrí) a 2.074 µm (avestruz): 81 = 2.074 ÷ 25,5",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.339,
+      "unit": "fracción",
+      "metric": "f_sin_avestruz",
+      "context": "sin el avestruz (punto de mayor palanca), f = 0,339 con 60 especies",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.27,
+      "unit": "rho de Spearman",
+      "metric": "spearman_t_f",
+      "context": "a/t frente al grosor de cáscara: Spearman ρ = 0,27, p = 0,034, n = 61 (relación débil)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.318,
+      "unit": "fracción",
+      "metric": "f_por_especie",
+      "context": "a/t por especie (n = 61): mediana 0,318, IQR 0,267–0,379, rango 0,160–0,724 (máximo Ortalis guttata, 0,72, un fragmento); 47 de 61 especies (77 %) con a/t entre 0,22 y 0,42 (±0,10 de 0,32)",
+      "source": "fact_sheet",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "demonstrate",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa"
+    },
+    {
+      "abstract_verb": "achieves",
+      "tier": "T1",
+      "cam_attenuator": "\"alcanza/logra\""
+    },
+    {
+      "abstract_verb": "Counterintuitively ... is lower",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa con número (36,09 vs 22,54 MPa)"
+    },
+    {
+      "abstract_verb": "mitigated by the three-dimensional geometry",
+      "tier": "T1",
+      "cam_attenuator": "atribuir al paper ('según los autores'); no verificable con las tablas"
+    },
+    {
+      "abstract_verb": "yield new insights / provide inspiration",
+      "tier": "T2",
+      "cam_attenuator": "'abre preguntas' / 'puede inspirar materiales'"
+    }
+  ],
+  "narrative_hooks": [
+    "Una tira de cáscara aguanta 1,6 veces más empujada desde dentro que desde fuera: justo al revés de lo que necesita un pollito",
+    "Desde fuera, romper la tira cuesta 2,23 veces más energía, y el 71 % lo pone la membrana, no la parte dura",
+    "La membrana del emú es la 3.ª más sensible a la muesca de 16 materiales blandos: un corte diminuto basta para rasgarla"
+  ],
+  "limitations": [
+    "Ensayos en tiras de cáscara (según los Métodos, 3,23 mm de ancho y 20 mm entre apoyos), no en huevos enteros; una sola especie (emú) y 9-10 tiras por condición",
+    "La protección por la geometría 3D del huevo y el debilitamiento de la unión cáscara-membrana en la incubación los afirma el paper y no son reproducibles con las tablas",
+    "Los 15 materiales de comparación de la Tabla S7 son valores de literatura; el puesto de la membrana depende de qué energía de fractura se use (desgarro: 3.º de 16; con tensión, la comparación mezcla definiciones)",
+    "Cada valor de la Tabla S6 sale de un fragmento por especie"
+  ],
+  "suggested_word_range": {
+    "min": 220,
+    "max": 270,
+    "reason": "4 claims verificados (yes) + 3 parciales, 17 números clave"
+  },
+  "notebook_slug": "2026-12-02-cascara-huevo-fuerte-pero-rompible",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-12-02-cascara-huevo-fuerte-pero-rompible/notebook.html",
+  "generated_at": "2026-12-02T18:18:16-05:00"
+}

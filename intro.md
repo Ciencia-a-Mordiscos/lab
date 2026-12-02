@@ -14,6 +14,14 @@ Aquí sí. Cada notebook toma un paper de Nature, Science o revistas similares, 
 
 <!-- LAB-INDEX:START — generado por lab-reindex.py; no editar a mano -->
 
+### La cáscara de huevo aguanta 1,6 veces más empujada desde dentro que desde fuera
+
+**Biología** · *Nature* · En 37 tiras de cáscara de emú dobladas hasta romperse, las cargadas desde dentro aguantan 1,60 veces más (36,09 frente a 22,54 MPa, d = 3,00) y ninguna se solapa con las de fuera. Desde fuera, romperlas cuesta 2,23 veces más energía, y la membrana pone el 71 % (9 de 9 tiras). La membrana es la 3.ª más sensible a la muesca de 16 materiales blandos, y en 61 especies de aves la capa de conos ocupa cerca del 32 % de la cáscara (R² ajustado = 0,9549). ⚠️ Son tiras, no huevos enteros, con 9-10 por condición; el papel de la forma del huevo y de la incubación lo afirma el paper y no se puede reproducir con las tablas.
+
+[Ver notebook](papers/2026-12-02-cascara-huevo-fuerte-pero-rompible/notebook) · [Leer más](papers/2026-12-02-cascara-huevo-fuerte-pero-rompible/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-02-cascara-huevo-fuerte-pero-rompible/notebook.ipynb)
+
+---
+
 ### La respiración nocturna separa a quienes toman antidepresivos con un AUROC de 0,84
 
 **Medicina** · *Nature Biomedical Engineering* · Un modelo de IA lee la respiración nocturna y, promediando las noches de cada persona, separa a quienes toman antidepresivos con un AUROC medio de 0,836 ± 0,033 en 4 cohortes (0,871 en la externa WSC). Va de 0,90–0,99 con ISRS e IRSN a 0,612 con bupropión, el puntaje sube con la dosis (ρ = 0,47, n = 48) y el primer REM llega 64 minutos más tarde en los usuarios (d = 0,88). ⚠️ Clasificador, no diagnóstico: con umbral 0,25 se escapa el 28 % de los usuarios y sale marcado el 15 % de los controles, y el 38,5 % de quienes toman benzodiacepinas. Estudio observacional; el modelo no es público y trabajamos con su Source Data.

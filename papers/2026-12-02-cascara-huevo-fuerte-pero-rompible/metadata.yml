@@ -1,0 +1,39 @@
+titulo: "La cáscara de huevo aguanta 1,6 veces más empujada desde dentro que desde fuera"
+titulo_corto: "Cáscara fuerte pero rompible"
+card_descripcion: |
+  En 37 tiras de cáscara de emú dobladas hasta romperse, las cargadas desde dentro aguantan 1,60 veces más (36,09 frente a 22,54 MPa, d = 3,00) y ninguna se solapa con las de fuera. Desde fuera, romperlas cuesta 2,23 veces más energía, y la membrana pone el 71 % (9 de 9 tiras). La membrana es la 3.ª más sensible a la muesca de 16 materiales blandos, y en 61 especies de aves la capa de conos ocupa cerca del 32 % de la cáscara (R² ajustado = 0,9549). ⚠️ Son tiras, no huevos enteros, con 9-10 por condición; el papel de la forma del huevo y de la incubación lo afirma el paper y no se puede reproducir con las tablas.
+fecha: 2026-12-02
+categoria: biologia
+tags: [huevos, aves, emú, cáscara, biomecánica, fractura, materiales, membrana, evolución]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1038/s41586-026-11323-8"
+    titulo: "The strong but breakable biomechanical design of the avian eggshell"
+    journal: Nature
+    autores: "Stoddard et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "flexion_emu_por_muestra.csv"
+    descripcion: "Flexión a tres puntos de tiras de cáscara de emú: carga pico, resistencia y energía disipada por tira (37 ensayos, 4 condiciones)"
+    fuente: "Supplementary Table 3 (MOESM1)"
+  - nombre: "microestructura_especies.csv"
+    descripcion: "Grosor de la cáscara y de la capa de conos mamilares en 61 especies de aves (62 filas: el emú con 2 cáscaras)"
+    fuente: "Supplementary Table 6 (MOESM1)"
+  - nombre: "materiales_blandos_fractura.csv"
+    descripcion: "Energía de fractura y resistencia de 16 materiales blandos (valores de literatura más la membrana del emú)"
+    fuente: "Supplementary Table 7 (MOESM1)"
+  - nombre: "parametros_emu_pollo.csv"
+    descripcion: "Parámetros de microestructura y resistencia del emú y la gallina (18 filas)"
+    fuente: "Supplementary Tables 5 y 8 (MOESM1)"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "flexion_emu_por_muestra.csv y demás tablas del SI (ensayos mecánicos de rotura, microestructura por especie y valores de literatura; sin dinámica que evolucione)"
+  falta: null
+  corto_id: null
+  corto_video: null

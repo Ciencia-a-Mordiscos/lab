@@ -844,6 +844,11 @@ chapters:
 - file: categorias/biologia
   title: "Biología"
   sections:
+  - file: papers/2026-12-02-cascara-huevo-fuerte-pero-rompible/README
+    title: "Cáscara fuerte pero rompible"
+    sections:
+    - file: papers/2026-12-02-cascara-huevo-fuerte-pero-rompible/notebook
+      title: Notebook
   - file: papers/2026-11-25-gen-extremofilo-sequia-cereales/README
     title: "Un gen de liquen contra la sequía"
     sections:

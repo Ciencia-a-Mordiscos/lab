@@ -1,5 +1,13 @@
 # Biología
 
+## La cáscara de huevo aguanta 1,6 veces más empujada desde dentro que desde fuera
+
+*Nature* · En 37 tiras de cáscara de emú dobladas hasta romperse, las cargadas desde dentro aguantan 1,60 veces más (36,09 frente a 22,54 MPa, d = 3,00) y ninguna se solapa con las de fuera. Desde fuera, romperlas cuesta 2,23 veces más energía, y la membrana pone el 71 % (9 de 9 tiras). La membrana es la 3.ª más sensible a la muesca de 16 materiales blandos, y en 61 especies de aves la capa de conos ocupa cerca del 32 % de la cáscara (R² ajustado = 0,9549). ⚠️ Son tiras, no huevos enteros, con 9-10 por condición; el papel de la forma del huevo y de la incubación lo afirma el paper y no se puede reproducir con las tablas.
+
+[Ver notebook](../papers/2026-12-02-cascara-huevo-fuerte-pero-rompible/notebook) · [Leer más](../papers/2026-12-02-cascara-huevo-fuerte-pero-rompible/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-02-cascara-huevo-fuerte-pero-rompible/notebook.ipynb)
+
+---
+
 ## Un gen prestado de un liquen: ¿cuánto grano más da el trigo en sequía?
 
 *Nature* · Un gen del hongo de un liquen que aguanta la sequía extrema, puesto en cinco variedades de trigo,
