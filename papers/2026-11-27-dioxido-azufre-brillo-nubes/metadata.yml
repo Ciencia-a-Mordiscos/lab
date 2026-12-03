@@ -12,7 +12,7 @@ fecha: 2026-11-27
 categoria: ecologia
 tags: [clima, nubes, aerosoles, dióxido de azufre, volcanes, satélite]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/9Cdyke-Pb1I"
 fuentes:
   - doi: "10.1038/s41561-026-02140-9"
     titulo: "Chemical processing of sulfur dioxide enhances cloud sensitivity to aerosols"
@@ -53,5 +53,5 @@ modelo_simulable:
   modelo: "Coagulación y formación de partículas nuevas en caja (PartMC-MOSAIC) sobre un soplo de pluma con 100 ppb de SO₂"
   referencia: "partmc_kilauea_100ppb.csv (CCN 0,1 %, CCN 0,3 % y número total, 3 escenarios, 24 h)"
   falta: "Distribución de tamaños inicial y química MOSAIC: el Zenodo 10.5281/zenodo.20041770 trae los .spec/.dat de configuración pero el modelo es código externo no verificado"
-  corto_id: null
-  corto_video: null
+  corto_id: 3233
+  corto_video: "https://youtube.com/shorts/9Cdyke-Pb1I"
