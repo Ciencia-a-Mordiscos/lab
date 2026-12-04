@@ -27,6 +27,6 @@ jupyter execute notebook.ipynb
 
 ## Links
 
-- **Video:** [Pendiente]
+- **Video:** [Ver en YouTube](https://youtube.com/shorts/JfiGfKnPDuE)
 - **Paper:** [Nature Climate Change — DOI: 10.1038/s41558-026-02800-z](https://doi.org/10.1038/s41558-026-02800-z)
 - **Datos originales:** [Zenodo 10.5281/zenodo.23299235](https://doi.org/10.5281/zenodo.23299235)
