@@ -6,7 +6,7 @@ fecha: 2026-11-30
 categoria: medicina
 tags: [agua potable, suministro intermitente, diarrea infantil, salud pública, India, odds ratio, modelos mixtos]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/MDAideidLSU"
 fuentes:
   - doi: "10.1038/s44221-026-00744-4"
     titulo: "Unpredictability of intermittent water supply and associations with child health in urban India"
@@ -29,5 +29,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "prevalencia_y_or_principal.csv (conteos y OR de la Table 1) y or_por_especificacion.csv (OR de las Tables S2–S4)"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3241
+  corto_video: "https://youtube.com/shorts/MDAideidLSU"

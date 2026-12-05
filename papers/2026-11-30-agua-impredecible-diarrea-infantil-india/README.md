@@ -27,6 +27,6 @@ Los N cuentan observaciones repetidas (hogar × ronda, con varios niños por hog
 
 ## Links
 
-- **Video:** [Pendiente]
+- **Video:** [Ver en YouTube](https://youtube.com/shorts/MDAideidLSU)
 - **Paper:** [Nature Water — DOI: 10.1038/s44221-026-00744-4](https://doi.org/10.1038/s44221-026-00744-4)
 - **Datos originales:** [Table 1](https://www.nature.com/articles/s44221-026-00744-4/tables/1) y [material suplementario (MOESM1)](https://static-content.springer.com/esm/art%3A10.1038%2Fs44221-026-00744-4/MediaObjects/44221_2026_744_MOESM1_ESM.pdf). Depósito anunciado en Figshare: [10.6084/m9.figshare.30350953](https://doi.org/10.6084/m9.figshare.30350953) (no publicado al 2026-11-30).
