@@ -38,6 +38,6 @@ Todo sale del *Source Data* del paper (MOESM12–MOESM16), reorganizado en CSV:
 
 ## Links
 
-- **Video:** [Pendiente]
+- **Video:** [Ver en YouTube](https://youtube.com/shorts/f57RKaGj_Ls)
 - **Paper:** [Nature Biomedical Engineering — DOI: 10.1038/s41551-026-01830-4](https://doi.org/10.1038/s41551-026-01830-4)
 - **Datos originales:** [Source Data del paper (Springer Nature)](https://static-content.springer.com/esm/art%3A10.1038%2Fs41551-026-01830-4/MediaObjects/41551_2026_1830_MOESM13_ESM.xlsx) · registros crudos en el [National Sleep Research Resource](https://sleepdata.org/datasets/shhs) bajo acuerdo de uso

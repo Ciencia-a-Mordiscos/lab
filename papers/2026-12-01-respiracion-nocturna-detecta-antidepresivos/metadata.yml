@@ -6,7 +6,7 @@ fecha: 2026-12-01
 categoria: medicina
 tags: [antidepresivos, adherencia, sueño, sueño REM, respiración, inteligencia artificial, biomarcador, AUROC, wearables]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/f57RKaGj_Ls"
 fuentes:
   - doi: "10.1038/s41551-026-01830-4"
     titulo: "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring"
@@ -62,5 +62,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "scores_por_dataset.csv y demás CSV del Source Data (puntajes de un clasificador ya entrenado, rasgos de sueño y series por persona)"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3243
+  corto_video: "https://youtube.com/shorts/f57RKaGj_Ls"
