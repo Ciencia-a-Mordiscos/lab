@@ -6,7 +6,7 @@ fecha: 2026-12-02
 categoria: biologia
 tags: [huevos, aves, emú, cáscara, biomecánica, fractura, materiales, membrana, evolución]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/-tWTREWMKr0"
 fuentes:
   - doi: "10.1038/s41586-026-11323-8"
     titulo: "The strong but breakable biomechanical design of the avian eggshell"
@@ -35,5 +35,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "flexion_emu_por_muestra.csv y demás tablas del SI (ensayos mecánicos de rotura, microestructura por especie y valores de literatura; sin dinámica que evolucione)"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3254
+  corto_video: "https://youtube.com/shorts/-tWTREWMKr0"
