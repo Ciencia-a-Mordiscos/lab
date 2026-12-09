@@ -1,0 +1,42 @@
+titulo: "¿Aguantan las celdas solares tándem el día a día de un auto?"
+titulo_corto: "Celdas tándem en el techo de un auto"
+card_descripcion: |
+  Una celda tándem de perovskita sobre silicio pasó 1.622 horas a 85 °C y 85 % de humedad, 1,47 veces
+  la prueba más larga de las 16 que reunieron los autores, y conservó el 86,8 % de su eficiencia:
+  13 de esos 16 tests conservan más, y su pérdida por cada 1.000 h (8,14 %) queda en la zona media.
+  Su 34,63 % certificado supera al máximo de la tabla por 0,05 puntos, y es el único trabajo con
+  prueba de vibración automotriz. En el techo de un auto, un micro-módulo conservó el 90,2 % tras
+  202 días. ⚠️ Los 20,2 km al día de un SUV y los 38,5 de un camión son simulaciones, y la tabla de
+  comparación la eligieron los propios autores.
+fecha: 2026-12-09
+categoria: tecnologia
+tags: [energia-solar, perovskita, celdas-tandem, autos-electricos, estabilidad, benchmark]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1038/s41586-026-11296-8"
+    titulo: "Perovskite/silicon tandem solar modules for automotive photovoltaics"
+    journal: Nature
+    autores: "Xu et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "benchmark_tandem_estabilidad.csv"
+    descripcion: "Benchmark de estabilidad: 54 tándem de la literatura (92 tests) y 4 dispositivos de este trabajo (7 tests), una fila por test (Table S1)"
+    fuente: "Supplementary Information (MOESM1, mismo DOI)"
+  - nombre: "vehiculos_superficies.csv"
+    descripcion: "Superficies con celdas de 4 vehículos simulados (auto, SUV, furgoneta, camión pesado): dimensiones, celdas y consumo (Table S2)"
+    fuente: "Supplementary Information (MOESM1, mismo DOI)"
+  - nombre: "cifras_paper_vipv.csv"
+    descripcion: "71 cifras del texto: certificaciones, estabilidad, campo en Ordos, simulaciones por ciudad y global, y versión de revisión"
+    fuente: "Texto del paper (acceso abierto), SI Fig. S46 y Peer Review File (MOESM2)"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "benchmark_tandem_estabilidad.csv (tests de estabilidad de la literatura), vehiculos_superficies.csv (configuración de paneles) y cifras_paper_vipv.csv (salidas publicadas de la simulación, sin la irradiancia de entrada)"
+  falta: null
+  corto_id: null
+  corto_video: null

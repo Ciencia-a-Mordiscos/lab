@@ -1,5 +1,19 @@
 # Tecnología
 
+## ¿Aguantan las celdas solares tándem el día a día de un auto?
+
+*Nature* · Una celda tándem de perovskita sobre silicio pasó 1.622 horas a 85 °C y 85 % de humedad, 1,47 veces
+la prueba más larga de las 16 que reunieron los autores, y conservó el 86,8 % de su eficiencia:
+13 de esos 16 tests conservan más, y su pérdida por cada 1.000 h (8,14 %) queda en la zona media.
+Su 34,63 % certificado supera al máximo de la tabla por 0,05 puntos, y es el único trabajo con
+prueba de vibración automotriz. En el techo de un auto, un micro-módulo conservó el 90,2 % tras
+202 días. ⚠️ Los 20,2 km al día de un SUV y los 38,5 de un camión son simulaciones, y la tabla de
+comparación la eligieron los propios autores.
+
+[Ver notebook](../papers/2026-12-09-tandem-perovskita-silicio-autos/notebook) · [Leer más](../papers/2026-12-09-tandem-perovskita-silicio-autos/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-09-tandem-perovskita-silicio-autos/notebook.ipynb)
+
+---
+
 ## RFdiffusion3: colocar átomos, no fragmentos
 
 *Science* · Diseñar una enzima desde cero es un problema de sujeción: te dan el sitio activo y tienes que

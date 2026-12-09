@@ -1,0 +1,72 @@
+grupo,metrica,valor,error,unidad,fuente,nota
+certificado,pce_tandem_pequena,34.63,,%,paper,"98,20 mm2; FF 86,67 %"
+certificado,ff_tandem_pequena,86.67,,%,paper,
+certificado,area_tandem_pequena,98.2,,mm2,paper,
+certificado,pce_tandem_grande,30.13,,%,paper,"19.625,74 mm2"
+certificado,voc_tandem_grande,1.957,,V,paper,
+certificado,area_tandem_grande,19625.74,,mm2,paper,
+certificado,pce_modulo,28.01,,%,paper,TÜV SÜD
+certificado,pmax_modulo,133.26,,W,paper,
+certificado,area_modulo,4758.32,,cm2,paper,
+certificado,voc_modulo,11.94,,V,paper,
+certificado,ff_modulo,73.38,,%,paper,
+certificado,pce_wbg_simple,23.35,,%,paper,"celda perovskita sola, no certificada"
+estabilidad,t90_psc_control,316,,h,paper,"WBG sin encapsular, MPP N2"
+estabilidad,t90_psc_dcpi,1293,,h,paper,"WBG sin encapsular, MPP N2"
+estabilidad,t90_tandem_dcpi,1034,,h,paper,sin encapsular
+estabilidad,ea_ion_control,0.582,,eV,paper,
+estabilidad,ea_ion_dcpi,0.698,,eV,paper,
+campo,micro_retencion_reverse,90.2,,%,paper,"202 d, 4.848 h"
+campo,micro_retencion_forward,87.7,,%,paper,
+campo,micro_pce_inicial,30.93,,%,paper,~5 cm2
+campo,irradiancia_pico_min,66,,W/m2,paper,
+campo,irradiancia_pico_max,1202,,W/m2,paper,
+campo,modulo_dias,51,,d,paper,
+campo,modulo_potencia_pico_densidad,217.9,,W/m2,paper,
+campo,modulo_energia_dia_max,0.735,,kWh,paper,"1,54 kWh/m2"
+campo,modulo_energia_dia_max_area,1.54,,kWh/m2,paper,
+campo,modulo_energia_dia_media,0.564,,kWh,paper,
+campo,modulo_energia_dia_media_area,1.19,,kWh/m2/d,paper,
+campo,modulo_autonomia_suv_area,5.93,,km/m2/d,paper,SUV
+campo,modulo_p800_inicial,90.5,,W,paper,
+campo,modulo_p800_51d,82.8,,W,paper,
+campo,vibracion_celda1,98.8,,%,paper,3 ejes
+campo,vibracion_celda2,97.7,,%,paper,protocolo completo
+sim_suv_ordos,energia_techo_capo,678.25,,kWh,paper,media; 273 d
+sim_suv_ordos,energia_lado_derecho,98.5,,kWh,paper,media
+sim_suv_ordos,energia_lado_izquierdo,88.0,,kWh,paper,media
+sim_suv_ordos,energia_total_superior,978.1,,kWh,paper,límite superior (37 %)
+sim_suv_ordos,energia_dia_superior,3.58,,kWh/d,paper,
+sim_suv_ordos,autonomia_dia_superior,17.9,,km/d,paper,"0,2 kWh/km"
+sim_suv_ordos,energia_dia_nublado,0.16,,kWh/d,paper,escenario superior
+sim_suv_ordos,energia_dia_despejado,8.01,,kWh/d,paper,escenario superior
+sim_suv_ordos,irradiacion_lado_izq_rel,0.62,,x techo,paper,SI Fig. S46
+sim_suv_ordos,irradiacion_lado_der_rel,0.68,,x techo,paper,SI Fig. S46
+sim_suv_ordos,factor_lateral_modelo,0.65,,x techo,paper,SI Fig. S46
+sim_ciudades,hdv_cdmx_energia_anual,27999,3496,kWh/año,paper,2025
+sim_ciudades,hdv_cdmx_autonomia_dia,51.1,6.4,km/d,paper,2025
+sim_ciudades,hdv_londres_energia_anual,14484,1725,kWh/año,paper,2025
+sim_ciudades,pc_la_autonomia_anual,7825,1006,km/año,paper,2025
+sim_ciudades,hdv_la_autonomia_anual,15657,1908,km/año,paper,2025
+sim_ciudades,hdv_moscu_abr_sep,10404,1241,kWh,paper,2025
+sim_ciudades,hdv_moscu_resto,2327,302,kWh,paper,2025
+sim_global,pc_anual,7018.4,,km/año,paper,
+sim_global,pc_dia,19.2,,km/d,paper,
+sim_global,pc_australia_anual,8733.7,,km/año,paper,
+sim_global,pc_reino_unido_anual,4749.8,,km/año,paper,
+sim_global,suv_dia,20.2,,km/d,paper,abstract
+sim_global,lcv_dia,23.8,,km/d,paper,
+sim_global,hdv_dia,38.5,,km/d,paper,abstract
+peer_review,pc_anual,5670.7,,km/año,peer_review,"versión de revisión; publicado 7.018,4"
+peer_review,pc_dia,15.5,,km/d,peer_review,"versión de revisión; publicado 19,2"
+peer_review,suv_anual,7369.5,,km/año,peer_review,
+peer_review,lcv_anual,8702.9,,km/año,peer_review,
+peer_review,hdv_anual,14036.7,,km/año,peer_review,
+peer_review,hdv_cdmx_autonomia_anual,18666,2958,km/año,peer_review,
+peer_review,hdv_cdmx_autonomia_dia,51.1,8.1,km/d,peer_review,"publicado ±6,4"
+peer_review,pc_la_autonomia_anual,7824,1277,km/año,peer_review,publicado 7.825 ± 1.006
+peer_review,suv_la_autonomia_anual,8216,1340,km/año,peer_review,
+peer_review,lcv_la_autonomia_anual,9707,1517,km/año,peer_review,
+peer_review,hdv_la_autonomia_anual,15657,2422,km/año,peer_review,publicado ±1.908
+peer_review,pc_la_dia,21.4,3.5,km/d,peer_review,
+peer_review,suv_la_dia,22.5,3.7,km/d,peer_review,

@@ -14,6 +14,20 @@ Aquí sí. Cada notebook toma un paper de Nature, Science o revistas similares, 
 
 <!-- LAB-INDEX:START — generado por lab-reindex.py; no editar a mano -->
 
+### ¿Aguantan las celdas solares tándem el día a día de un auto?
+
+**Tecnología** · *Nature* · Una celda tándem de perovskita sobre silicio pasó 1.622 horas a 85 °C y 85 % de humedad, 1,47 veces
+la prueba más larga de las 16 que reunieron los autores, y conservó el 86,8 % de su eficiencia:
+13 de esos 16 tests conservan más, y su pérdida por cada 1.000 h (8,14 %) queda en la zona media.
+Su 34,63 % certificado supera al máximo de la tabla por 0,05 puntos, y es el único trabajo con
+prueba de vibración automotriz. En el techo de un auto, un micro-módulo conservó el 90,2 % tras
+202 días. ⚠️ Los 20,2 km al día de un SUV y los 38,5 de un camión son simulaciones, y la tabla de
+comparación la eligieron los propios autores.
+
+[Ver notebook](papers/2026-12-09-tandem-perovskita-silicio-autos/notebook) · [Leer más](papers/2026-12-09-tandem-perovskita-silicio-autos/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-09-tandem-perovskita-silicio-autos/notebook.ipynb)
+
+---
+
 ### La cáscara de huevo aguanta 1,6 veces más empujada desde dentro que desde fuera
 
 **Biología** · *Nature* · En 37 tiras de cáscara de emú dobladas hasta romperse, las cargadas desde dentro aguantan 1,60 veces más (36,09 frente a 22,54 MPa, d = 3,00) y ninguna se solapa con las de fuera. Desde fuera, romperlas cuesta 2,23 veces más energía, y la membrana pone el 71 % (9 de 9 tiras). La membrana es la 3.ª más sensible a la muesca de 16 materiales blandos, y en 61 especies de aves la capa de conos ocupa cerca del 32 % de la cáscara (R² ajustado = 0,9549). ⚠️ Son tiras, no huevos enteros, con 9-10 por condición; el papel de la forma del huevo y de la incubación lo afirma el paper y no se puede reproducir con las tablas.

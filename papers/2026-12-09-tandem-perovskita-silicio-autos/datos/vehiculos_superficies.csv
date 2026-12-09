@@ -1,0 +1,13 @@
+vehiculo,superficie,largo_m,ancho_m,orientacion,celdas_lado_largo,celdas_lado_corto,n_celdas,area_celdas_m2,area_montable_m2,n_superficies,consumo_kwh_km_tabla,consumo_kwh_km_texto
+PC,techo,1.5,1.3,H,6,11,66,1.4553,1.95,1,0.1618,0.16
+PC,lateral_c_u,1.6,0.5,V,6,4,24,0.5292,0.8,2,0.1618,0.16
+PC,capo,1.2,1.0,H,5,8,40,0.882,1.2,1,0.1618,0.16
+PC,trasera,1.0,0.5,H,2,9,18,0.3969,0.5,1,0.1618,0.16
+SUV,techo,2.0,1.5,H,8,12,96,2.1168,3.0,1,0.2019,0.2
+SUV,lateral_c_u,1.9,0.5,V,8,4,32,0.7056,0.95,2,0.2019,0.2
+SUV,capo,1.4,1.1,H,6,9,54,1.1907,1.54,1,0.2019,0.2
+LCV,techo,2.5,1.7,H,11,14,154,3.3957,4.25,1,0.302,0.3
+LCV,lateral_c_u,2.0,1.5,V,9,12,108,2.3814,3.0,2,0.302,0.3
+LCV,trasera,2.0,1.0,V,9,8,72,1.5876,2.0,1,0.302,0.3
+HDV,techo,12,2.4,H,50,20,1000,22.05,28.8,1,1.5021,1.5
+HDV,lateral_c_u,12,2.6,V,12,110,1320,29.106,31.2,2,1.5021,1.5

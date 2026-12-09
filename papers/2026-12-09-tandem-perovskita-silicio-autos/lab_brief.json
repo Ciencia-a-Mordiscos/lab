@@ -1,0 +1,297 @@
+{
+  "version": "1.0",
+  "paper_id": 3278,
+  "doi": "10.1038/s41586-026-11296-8",
+  "paper_type": "experimental",
+  "study_design": "experimental",
+  "species": "n/a",
+  "verification_table": [
+    {
+      "claim": "Ninguna tándem de la tabla pasó tanto tiempo en calor húmedo",
+      "supported": "yes",
+      "detail": "1.622 h frente a un máximo de 1.100 h en 16 tests de la literatura (1,47 veces). Tabla curada por los autores",
+      "metric": "dh_ratio_horas_este_vs_max_lit",
+      "certainty_tier": "T1",
+      "abstract_verb": "demonstrate",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "Por cada 1.000 h de calor húmedo pierde menos que la mediana de la literatura",
+      "supported": "partial",
+      "detail": "8,14 % frente a 9,9 % de mediana (IQR 7,03–13,22 %); 5 de 16 pierden menos; en eficiencia final 13 de 16 conservan más que su 86,8 %. Pérdida lineal = simplificación",
+      "metric": "dh_perdida_kh_este",
+      "certainty_tier": "T1",
+      "abstract_verb": "demonstrate",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "La celda pequeña tiene la eficiencia más alta de la tabla",
+      "supported": "partial",
+      "detail": "34,63 % frente a 34,58 %: 0,05 puntos. Eficiencias de la literatura reportadas, no siempre certificadas; el campo ya alcanzó cerca de 35 % certificado (texto del paper)",
+      "metric": "pce_lit_max",
+      "certainty_tier": "T1",
+      "abstract_verb": "enables",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "Es el único trabajo de la tabla con prueba de vibración automotriz",
+      "supported": "yes",
+      "detail": "0 de 92 tests de la literatura; aquí 98,8 % y 97,7 % (n = 2 celdas)",
+      "metric": "n_lit_vibracion",
+      "certainty_tier": "T1",
+      "abstract_verb": "demonstrate",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "El micro-módulo en el auto hizo la segunda prueba exterior más larga de la tabla",
+      "supported": "yes",
+      "detail": "4.848 h (202 días) con 90,2 %; la única más larga (5.760 h) reporta otra métrica. n = 1 micro-módulo en un auto",
+      "metric": "isos_o_lit_n_mas_largo_que_4848",
+      "certainty_tier": "T1",
+      "abstract_verb": "demonstrate",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "Las cuentas del módulo en el auto cuadran",
+      "supported": "yes",
+      "detail": "133,26 W ÷ 0,4758 m² = 28,01 %; 0,564 kWh al día ÷ 0,4758 m² ÷ 0,2 kWh/km = 5,93 km por m² al día; 82,8 ÷ 90,5 W = 91,49 %",
+      "metric": "autonomia_suv_km_m2_d_recomputada",
+      "certainty_tier": "T1",
+      "abstract_verb": "enables",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "Las autonomías de 20,2 km al día (SUV) y 38,5 km al día (camión pesado) son simulaciones",
+      "supported": "yes",
+      "detail": "Eficiencias de celda supuestas de 27 a 37 % (texto del paper: «bounded between approximately 27% and approximately 37%») y la configuración de la Table S2; en el auto se midió un solo módulo de 0,4758 m²",
+      "metric": "vehiculos",
+      "certainty_tier": "T2",
+      "abstract_verb": "predict",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "En la simulación, el camión pesado rinde menos autonomía por m² de celdas",
+      "supported": "yes",
+      "detail": "0,48 km al día por m² frente a 4,28 del SUV; 17,0 veces su área, 7,5 veces su consumo por km. Área derivada por nosotros de la Table S2",
+      "metric": "hdv_vs_suv_km_d",
+      "certainty_tier": "T2",
+      "abstract_verb": "predict",
+      "effect_size": null,
+      "supported_by_data": true
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 1622,
+      "unit": "h",
+      "metric": "dh_este_horas",
+      "context": "Calor húmedo (85 °C, 85 % HR): la celda de 34,63 % pasó 1.622 horas y conservó el 86,8 % (abstract; Table S1)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.47,
+      "unit": "veces",
+      "metric": "dh_ratio_horas_este_vs_max_lit",
+      "context": "1,47 veces = 1.622 h ÷ 1.100 h, la prueba más larga de 16 tests de calor húmedo de la literatura (Table S1)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 13,
+      "unit": "tests",
+      "metric": "dh_lit_retencion_mayor_86_8_n",
+      "context": "13 de 16 tests de calor húmedo de la literatura conservan más que el 86,8 %; mediana 90,45 % (IQR 87,75–94,25 %)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 8.14,
+      "unit": "% por cada 1.000 h",
+      "metric": "dh_perdida_kh_este",
+      "context": "Celda grande de 19.625,74 mm² (196 cm²). Pérdida lineal por cada 1.000 h = (100 − 86,8) ÷ 1.622 × 1.000 = 8,14 %; literatura mediana 9,9 % (IQR 7,03–13,22 %); celda grande (30,13 %) 89,0 % tras 1.296 h = 8,49 %. Simplificación didáctica, no métrica estándar",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 5,
+      "unit": "tests",
+      "metric": "dh_perdida_kh_lit_n_menor_que_este",
+      "context": "5 de 16 tests de calor húmedo de la literatura pierden menos de 8,14 % por cada 1.000 h",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 4848,
+      "unit": "h",
+      "metric": "isos_o_lit_n_mas_largo_que_4848",
+      "context": "Micro-módulo de 5 cm² en el techo del auto: 4.848 h (202 días), conserva 90,2 %; segunda prueba exterior más larga de 10 en la tabla; la única más larga (5.760 h) reporta otra métrica (80 % de rendimiento corregido por temperatura). Módulo grande: 1.224 h (51 días), 91,5 %; 4 pruebas exteriores de la literatura duraron más",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0,
+      "unit": "tests",
+      "metric": "n_lit_vibracion",
+      "context": "Vibración automotriz ISO 16750-3: 0 de 92 tests de la literatura; este trabajo 98,8 % y 97,7 % en 2 celdas",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 28.01,
+      "unit": "%",
+      "metric": "pce_modulo_recomputado",
+      "context": "Módulo certificado de 4.758 cm² (0,4758 m²): 133,26 W ÷ (0,4758 m² × 1.000 W/m²) = 28,006 % ≈ 28,01 %",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "28,01 %",
+        "our_calculation": "28,006 %",
+        "discrepancy_pct": 0.0,
+        "reason": "redondeo"
+      }
+    },
+    {
+      "value": 1.19,
+      "unit": "kWh por m² al día",
+      "metric": "area_modulo_m2",
+      "context": "Módulo de 0,4758 m² en el techo del auto en Ordos (Mongolia Interior): 0,564 kWh al día en promedio (1,19 kWh por m²) durante 51 días",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 5.93,
+      "unit": "km por m² al día",
+      "metric": "autonomia_suv_km_m2_d_recomputada",
+      "context": "0,564 kWh al día ÷ 0,4758 m² ÷ 0,2 kWh/km = 5,93 km por m² al día; 82,8 W ÷ 90,5 W = 91,49 %",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "5,93 km m⁻² d⁻¹",
+        "our_calculation": "5,926",
+        "discrepancy_pct": 0.0,
+        "reason": "redondeo"
+      }
+    },
+    {
+      "value": 34.58,
+      "unit": "%",
+      "metric": "pce_lit_max",
+      "context": "La tándem más eficiente de la literatura en la tabla: 34,58 %; este trabajo 34,63 % (+0,05 puntos); 0 de 54 la superan",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 31.44,
+      "unit": "%",
+      "metric": "pce_lit_mediana",
+      "context": "54 tándem de la literatura: mediana 31,44 %, IQR 30,54–32,98 %, rango 20,7–34,58 %",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 5,
+      "unit": "tándem",
+      "metric": "n_dispositivos_lit_con_damp_heat_y_pce_ge_33",
+      "context": "14 tándem de la literatura con 33 % o más; 5 de ellas pasaron por calor húmedo",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.91,
+      "unit": "veces",
+      "metric": "hdv_vs_suv_km_d",
+      "context": "Camión pesado vs SUV (simulación global): 38,5 frente a 20,2 km al día = 1,91 veces; área de celdas 80,26 frente a 4,72 m² = 17,0 veces; consumo 1,5 frente a 0,2 kWh/km = 7,5 veces. Área derivada de la Table S2",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.48,
+      "unit": "km al día por m²",
+      "metric": "vehiculos",
+      "context": "km al día por m² de celdas: auto 19,2 ÷ 3,79 = 5,06; SUV 20,2 ÷ 4,72 = 4,28; furgoneta 2,44; camión pesado 38,5 ÷ 80,26 = 0,48. Área derivada de la Table S2",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 15.5,
+      "unit": "km al día",
+      "metric": "pc_global_pr_km_d",
+      "context": "Peer Review File: promedio global del auto en la versión de revisión 5.670,7 km/año = 15,5 km al día; publicado 7.018,4 km/año = 19,2 km al día (24 % más); SUV, furgoneta y camión sin cambio",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "19,2 km/día (publicado)",
+        "our_calculation": "15,5 km/día (revisión)",
+        "discrepancy_pct": 23.8,
+        "reason": "cambio entre la versión de revisión y la publicada, no explicado en el texto"
+      }
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "demonstrate",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa: 'demostraron una estrategia que estabiliza'"
+    },
+    {
+      "abstract_verb": "could",
+      "tier": "T3",
+      "cam_attenuator": "'podrían superar' — se refiere al campo en general, no a este trabajo"
+    },
+    {
+      "abstract_verb": "enables",
+      "tier": "T1",
+      "cam_attenuator": "'permite' — afirmación directa sobre las eficiencias certificadas"
+    },
+    {
+      "abstract_verb": "identify",
+      "tier": "T1",
+      "cam_attenuator": "'identificaron' (comparando aditivos)"
+    },
+    {
+      "abstract_verb": "predict",
+      "tier": "T2",
+      "cam_attenuator": "'las simulaciones estiman/proyectan' — NUNCA 'los autos ganan 20 km al día'"
+    },
+    {
+      "abstract_verb": "supporting",
+      "tier": "T2",
+      "cam_attenuator": "'respaldan como ruta auxiliar' — NO 'solución', NO 'autos solares'"
+    },
+    {
+      "abstract_verb": "transformative",
+      "tier": "T2",
+      "cam_attenuator": "marco de los autores sobre el campo VIPV; no escalar a 'revolución'"
+    }
+  ],
+  "narrative_hooks": [
+    "1.622 horas a 85 °C y 85 % de humedad: ninguna tándem de la tabla de los autores pasó tanto tiempo en ese horno, aunque 13 de 16 conservan más eficiencia",
+    "Un camión pesado suma más km al día que un SUV solo porque tiene 17 veces más área de celdas: por m² rinde 0,48 km frente a 4,28",
+    "En la versión que vieron los revisores, el promedio global del auto era 15,5 km al día; en la publicada, 19,2"
+  ],
+  "limitations": [
+    "La Table S1 es una selección de los autores, no una revisión sistemática; las eficiencias de la literatura son reportadas, no siempre certificadas",
+    "Las pruebas no se comparan entre familias, y dentro de una familia cambian área, encapsulado y condiciones",
+    "La pérdida por cada 1.000 h supone caída lineal: simplificación didáctica, no métrica estándar",
+    "Campo: un módulo y un micro-módulo en un solo auto (n = 1); vibración en 2 celdas",
+    "Las autonomías por vehículo son simulaciones con eficiencias de celda supuestas de 27 a 37 %; la irradiancia de entrada no está publicada",
+    "No hay datos del experimento con y sin DCPI: el efecto de la molécula no se reproduce en el notebook",
+    "El 34,63 % no es récord mundial: el campo ya alcanzó cerca de 35 % certificado"
+  ],
+  "suggested_word_range": {
+    "min": 220,
+    "max": 270,
+    "reason": "6 claims yes + 2 partial, 16 números clave"
+  },
+  "notebook_slug": "2026-12-09-tandem-perovskita-silicio-autos",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-12-09-tandem-perovskita-silicio-autos/notebook.html",
+  "generated_at": "2026-12-09T18:20:32-05:00"
+}

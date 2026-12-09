@@ -1151,6 +1151,11 @@ chapters:
 - file: categorias/tecnologia
   title: "Tecnología"
   sections:
+  - file: papers/2026-12-09-tandem-perovskita-silicio-autos/README
+    title: "Celdas tándem en el techo de un auto"
+    sections:
+    - file: papers/2026-12-09-tandem-perovskita-silicio-autos/notebook
+      title: Notebook
   - file: papers/2026-11-27-rfdiffusion3-sitios-activos-atomicos/README
     title: "RFdiffusion3 y los sitios activos"
     sections:
