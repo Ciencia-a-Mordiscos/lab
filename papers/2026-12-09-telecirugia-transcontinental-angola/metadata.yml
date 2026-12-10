@@ -1,0 +1,36 @@
+titulo: "¿Se puede operar a alguien desde el otro lado del Atlántico?"
+titulo_corto: "Telecirugía Orlando–Luanda"
+card_descripcion: |
+  Desde Orlando, un cirujano operó con un robot a 10 pacientes en Luanda: la señal recorrió más de 11.500 km en cada sentido y tardó de media 143,6 ms en ir y volver en enero, con un pico de 158 ms, 42 ms por debajo de la referencia de 200 ms del estudio. Cero interrupciones de red y cero complicaciones registradas (⚠️ con n = 10, una tasa real de hasta el 30,8 % sigue siendo compatible; ⚠️ sin grupo de cirugía local, no dice si es igual de segura).
+fecha: 2026-12-09
+categoria: medicina
+tags: [telecirugía, cirugía robótica, cáncer de próstata, latencia, fibra óptica, ensayo clínico, Angola]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1038/s41586-026-11441-3"
+    titulo: "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial"
+    journal: Nature
+    autores: "Patel et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "pacientes.csv"
+    descripcion: "Datos clínicos, patología y complicaciones de los 10 pacientes (Tables 1 y 3)"
+    fuente: "Tablas del artículo (Nature)"
+  - nombre: "perioperatorio.csv"
+    descripcion: "Tiempos por fase de quirófano, sangrado estimado y complicaciones (Table 2)"
+    fuente: "Tablas del artículo (Nature)"
+  - nombre: "red_por_caso.csv"
+    descripcion: "Latencia ida y vuelta, pérdida de paquetes y video por caso (Tables 4 y 5)"
+    fuente: "Tablas del artículo (Nature)"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "tablas por paciente y por caso: latencia de red, tiempos de quirófano, patología y complicaciones"
+  falta: null
+  corto_id: null
+  corto_video: null

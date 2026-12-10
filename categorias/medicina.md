@@ -1,5 +1,13 @@
 # Medicina
 
+## ¿Se puede operar a alguien desde el otro lado del Atlántico?
+
+*Nature* · Desde Orlando, un cirujano operó con un robot a 10 pacientes en Luanda: la señal recorrió más de 11.500 km en cada sentido y tardó de media 143,6 ms en ir y volver en enero, con un pico de 158 ms, 42 ms por debajo de la referencia de 200 ms del estudio. Cero interrupciones de red y cero complicaciones registradas (⚠️ con n = 10, una tasa real de hasta el 30,8 % sigue siendo compatible; ⚠️ sin grupo de cirugía local, no dice si es igual de segura).
+
+[Ver notebook](../papers/2026-12-09-telecirugia-transcontinental-angola/notebook) · [Leer más](../papers/2026-12-09-telecirugia-transcontinental-angola/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-09-telecirugia-transcontinental-angola/notebook.ipynb)
+
+---
+
 ## ¿Qué tan rápido creció el dengue en el mundo?
 
 *Nature* · En 1990 se reportaron unos 433.000 casos de dengue; en 2024, 14,7 millones. Con 35 años de vigilancia reconstruida en 143 países, los casos reportados crecen un 9,0 % al año ajustado por población (⚠️ parte es, probablemente, mejor vigilancia). Crece más rápido donde el dengue llegó hace poco (⚠️ el cálculo asume cero casos antes de la llegada) y las epidemias de distintos países van cada vez más al compás.

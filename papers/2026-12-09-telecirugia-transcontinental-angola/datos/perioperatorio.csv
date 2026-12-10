@@ -1,0 +1,11 @@
+paciente,trocares_y_acoplamiento_min,consola_min,extraccion_y_cierre_min,quirofano_total_min,sangrado_estimado_ml,complicacion_intraop,complicacion_postop,extubacion_desde_incision_min
+P1,15.0,85.0,15.0,135.0,75.0,No,No,110.0
+P2,12.0,80.0,14.0,120.0,55.0,No,No,95.0
+P3,16.0,90.0,15.0,130.0,100.0,No,No,115.0
+P4,12.0,55.0,14.0,90.0,50.0,No,No,77.0
+P5,14.0,60.0,15.0,105.0,50.0,No,No,80.0
+P6,14.0,85.0,17.0,130.0,100.0,No,No,120.0
+P7,15.0,67.0,15.0,122.0,50.0,No,No,90.0
+P8,14.0,65.0,15.0,120.0,50.0,No,No,92.0
+P9,15.0,67.0,13.0,125.0,50.0,No,No,95.0
+P10,14.0,65.0,15.0,125.0,50.0,No,No,90.0

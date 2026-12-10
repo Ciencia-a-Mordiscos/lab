@@ -1,0 +1,11 @@
+paciente,edad_anios,imc,antecedente_familiar,tacto_rectal_ct,shim,aua,psa_preop_ng_ml,gleason_biopsia,pirads,lesion_rm,cilindros_positivos,cilindros_total,volumen_prostata_rm_cm3,estancia_dias,sonda_foley_dias,gleason_patologia,volumen_tumoral_pct,estadio_patologico,ganglios,margen_positivo,peso_pieza_g,psa_6sem_ng_ml,complicacion_7d,complicacion_30d,complicacion_periop
+P1,67.0,27.0,No,T1c,15.0,2.0,6.39,3 + 3,3.0,ninguna,7,13,30.0,2.0,7.0,3 + 3,20.0,pT2c,Nx,No,40.0,0.001,No,No,No
+P2,55.0,33.8,Yes,T2aL,16.0,1.0,17.0,3 + 3,3.0,ninguna,1,12,25.0,2.0,7.0,4 + 3,60.0,pT2c,Nx,No,52.0,0.001,No,No,No
+P3,59.0,24.6,No,T2bL,,14.0,12.0,3 + 3,4.0,izquierda,2,12,50.0,2.0,7.0,4 + 5,50.0,pT3a,Nx,Yes,50.0,0.001,No,No,No
+P4,56.0,26.0,No,T1c,4.0,2.0,8.6,3 + 3,3.0,izquierda,1,12,25.0,2.0,7.0,3 + 3,60.0,pT2c,Nx,No,29.0,0.001,No,No,No
+P5,59.0,27.0,No,T2aR,17.0,3.0,18.0,3 + 3,2.0,ninguna,10,12,55.0,2.0,7.0,3 + 3,70.0,pT2c,N1,No,65.0,0.001,No,No,No
+P6,53.0,35.0,No,T1c,21.0,9.0,35.0,3 + 4,1.0,ninguna,4,12,10.0,2.0,7.0,3 + 4,60.0,pT3b,Nx,No,29.0,0.001,No,No,No
+P7,69.0,21.2,No,T2bR,21.0,7.0,18.4,3 + 3,4.0,derecha,5,12,10.0,2.0,7.0,3 + 4,40.0,pT2b,Nx,No,47.0,0.001,No,No,No
+P8,70.0,23.0,No,T1c,4.0,7.0,15.0,3 + 3,1.0,ninguna,1,12,40.0,2.0,7.0,3 + 4,30.0,pT2b,Nx,No,49.0,0.001,No,No,No
+P9,63.0,20.0,No,T1c,21.0,9.0,7.71,3 + 3,1.0,ninguna,4,12,32.0,2.0,7.0,3 + 4,30.0,pT2a,Nx,No,56.0,0.001,No,No,No
+P10,66.0,23.0,No,T3aR,21.0,7.0,26.9,3 + 4,5.0,derecha,4,12,17.0,2.0,7.0,3 + 5,30.0,pT2b,Nx,No,53.0,0.001,No,No,No

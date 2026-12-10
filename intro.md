@@ -14,6 +14,14 @@ Aquí sí. Cada notebook toma un paper de Nature, Science o revistas similares, 
 
 <!-- LAB-INDEX:START — generado por lab-reindex.py; no editar a mano -->
 
+### ¿Se puede operar a alguien desde el otro lado del Atlántico?
+
+**Medicina** · *Nature* · Desde Orlando, un cirujano operó con un robot a 10 pacientes en Luanda: la señal recorrió más de 11.500 km en cada sentido y tardó de media 143,6 ms en ir y volver en enero, con un pico de 158 ms, 42 ms por debajo de la referencia de 200 ms del estudio. Cero interrupciones de red y cero complicaciones registradas (⚠️ con n = 10, una tasa real de hasta el 30,8 % sigue siendo compatible; ⚠️ sin grupo de cirugía local, no dice si es igual de segura).
+
+[Ver notebook](papers/2026-12-09-telecirugia-transcontinental-angola/notebook) · [Leer más](papers/2026-12-09-telecirugia-transcontinental-angola/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-09-telecirugia-transcontinental-angola/notebook.ipynb)
+
+---
+
 ### ¿Aguantan las celdas solares tándem el día a día de un auto?
 
 **Tecnología** · *Nature* · Una celda tándem de perovskita sobre silicio pasó 1.622 horas a 85 °C y 85 % de humedad, 1,47 veces

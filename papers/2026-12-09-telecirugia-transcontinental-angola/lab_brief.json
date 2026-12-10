@@ -1,0 +1,345 @@
+{
+  "version": "1.0",
+  "paper_id": 3284,
+  "doi": "10.1038/s41586-026-11441-3",
+  "paper_type": "experimental",
+  "study_design": "experimental",
+  "species": "human",
+  "verification_table": [
+    {
+      "claim": "Las 10 cirugías se completaron sin interrupciones de la red",
+      "supported": "yes",
+      "detail": "Tabla 5 del paper: 0 interrupciones y 0 cuadros de video perdidos en los 10 casos; coincide con el abstract.",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "effect_size": null
+    },
+    {
+      "claim": "La latencia de red ida y vuelta quedó por debajo de 200 ms en todos los casos",
+      "supported": "yes",
+      "detail": "Pico de 158 ms (caso 10). Los 200 ms son una referencia del estudio, no un umbral validado, y el RTT mide solo la red.",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "effect_size": null
+    },
+    {
+      "claim": "En enero, las 9 medias de latencia casi no variaron",
+      "supported": "yes",
+      "detail": "Entre 143,53 y 143,73 ms. El caso de junio tuvo 137,84 ms; las tablas no explican el salto.",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "effect_size": null
+    },
+    {
+      "claim": "Ningún paciente tuvo complicaciones registradas a 30 días",
+      "supported": "partial",
+      "detail": "0 de 10 (tablas 2 y 3 del paper; escala Clavien–Dindo, que gradúa las complicaciones quirúrgicas, con el grado II o más como relevante). Con n = 10, el techo del IC 95 % es 30,8 %.",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "effect_size": null
+    },
+    {
+      "claim": "Como mínimo, cerca del 79 % de la latencia de enero lo pone la distancia",
+      "supported": "partial",
+      "detail": "Cálculo nuestro, no una métrica estándar: luz en fibra (índice 1,468) por la ruta más corta Orlando–Fortaleza–Luanda (11.566 km). Es una cota inferior.",
+      "certainty_tier": "T2",
+      "abstract_verb": "n/a",
+      "effect_size": null
+    },
+    {
+      "claim": "Se puede operar a distancia de forma reproducible dentro de este marco controlado",
+      "supported": "partial",
+      "detail": "Es lo que afirma el paper. Un solo brazo, sin grupo de cirugía local, n = 10 fijado por el protocolo, pacientes seleccionados, una sola cirugía y un cirujano experto.",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "effect_size": null
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 10,
+      "unit": "pacientes",
+      "metric": "n_pacientes",
+      "context": "10 pacientes, 10 prostatectomías radicales robóticas operadas desde Orlando con el paciente en Luanda (Tables 1-5)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 143.6,
+      "unit": "ms",
+      "metric": "rtt_media_ene2026_media_ms",
+      "context": "RTT medio de los 9 casos de enero de 2026: 143,6 ms (media de las 9 medias, 143,62 ms; Table 4)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 11566,
+      "unit": "km",
+      "metric": "rtt_fisico_minimo_ms",
+      "context": "Distancia por gran círculo Orlando→Fortaleza (5.815 km) + Fortaleza→Luanda (5.751 km) = 11.566 km, es decir, la señal recorre más de 11.500 km en cada sentido; cota inferior del cable real (cálculo nuestro). Orlando–Luanda en línea recta son unos 10.929 km",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1,
+      "unit": "caso",
+      "metric": "n_casos_centinela_jun2025",
+      "context": "Caso centinela: 1 paciente operado el 14 de junio de 2025 (Table 4), seguido de revisión de la FDA",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 9,
+      "unit": "casos",
+      "metric": "n_casos_ene2026",
+      "context": "9 casos del 10 al 12 de enero de 2026, 3 por día (Table 4)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": "143,53–143,73",
+      "unit": "ms",
+      "metric": "rtt_media_ene2026_rango_ms",
+      "context": "Las 9 medias de RTT de enero caen entre 143,53 y 143,73 ms (Table 4)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.2,
+      "unit": "ms",
+      "metric": "rtt_media_ene2026_rango_ms",
+      "context": "Ancho del rango de las 9 medias de enero: 0,2 ms = 143,73 − 143,53",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 158,
+      "unit": "ms",
+      "metric": "rtt_max_global_ms",
+      "context": "Pico máximo de RTT de todo el ensayo: 158 ms, en el caso 10 (Table 4)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 42,
+      "unit": "ms",
+      "metric": "rtt_margen_al_umbral_ms",
+      "context": "Margen del pico a la referencia: 42 ms = 200 − 158",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 200,
+      "unit": "ms",
+      "metric": "rtt_umbral_ms",
+      "context": "Referencia operativa del estudio para el RTT: 200 ms; no es un umbral de seguridad validado universalmente (Peer Review File)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 137.84,
+      "unit": "ms",
+      "metric": "rtt_media_caso1_ms",
+      "context": "RTT medio del caso 1 (junio de 2025): 137,84 ms (Table 4)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 5.78,
+      "unit": "ms",
+      "metric": "rtt_salto_ene_vs_jun_ms",
+      "context": "La media de enero (143,62 ms) queda 5,78 ms por encima del caso 1 (137,84 ms); el paper visible no explica por qué",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 113,
+      "unit": "ms",
+      "metric": "rtt_fisico_minimo_ms",
+      "context": "Cota física: unos 113 ms (113,3 ms) = ida y vuelta de la luz en fibra (índice 1,468) por 11.566 km de gran círculo; métrica derivada no estándar",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 79,
+      "unit": "por ciento",
+      "metric": "rtt_fisico_fraccion_pct",
+      "context": "Como mínimo, cerca del 79 % del RTT de enero lo pone la distancia: 79 % = 113,3 / 143,62 (cota inferior, métrica derivada nuestra)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.002,
+      "unit": "por ciento",
+      "metric": "perdida_paquetes_pct",
+      "context": "Pérdida de paquetes: en 5 de los 10 casos fue cero; máximo 0,0020 % en el caso 8 (Table 5)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0,
+      "unit": "cuadros perdidos",
+      "metric": "frames_perdidos_total",
+      "context": "0 cuadros de video perdidos y 0 interrupciones; video 1080p a 60 Hz en los 10 casos (Table 5)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 67,
+      "unit": "min",
+      "metric": "consola_min",
+      "context": "Tiempo de consola: mediana 67 min (IQR 65–83,75), rango de 55 a 90 min (Tables 2 y 4)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 719,
+      "unit": "min",
+      "metric": "minutos_consola_total",
+      "context": "Suma de la consola de los 10 casos: 719 minutos, unas 12 horas (12,0 h)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 123.5,
+      "unit": "min",
+      "metric": "quirofano_total_min",
+      "context": "Tiempo total de quirófano: mediana 123,5 min (IQR 120–128,75), rango 90–135 (Table 2)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 50,
+      "unit": "ml",
+      "metric": "sangrado_estimado_ml",
+      "context": "Sangrado estimado: mediana 50 ml, rango de 50 a 100 ml (Table 2)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 6,
+      "unit": "de 10 casos",
+      "metric": "sangrado_estimado_ml",
+      "context": "En 6 de 10 casos el sangrado se anotó en 50 ml: estimación redondeada que actúa como piso",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 2,
+      "unit": "días",
+      "metric": "estancia_dias",
+      "context": "Estancia hospitalaria: 2 días en los 10 pacientes (Table 1)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 6,
+      "unit": "de 10 pacientes",
+      "metric": "gleason_sube_biopsia_a_patologia",
+      "context": "El Gleason sube de biopsia a patología en 6 de 10 (P2, P3, P7, P8, P9, P10); 4 iguales; ninguno baja (Tables 1 y 3)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 2,
+      "unit": "de 10 pacientes",
+      "metric": "estadio_pT3",
+      "context": "Estadio pT3 en 2 de 10 (P3 pT3a, P6 pT3b) (Table 3)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1,
+      "unit": "de 10 pacientes",
+      "metric": "margen_positivo",
+      "context": "Margen positivo en 1 de 10 (P3) (Table 3)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 9,
+      "unit": "de 10 pacientes",
+      "metric": "ganglios_N1",
+      "context": "Ganglios no evaluados (Nx) en 9 de los 10; 1 de 10 N1 (P5) (Table 3)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0,
+      "unit": "de 10 pacientes",
+      "metric": "complicaciones_30d",
+      "context": "0 de 10 con complicaciones registradas intraoperatorias, posoperatorias, a 7 y a 30 días (Tables 2 y 3; Clavien–Dindo, grado II o más como clínicamente significativo)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 30.8,
+      "unit": "por ciento",
+      "metric": "complicaciones_ic95_superior_pct",
+      "context": "Techo del IC 95 % exacto (Clopper-Pearson) para 0 de 10: 30,8 %",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 72,
+      "unit": "pacientes",
+      "metric": "n_para_techo_5pct",
+      "context": "Pacientes seguidos sin complicaciones necesarios para que el techo del IC 95 % quede por debajo del 5 %: 72 = ceil(ln 0,025 / ln 0,95)",
+      "source": "notebook",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "show",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa, acotada a lo que dice: se puede hacer de forma reproducible dentro de este marco controlado"
+    },
+    {
+      "abstract_verb": "could",
+      "tier": "T3",
+      "cam_attenuator": "es la pregunta del ensayo ('si podía hacerse de forma segura'), no una conclusión"
+    },
+    {
+      "abstract_verb": "enabled",
+      "tier": "T2",
+      "cam_attenuator": "contexto de fondo sobre la tecnología previa, no resultado del paper"
+    },
+    {
+      "abstract_verb": "establish",
+      "tier": "T1",
+      "cam_attenuator": "aparece en negativo ('have not been well established'): describe el hueco previo, no un logro"
+    },
+    {
+      "abstract_verb": "move ... beyond / provides a foundation",
+      "tier": "T2",
+      "cam_attenuator": "meta-claim de los autores: 'los autores lo plantean como base para estudios futuros'; NUNCA 'revolución' ni 'ya es segura para todos'"
+    }
+  ],
+  "narrative_hooks": [
+    "143,6 milisegundos: lo que tardó de media la señal en ir y volver entre Orlando y Luanda mientras un cirujano operaba con la señal recorriendo más de 11.500 km en cada sentido.",
+    "Unos 113 ms de esa latencia los pone la física: ningún equipo más rápido los recorta, solo un cable más corto.",
+    "«Cero complicaciones» en 10 pacientes sigue siendo compatible con una tasa real de hasta el 30,8 %: harían falta 72 sin ninguna para bajar del 5 %."
+  ],
+  "limitations": [
+    "Ensayo de un solo brazo, n = 10, sin grupo de cirugía local: no permite decir que la telecirugía sea igual de segura ni mejor que la cirugía local.",
+    "Pacientes seleccionados, una sola cirugía (prostatectomía radical) y un cirujano experto: estudio de factibilidad en condiciones muy controladas.",
+    "Los 200 ms son una referencia operativa del estudio, no un umbral de seguridad validado; el RTT es latencia de red, no latencia total del sistema.",
+    "El caso 1 (junio de 2025) y los 9 de enero de 2026 son regímenes distintos; el paper visible no explica el salto de 5,78 ms.",
+    "La cota física de unos 113 ms es una métrica derivada nuestra (gran círculo, índice 1,468), una cota inferior.",
+    "El texto del paper está tras muro de pago: todas las cifras salen de las Tables 1-5.",
+    "El PSA a 6 semanas (0,001 ng/ml en los 10) es la marca de PSA indetectable (< 0,01 ng/ml), no una medición; Nx = ganglios no evaluados."
+  ],
+  "suggested_word_range": {
+    "min": 190,
+    "max": 250,
+    "reason": "3 claims yes y 3 partial; 29 números clave, el guion debe elegir"
+  },
+  "notebook_slug": "2026-12-09-telecirugia-transcontinental-angola",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-12-09-telecirugia-transcontinental-angola/notebook.html",
+  "generated_at": "2026-12-10T23:22:05+00:00",
+  "texto_completo_leido": false,
+  "angulo": "",
+  "corto_previo_publicado": "",
+  "eslabones": []
+}
