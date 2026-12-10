@@ -1,0 +1,308 @@
+taxon_manejado,cultivo_id,contrib_rendimiento_pct,ic95_inf_rendimiento_pct,ic95_sup_rendimiento_pct,n_obs_rendimiento,n_estudios_rendimiento,contrib_calidad_pct,ic95_inf_calidad_pct,ic95_sup_calidad_pct,n_obs_calidad,n_estudios_calidad
+Amegilla_pulchra,Tomatoes/Solanum lycopersicum,13.0202427421485,,,1.0,1.0,8.85893821046248,,,1.0,1.0
+Anthophila_unspecified,Alfalfa/Medicago sativa,98.8524031360073,,,1.0,1.0,,,,,
+Anthophila_unspecified,Arugula/Eruca vesicaria subsp. sativa,90.984109519477,,,1.0,1.0,,,,,
+Anthophila_unspecified,Carrots/Daucus carota,79.166974374123,,,1.0,1.0,,,,,
+Anthophila_unspecified,Cauliflower/Brassica oleracea var. botrytis,97.5402694309779,,,1.0,1.0,,,,,
+Anthophila_unspecified,"Cherries, sour/Prunus cerasus",88.8064152694016,,,1.0,1.0,,,,,
+Anthophila_unspecified,Coriander/Coriandrum sativum,82.0655261662774,,,1.0,1.0,,,,,
+Anthophila_unspecified,Cumin/Cuminum cyminum,76.839993828113,,,1.0,1.0,,,,,
+Anthophila_unspecified,Fennel/Foeniculum vulgare,69.3342839319134,,,1.0,1.0,,,,,
+Anthophila_unspecified,Lemons/Citrus limon,34.9480666539216,,,1.0,1.0,,,,,
+Anthophila_unspecified,"Mustard, brown/Brassica juncea",34.9110170341687,,,1.0,1.0,,,,,
+Anthophila_unspecified,Radish/Raphanus raphanistrum subsp. sativus,95.4489643928262,,,1.0,1.0,,,,,
+Anthophila_unspecified,Rapeseed/Brassica napus var. napus,38.8254478955009,0.836875238779967,75.9122146731304,2.0,1.0,17.0067605402686,2.4175430155892,31.9208391839185,2.0,1.0
+Anthophila_unspecified,Rapeseed/Brassica rapa,93.8375593881067,,,1.0,1.0,,,,,
+Anthophila_unspecified,Strawberries/Fragaria x ananassa,-18.1383896157213,,,1.0,1.0,0.564621076383945,,,1.0,1.0
+Anthophila_unspecified,Sunflower seed/Helianthus annuus,87.1399327711689,,,1.0,1.0,48.6130814079773,,,1.0,1.0
+Anthophila_unspecified,Tangelo/Citrus x tangelo,56.2491211074827,,,1.0,1.0,,,,,
+Anthophila_unspecified,Turnip/Brassica rapa,88.7826456066665,,,1.0,1.0,,,,,
+Apidae_unspecified,"Blueberry, rabbit-eye/Vaccinium virgatum",65.8965152971627,,,1.0,1.0,46.0685693441554,33.1507897924395,58.9863488958712,2.0,1.0
+Apidae_unspecified,Cucumbers and gherkins/Cucumis sativus,1.1939294295359,,,1.0,1.0,0.62436749405906,,,1.0,1.0
+Apidae_unspecified,Strawberries/Fragaria x ananassa,6.55817189008201,,,1.0,1.0,9.02915388665118,,,1.0,1.0
+Apis_cerana,Alfalfa/Medicago sativa,48.5798246986167,,,1.0,1.0,,,,,
+Apis_cerana,Barbados nut/Jatropha curcas,29.2645868371901,,,1.0,1.0,8.70221444889707,,,1.0,1.0
+Apis_cerana,Buckwheat/Fagopyrum esculentum,40.8066042322252,,,1.0,1.0,13.2003419777714,,,1.0,1.0
+Apis_cerana,Cabbage/Brassica oleracea var. capitata,79.933247178412,60.1856388531813,99.9996867177734,2.0,2.0,12.3933926270884,,,1.0,1.0
+Apis_cerana,Carrots/Daucus carota,35.5943387095839,30.835403854715,42.6365802484046,4.0,2.0,7.0453963364056,5.66346409364034,8.4383348882778,4.0,2.0
+Apis_cerana,Cauliflower/Brassica oleracea var. botrytis,56.4530580316072,40.0399460158048,79.4173276327679,3.0,3.0,28.4780974115842,12.4675334545535,41.9347649339648,3.0,3.0
+Apis_cerana,Chamomile/Matricaria chamomilla,41.2960342919579,,,1.0,1.0,46.3029133047114,,,1.0,1.0
+Apis_cerana,Chayote/Sicyos edulis,65.4850915067332,,,1.0,1.0,21.2315063989717,,,1.0,1.0
+Apis_cerana,Coriander/Coriandrum sativum,29.9915995251916,,,1.0,1.0,22.5292554527001,,,1.0,1.0
+Apis_cerana,Cucumbers and gherkins/Cucumis sativus,37.4755875277205,17.1907456485925,57.6793710976412,2.0,2.0,38.3063291416479,26.6716884254865,49.6193805783893,2.0,2.0
+Apis_cerana,Guavas/Psidium guajava,90.2700125007447,,,1.0,1.0,,,,,
+Apis_cerana,Lemons/Citrus limon,46.3935970384949,,,1.0,1.0,,,,,
+Apis_cerana,Lychee/Litchi chinensis,31.0582031789543,,,1.0,1.0,,,,,
+Apis_cerana,"Mustard, Black/Brassica nigra",62.3872904076797,,,1.0,1.0,33.5559101334874,,,1.0,1.0
+Apis_cerana,"Mustard, brown/Brassica juncea",31.2099719500608,8.76624064444514,43.0925056357043,4.0,3.0,28.6836519122839,7.60486212729003,49.6782107690659,2.0,2.0
+Apis_cerana,Niger seed/Guizotia abyssinica,64.8669565540428,55.4090608598407,81.6374269573161,3.0,2.0,22.6770291305633,-6.98836867413473,38.400933644901,4.0,3.0
+Apis_cerana,Onions/Allium cepa,49.174777083701,9.247112490116,78.1854147385861,3.0,3.0,23.3900673173187,12.687626853858,33.5952021314038,4.0,4.0
+Apis_cerana,Pigeon peas/Cajanus cajan,47.1093060514308,14.7635031635529,75.2564968368794,4.0,4.0,9.97969740043741,6.14511624255664,13.7082881610618,2.0,2.0
+Apis_cerana,Radish/Raphanus raphanistrum subsp. sativus,99.9996630739115,,,1.0,1.0,,,,,
+Apis_cerana,Rapeseed/Brassica napus var. napus,24.4729962734301,,,1.0,1.0,18.3279938006855,,,1.0,1.0
+Apis_cerana,Rapeseed/Brassica rapa,48.8728224994938,8.8803603772387,91.4037151143073,3.0,3.0,40.6227300623228,34.6126579774046,44.9682015961558,3.0,3.0
+Apis_cerana,Ribbed gourd/Luffa acutangula,99.9997157759681,99.9997134678697,99.9997180565071,2.0,1.0,,,,,
+Apis_cerana,Safflower seed/Carthamus tinctorius,23.2578547466657,,,1.0,1.0,32.627303829945,,,1.0,1.0
+Apis_cerana,Sesame seed/Sesamum indicum,30.7211636872857,29.1390381945168,33.0581922281496,3.0,3.0,15.57937212079,7.64763833072334,25.424115713077,3.0,3.0
+Apis_cerana,"Squash, scallop/Cucurbita pepo var. clypeata",99.999715909898,,,1.0,1.0,,,,,
+Apis_cerana,Strawberries/Fragaria x ananassa,46.9155931815498,15.884653610165,66.0751958858017,3.0,1.0,60.2018803304859,38.6843210293129,88.1951295616658,4.0,2.0
+Apis_cerana,Sunflower seed/Helianthus annuus,32.1217066128611,17.9153081836732,44.7416695656036,3.0,3.0,23.6081918237707,3.61682516309293,41.1443214166826,3.0,3.0
+Apis_cerana,Tree cotton/Gossypium arboreum,19.4206160692185,19.415520954361,19.4257316258608,2.0,2.0,7.85737722807526,7.7927289330783,7.92241497063243,2.0,2.0
+Apis_florea,Berseem clover/Trifolium alexandrinum,4.80467843651426,-18.4047449421785,35.3325421487312,5.0,1.0,,,,,
+Apis_florea,Chamomile/Matricaria chamomilla,57.1621331534239,,,1.0,1.0,57.0751269173249,,,1.0,1.0
+Apis_florea,Chayote/Sicyos edulis,57.8042027315436,,,1.0,1.0,19.0747063990644,,,1.0,1.0
+Apis_florea,Guavas/Psidium guajava,51.3088675893493,,,1.0,1.0,,,,,
+Apis_florea,Onions/Allium cepa,21.6385986381338,,,1.0,1.0,34.8977331294546,,,1.0,1.0
+Apis_florea,Pigeon peas/Cajanus cajan,59.9782006419336,23.3130843828923,99.1483869559404,2.0,2.0,21.0908832469044,,,1.0,1.0
+Apis_florea,Ribbed gourd/Luffa acutangula,99.9997032073643,99.9996932524747,99.9997140577775,2.0,1.0,,,,,
+Apis_florea,Safflower seed/Carthamus tinctorius,21.8077401638764,,,1.0,1.0,28.7598177055921,,,1.0,1.0
+Apis_florea,"Squash, scallop/Cucurbita pepo var. clypeata",99.9997093031706,,,1.0,1.0,,,,,
+Apis_florea,Sunflower seed/Helianthus annuus,20.8524545952749,,,1.0,1.0,8.38834750611738,,,1.0,1.0
+Apis_mellifera,African locust bean/Parkia biglobosa,93.7375190320905,,,1.0,1.0,,,,,
+Apis_mellifera,Alfalfa/Medicago sativa,79.7121929342773,68.2484845760114,92.6555911348626,11.0,10.0,53.6340748237607,36.2402211127535,70.2762991441271,4.0,4.0
+Apis_mellifera,Apples/Malus domestica,66.333632124429,50.6298950701557,84.2294838649984,12.0,6.0,20.3078492836237,18.5208060476321,22.6740061072958,3.0,2.0
+Apis_mellifera,Avocados/Persea americana,97.4694395326939,96.6664652781973,98.2393501414171,2.0,1.0,,,,,
+Apis_mellifera,Balansa clover/Trifolium michelianum,97.6068108369756,,,1.0,1.0,,,,,
+Apis_mellifera,Ball clover/Trifolium nigrescens,99.1286881463587,,,1.0,1.0,,,,,
+Apis_mellifera,Barbados nut/Jatropha curcas,49.5925121507886,,,1.0,1.0,-2.79301721755023,,,1.0,1.0
+Apis_mellifera,"Bean, broad/Vicia faba",33.1764160632622,15.7311674992277,49.7510814905994,16.0,6.0,-0.324995047110677,-3.74635291143336,3.01474866948029,6.0,3.0
+Apis_mellifera,"Bean, common/Phaseolus vulgaris",9.42446873812334,,,1.0,1.0,-0.311730969071967,,,1.0,1.0
+Apis_mellifera,"Bean, guar/Cyamopsis tetragonoloba",18.9502046309079,6.82375084379135,30.4827184094297,11.0,2.0,-7.04467389728644,-10.1824457218842,-4.0096172278548,11.0,2.0
+Apis_mellifera,"Bean, scarlet runner/Phaseolus coccineus",82.9185396214644,73.9524519618671,94.5592584746383,6.0,3.0,8.84759255273619,,,1.0,1.0
+Apis_mellifera,Berseem clover/Trifolium alexandrinum,50.9921219077527,24.2875540918107,85.6380012824967,5.0,1.0,,,,,
+Apis_mellifera,Black cumin/Nigella sativa,27.2726990984513,,,1.0,1.0,21.8390177039721,,,1.0,1.0
+Apis_mellifera,Blackberry/Rubus vestitus,58.5647128900635,52.6925747292114,64.7755119541162,2.0,1.0,45.4380788867925,30.8502433445919,60.5612478433858,2.0,1.0
+Apis_mellifera,"Blueberry, highbush/Vaccinium corymbosum",58.9379644086221,38.0140238638638,83.2183596309721,16.0,7.0,62.9354551715179,42.4319492026174,89.3558160946553,4.0,2.0
+Apis_mellifera,"Blueberry, lowbush/Vaccinium angustifolium",93.0954530817701,87.4424115596976,99.7951900717304,6.0,1.0,,,,,
+Apis_mellifera,"Blueberry, rabbit-eye/Vaccinium virgatum",51.5787693541075,37.9308528215861,64.7964067447169,2.0,2.0,42.7751374304683,15.1345159400236,71.8873416323937,3.0,2.0
+Apis_mellifera,Buckwheat/Fagopyrum esculentum,37.365537659804,,,1.0,1.0,22.6148991067115,,,1.0,1.0
+Apis_mellifera,Cantaloupe/Cucumis melo var. cantalupensis,88.343490534133,,,1.0,1.0,,,,,
+Apis_mellifera,Carrots/Daucus carota,67.8351852378298,55.1662399742641,82.07105997715,9.0,4.0,21.5203155705004,9.08269750481976,30.8972851853379,9.0,4.0
+Apis_mellifera,Cauliflower/Brassica oleracea var. botrytis,44.8431664551468,,,1.0,1.0,27.0683570327705,,,1.0,1.0
+Apis_mellifera,Chayote/Sicyos edulis,59.9556911133397,,,1.0,1.0,20.7169513260932,,,1.0,1.0
+Apis_mellifera,"Cherries, sour/Prunus cerasus",71.7499397739113,51.670082919321,92.4834643999633,2.0,1.0,,,,,
+Apis_mellifera,Chillies and peppers/Capsicum annuum,22.5661220561719,,,1.0,1.0,10.1404331250236,7.70008046099242,12.5021656854201,18.0,3.0
+Apis_mellifera,Chillies and peppers/Capsicum frutescens,24.9516262864044,,,1.0,1.0,5.62221073495507,,,1.0,1.0
+Apis_mellifera,Coffee/Coffea arabica,43.3025144152807,,,1.0,1.0,,,,,
+Apis_mellifera,Coriander/Coriandrum sativum,38.5303940280404,22.5813612927406,48.7547230761,3.0,2.0,25.1242205510028,24.3001292527258,25.9368433819082,2.0,1.0
+Apis_mellifera,Cotton/Gossypium hirsutum,40.5564068738491,12.0684826570718,61.5069679783658,5.0,4.0,4.08311729570688,-4.23562661718721,12.6264464591093,5.0,4.0
+Apis_mellifera,Cucumbers and gherkins/Cucumis sativus,55.898872913584,38.65806616042,74.1482840354557,8.0,6.0,38.0603936586345,11.0978287624629,53.364124972345,6.0,6.0
+Apis_mellifera,"Currants, black/Ribes nigrum",40.642530044754,,,1.0,1.0,24.4358605652202,,,1.0,1.0
+Apis_mellifera,Eggplants/Solanum melongena,13.2544640232876,,,1.0,1.0,2.02235364037949,,,1.0,1.0
+Apis_mellifera,Fennel/Foeniculum vulgare,53.7583023758729,28.327164923431,80.5153604802558,4.0,2.0,21.2044615245431,20.5621770507073,21.8865159348393,2.0,1.0
+Apis_mellifera,Fox grapes/Vitis labrusca,10.3092517802789,,,1.0,1.0,2.03798497388912,,,1.0,1.0
+Apis_mellifera,Glandular clover/Trifolium glanduliferum,99.9859570285072,,,1.0,1.0,,,,,
+Apis_mellifera,Grapefruit/Citrus paradisi,99.998611130401,,,1.0,1.0,,,,,
+Apis_mellifera,Guavas/Psidium guajava,95.0848332478048,,,1.0,1.0,,,,,
+Apis_mellifera,Guayule/Parthenium argentatum,40.8832967564599,31.8475334603903,50.5013397304948,12.0,4.0,11.3343483569104,-5.09112475612992,25.192288563767,11.0,3.0
+Apis_mellifera,Hairy clover/Trifolium argutum,99.2663707997464,,,1.0,1.0,,,,,
+Apis_mellifera,Hairy vetch/Vicia villosa,95.6979351117972,91.8707483749922,99.6869050047179,3.0,1.0,7.07343889960922,,,1.0,1.0
+Apis_mellifera,Isthmocarpum clover/Trifolium isthmocarpum,98.6504495948285,,,1.0,1.0,,,,,
+Apis_mellifera,Jujube/Ziziphus jujuba,49.9987500312492,,,1.0,1.0,2.54293126746488,,,1.0,1.0
+Apis_mellifera,Kiwi fruit/Actinidia chinensis var. deliciosa,33.6909104206796,13.5939919068204,51.6478297852408,4.0,3.0,1.26182638913128,-24.7512787835302,27.0158368887583,2.0,2.0
+Apis_mellifera,Lemons/Citrus limon,17.4157744865033,13.4418665450773,21.9799301192661,4.0,1.0,,,,,
+Apis_mellifera,Linseed/Linum usitatissimum,-1.10542132940401,-4.42265282016088,2.34043750487202,2.0,1.0,0.898959485538078,0.838870915757891,0.955318018008922,2.0,1.0
+Apis_mellifera,Loquat/Eriobotrya japonica,15.8449100638469,11.0148592840719,19.4073721331546,4.0,1.0,5.38361095476769,2.8060214591893,7.47422976306059,4.0,1.0
+Apis_mellifera,Lychee/Litchi chinensis,69.8697552891587,43.7858089071019,95.5367007726564,6.0,5.0,29.9106919197235,-5.58154696981999,51.0041138152621,5.0,5.0
+Apis_mellifera,"Mandarins (Mandarins, Tangerins, Clementins)/Citrus reticulata",56.4916664503735,12.8669695275859,100.0,3.0,2.0,,,,,
+Apis_mellifera,Mangoes/Mangifera indica,33.2156570065977,-8.39638070111631,73.8245009145788,4.0,3.0,74.5336557366154,47.1635544248294,99.999750000625,2.0,1.0
+Apis_mellifera,"Melons, other/Cucumis melo",67.4750353419586,44.8806443401287,90.3424703438107,2.0,2.0,20.9313483196309,,,1.0,1.0
+Apis_mellifera,Muskmelon/Cucumis melo var. reticulatus,99.9852962799588,,,1.0,1.0,,,,,
+Apis_mellifera,"Mustard, brown/Brassica juncea",25.1073523057701,15.4307349984257,32.576975134374,13.0,5.0,13.3728367563791,8.26131662980148,18.5119577939651,11.0,3.0
+Apis_mellifera,Niger seed/Guizotia abyssinica,25.9815964472359,8.71129545255305,34.9942356741391,3.0,3.0,54.0858871623625,33.0813613394574,95.594334419146,3.0,3.0
+Apis_mellifera,Onions/Allium cepa,64.5785449967893,45.6539618209953,86.1820140904876,7.0,7.0,52.480259411386,21.6398568133759,74.3027498137115,4.0,4.0
+Apis_mellifera,Oranges/Citrus sinensis,77.3341987996431,70.5047236923466,83.817202974667,2.0,1.0,,,,,
+Apis_mellifera,Parsley/Petroselinum crispum,51.6907900417935,,,1.0,1.0,,,,,
+Apis_mellifera,Passion fruit/Passiflora edulis,49.1925694728551,0.0,99.9865247271257,2.0,2.0,,,,,
+Apis_mellifera,Pearl millet/Cenchrus americanus,24.4347886551751,22.3985163012362,26.4997987237865,2.0,1.0,,,,,
+Apis_mellifera,Persian clover/Trifolium resupinatum,69.2384537351657,49.3395557461124,88.4714437206484,2.0,1.0,,,,,
+Apis_mellifera,Pigeon peas/Cajanus cajan,7.69602753982663,-8.80008358595147,17.0609525972647,3.0,2.0,17.5954100992544,,,1.0,1.0
+Apis_mellifera,Radish/Raphanus raphanistrum subsp. sativus,42.3864165513627,,,1.0,1.0,18.6007460849878,,,1.0,1.0
+Apis_mellifera,Rapeseed/Brassica napus var. napus,27.2330737577649,11.677359886005,41.5133138846309,14.0,8.0,14.4370638335168,2.8845985637737,23.1980393138103,15.0,9.0
+Apis_mellifera,Rapeseed/Brassica rapa,48.7672322746743,,,1.0,1.0,44.4870491642009,,,1.0,1.0
+Apis_mellifera,Raspberries/Rubus idaeus,29.5773606430963,,,1.0,1.0,,,,,
+Apis_mellifera,Red clover/Trifolium pratense,92.1349609910203,,,1.0,1.0,,,,,
+Apis_mellifera,Safflower seed/Carthamus tinctorius,24.245720535977,10.144221126003,37.8416715351495,5.0,3.0,9.24126922449758,-4.97745689352398,17.709977266939,5.0,3.0
+Apis_mellifera,Soybeans/Glycine max,16.6226950021258,-5.0446473342167,30.7034120132387,8.0,3.0,5.44041801474284,-2.53132693895876,10.3723383588228,11.0,3.0
+Apis_mellifera,Strawberries/Fragaria x ananassa,23.861624927571,7.75299066717632,38.2004393267155,15.0,9.0,47.47546713461,34.6232651419783,59.7642773443218,17.0,11.0
+Apis_mellifera,Sunflower seed/Helianthus annuus,29.6292750936925,15.8943878303553,43.0262173268473,25.0,8.0,14.1969171133367,6.62487795256232,20.2507354572043,25.0,9.0
+Apis_mellifera,Tangelo/Citrus x tangelo,34.4807912493564,31.9560634504043,37.0055190483084,2.0,1.0,45.5780807729547,12.4960949703218,81.7810086324398,2.0,1.0
+Apis_mellifera,Tomatoes/Solanum lycopersicum,29.2677879674654,7.20207194822902,43.1966201781082,7.0,6.0,18.7959719961382,-5.16454225951113,33.8112357425244,5.0,4.0
+Apis_mellifera,Tree cotton/Gossypium arboreum,20.3856728815856,20.2624749962412,20.5180818237782,2.0,2.0,9.20491129787946,8.1732733959951,10.1842124476682,2.0,2.0
+Apis_mellifera,Veronia/Centrapalus pauciflorus,46.8060209563321,,,1.0,1.0,15.5899155650426,,,1.0,1.0
+Apis_mellifera,Watermelons/Citrullus lanatus,99.9995665730881,99.9993932075655,99.9997368427978,2.0,1.0,,,,,
+Apis_mellifera,White clover/Trifolium repens,84.9887692056797,78.4242100665016,92.4646475327843,5.0,3.0,71.8042791000292,62.5677769450924,79.5875095761632,4.0,2.0
+Apis_mellifera,White mustard/Sinapis alba,58.2478473369224,56.1728106106941,60.2940068124875,2.0,1.0,,,,,
+Apis_spp,Alfalfa/Medicago sativa,99.9990909173553,,,1.0,1.0,65.9797647984882,,,1.0,1.0
+Apis_spp,Buckwheat/Fagopyrum esculentum,26.8777468357877,,,1.0,1.0,-14.5218812590915,,,1.0,1.0
+Apis_spp,Cauliflower/Brassica oleracea var. botrytis,20.5949440562885,5.61051476472966,35.9130347288334,2.0,1.0,-6.2662590982403,-10.6304209118209,-1.89335146940203,2.0,1.0
+Apis_spp,Phalsa/Grewia asiatica,41.8602821285097,,,1.0,1.0,,,,,
+Apis_spp,Red clover/Trifolium pratense,99.8525740714189,,,1.0,1.0,,,,,
+Apis_spp,Sunn hemp/Crotalaria juncea,-19.1169442299915,,,1.0,1.0,1.87370236301705,,,1.0,1.0
+Bombus_ephippiatus,Tomatoes/Solanum lycopersicum,12.5574322421572,,,1.0,1.0,6.2943215441305,4.21931724951792,8.35690066332624,2.0,2.0
+Bombus_haemorrhoidalis,Cucumbers and gherkins/Cucumis sativus,16.607957904885,11.4459807523037,21.5673059248821,2.0,2.0,25.7708729217266,23.0423543439267,28.4776286394842,2.0,2.0
+Bombus_haemorrhoidalis,Kiwi fruit/Actinidia chinensis var. deliciosa,50.2593138044946,,,1.0,1.0,38.2752093338475,,,1.0,1.0
+Bombus_hortorum,Red clover/Trifolium pratense,99.9686047728497,,,1.0,1.0,,,,,
+Bombus_impatiens,"Blueberry, highbush/Vaccinium corymbosum",73.9489593581649,59.3148957417987,89.6065794024436,4.0,3.0,24.7711602828615,-5.02439699846766,51.3125714398507,3.0,2.0
+Bombus_impatiens,Chillies and peppers/Capsicum annuum,4.61828100983269,,,1.0,1.0,12.2099988652072,7.46770514499028,16.4744569063908,2.0,1.0
+Bombus_impatiens,Rapeseed/Brassica napus var. napus,56.1770551797647,39.309066898793,75.1469785792997,4.0,2.0,,,,,
+Bombus_impatiens,Tomatoes/Solanum lycopersicum,39.9574549303614,16.0185019346975,65.3786960372119,2.0,2.0,15.9983342781665,3.79366501176148,23.846808180509,3.0,3.0
+Bombus_impatiens,Watermelons/Citrullus lanatus,21.9174329206692,,,1.0,1.0,-4.90339399026859,,,1.0,1.0
+Bombus_lapidarius,"Bean, broad/Vicia faba",31.2388207289236,-18.0555390203537,76.2012927843804,4.0,2.0,-2.27612741927996,-4.82731677115656,0.257737355814408,4.0,2.0
+Bombus_pauloensis,Chillies and peppers/Capsicum annuum,44.9796829415411,,,1.0,1.0,56.8907234794825,,,1.0,1.0
+Bombus_pauloensis,Tomatoes/Solanum lycopersicum,33.7765836749843,,,1.0,1.0,35.6250041530431,,,1.0,1.0
+Bombus_ruderatus,Red clover/Trifolium pratense,99.9673388413756,,,1.0,1.0,,,,,
+Bombus_spp,Alfalfa/Medicago sativa,99.5282056492243,99.0567938029035,99.9986746718525,2.0,2.0,62.218765624132,,,1.0,1.0
+Bombus_spp,"Bean, broad/Vicia faba",75.3105250064932,,,1.0,1.0,,,,,
+Bombus_spp,"Bean, common/Phaseolus vulgaris",-2.85671167753423,-10.3869904262238,3.94783523179698,12.0,1.0,,,,,
+Bombus_spp,"Bean, scarlet runner/Phaseolus coccineus",98.7329773616083,,,1.0,1.0,,,,,
+Bombus_spp,Cauliflower/Brassica oleracea var. botrytis,16.4745997074495,-9.44047691890806,39.8252919673549,2.0,1.0,-4.37264870369018,-7.0678727357777,-1.82438917578659,2.0,1.0
+Bombus_spp,"Currants, black/Ribes nigrum",53.1877190785184,40.0879141135729,69.4636719696019,3.0,1.0,10.2283728409747,5.71837659704123,13.6389984681861,3.0,1.0
+Bombus_spp,Eggplants/Solanum melongena,29.0227341285538,17.7579492915949,41.0625711037777,9.0,1.0,,,,,
+Bombus_spp,Red clover/Trifolium pratense,99.8557559145471,,,1.0,1.0,,,,,
+Bombus_spp,Strawberries/Fragaria x ananassa,13.3081982343226,,,1.0,1.0,13.1462852256345,,,1.0,1.0
+Bombus_spp,Tomatoes/Solanum lycopersicum,22.8114028480171,,,1.0,1.0,23.9190516794785,,,1.0,1.0
+Bombus_terrestris,Alfalfa/Medicago sativa,66.1973030899177,,,1.0,1.0,77.7744540831588,,,1.0,1.0
+Bombus_terrestris,"Bean, broad/Vicia faba",20.86745691857,-13.2048862753942,48.0085645879683,3.0,3.0,-7.14821666043324,-14.6568954030646,0.31549993403865,2.0,2.0
+Bombus_terrestris,"Cherries, sour/Prunus cerasus",67.3766269980378,41.393539344186,93.5686238993576,2.0,1.0,,,,,
+Bombus_terrestris,Chillies and peppers/Capsicum annuum,22.873306028156,14.5677796413437,30.0175609303724,10.0,6.0,20.7191792084132,10.731168224913,29.2796069620669,7.0,5.0
+Bombus_terrestris,Cucumbers and gherkins/Cucumis sativus,7.8477769091055,,,1.0,1.0,,,,,
+Bombus_terrestris,"Currants, black/Ribes nigrum",53.2263967851226,43.1936294492352,64.3745649933995,3.0,2.0,8.8924070191035,3.68619434046506,11.6795395381434,3.0,2.0
+Bombus_terrestris,Eggplants/Solanum melongena,31.7459035454749,19.4400468991516,45.5314842242728,10.0,2.0,17.8390618869665,11.3333750790783,24.7032921067873,10.0,2.0
+Bombus_terrestris,Jujube/Ziziphus jujuba,-39.998000099995,,,1.0,1.0,6.29286518058054,,,1.0,1.0
+Bombus_terrestris,Mangoes/Mangifera indica,97.57526477139,,,1.0,1.0,,,,,
+Bombus_terrestris,Naranjillo/Solanum quitoense,99.999705883218,,,1.0,1.0,,,,,
+Bombus_terrestris,Rapeseed/Brassica napus var. napus,9.54171511308576,4.5050318928359,14.7527845140775,2.0,2.0,6.14444508542174,-4.72127276612942,16.5210993154745,2.0,2.0
+Bombus_terrestris,Red clover/Trifolium pratense,99.6876769186869,99.4581154308726,99.9100009999889,2.0,1.0,,,,,
+Bombus_terrestris,Strawberries/Fragaria x ananassa,31.4390384994977,,,1.0,1.0,39.1033702513181,28.8596986885661,55.915005556433,4.0,4.0
+Bombus_terrestris,Tomatoes/Solanum lycopersicum,25.5532206212768,9.6519010275385,38.8545823735944,5.0,3.0,20.1320345613642,8.83641295478616,34.1898077315947,7.0,4.0
+Bombus_terrestris,White clover/Trifolium repens,90.1846613265904,,,1.0,1.0,61.993800619938,,,1.0,1.0
+Bombus_vosnesenskii,Red clover/Trifolium pratense,92.4640717551099,,,1.0,1.0,,,,,
+Bombus_vosnesenskii,Tomatoes/Solanum lycopersicum,40.532720902879,,,1.0,1.0,10.6036834443209,9.36021882493594,11.7652936647532,2.0,2.0
+Calliphora_spp,Carrots/Daucus carota,-0.666629631687132,,,1.0,1.0,20.3611150033755,,,1.0,1.0
+Calliphora_spp,Mangoes/Mangifera indica,18.3304180141145,-0.842666630730697,36.1571956038246,3.0,1.0,55.4652834197863,,,1.0,1.0
+Calliphora_spp,Onions/Allium cepa,-7.67754318618042,,,1.0,1.0,5.23566061906554,,,1.0,1.0
+Calliphora_spp,Turnip/Brassica rapa,74.1409628819923,,,1.0,1.0,26.3412223600506,,,1.0,1.0
+Calliphora_vicina,Carrots/Daucus carota,53.5408412508322,,,1.0,1.0,,,,,
+Calliphora_vicina,Leek/Allium porrum,46.0632836879197,40.5650791924596,54.4409351594693,3.0,1.0,8.63131403865103,6.27691170481205,11.0660419181137,3.0,1.0
+Calliphoridae_unspecified,"Bean, scarlet runner/Phaseolus coccineus",92.7665320824972,,,1.0,1.0,,,,,
+Calliphoridae_unspecified,Carrots/Daucus carota,-7.0667651091657,,,1.0,1.0,1.41357909327288,,,1.0,1.0
+Calliphoridae_unspecified,Mangoes/Mangifera indica,99.9903855398519,,,1.0,1.0,,,,,
+Calliphoridae_unspecified,Onions/Allium cepa,49.9739718896408,,,1.0,1.0,3.15854099093822,,,1.0,1.0
+Calliphoridae_unspecified,Strawberries/Fragaria x ananassa,-7.96178315135412,,,1.0,1.0,-8.95033610822023,,,1.0,1.0
+Calliphoridae_unspecified,Turnip/Brassica rapa,3.79506641366224,,,1.0,1.0,-22.3798284450755,,,1.0,1.0
+Carpophilus_spp,Atemoya/Annona × atemoya,99.998868791077,,,1.0,1.0,,,,,
+Ceratina_binghami,Alfalfa/Medicago sativa,99.9998525759432,,,1.0,1.0,,,,,
+Ceratina_smaragdula,"Squash, pumpkin/Cucurbita pepo var. pepo",78.9845039628313,77.2655340792237,80.635997109104,2.0,1.0,73.6289982130568,,,1.0,1.0
+Diptera_unspecified,Buckwheat/Fagopyrum esculentum,25.7953708512946,-21.2356729737787,53.0271649611676,3.0,1.0,-0.799990544116647,-6.65143455505924,4.8942173910893,3.0,1.0
+Diptera_unspecified,Mangoes/Mangifera indica,99.9167360532889,,,1.0,1.0,,,,,
+Dolichoderus_cf._thoracicus,"Cocoa, beans/Theobroma cacao",15.2732830212945,,,1.0,1.0,18.9090854082661,,,1.0,1.0
+Elaeidobius kamerunicus,"Oil, palm/Elaeis guineensis",19.7682575078522,,,1.0,1.0,19.3122644944319,,,1.0,1.0
+Episyrphus_balteatus,Strawberries/Fragaria x ananassa,37.6122169685138,,,1.0,1.0,8.1732155828776,,,1.0,1.0
+Epuraea_ocularis,"Cherimoya, custard apple/Annona cherimola",99.9940003599784,,,1.0,1.0,89.1771382245642,,,1.0,1.0
+Eristalis_cerealis,"Mustard, brown/Brassica juncea",21.9498394369341,17.9504509423415,24.8129603700939,3.0,3.0,,,,,
+Eristalis_cerealis,Rapeseed/Brassica napus var. napus,90.0258729816581,,,1.0,1.0,,,,,
+Eristalis_cerealis,Rapeseed/Brassica rapa,91.2401067192575,89.1472632553787,93.1834613642878,2.0,2.0,,,,,
+Eristalis_tenax,Carrots/Daucus carota,77.567072933297,,,1.0,1.0,8.85860242508934,,,1.0,1.0
+Eristalis_tenax,Chillies and peppers/Capsicum annuum,33.2757186391438,,,1.0,1.0,4.39554401725252,,,1.0,1.0
+Eristalis_tenax,Onions/Allium cepa,86.7018160515524,,,1.0,1.0,-0.698795488667185,,,1.0,1.0
+Eristalis_tenax,Turnip/Brassica rapa,93.0573544146037,,,1.0,1.0,-8.83118113434915,,,1.0,1.0
+Eupeodes_latifasciatus,Strawberries/Fragaria x ananassa,37.8270451844526,,,1.0,1.0,14.4674512222522,,,1.0,1.0
+Heterotrigona_itama,Cucumbers and gherkins/Cucumis sativus,23.4424025398377,,,1.0,1.0,18.1705331977304,,,1.0,1.0
+Hypotrigona_gribodoi,Chillies and peppers/Capsicum annuum,46.8207524141158,,,1.0,1.0,21.5820010773609,,,1.0,1.0
+Insecta_unspecified,Carrots/Daucus carota,71.481609821296,,,1.0,1.0,7.31479411125594,,,1.0,1.0
+Insecta_unspecified,Onions/Allium cepa,68.4868116612679,,,1.0,1.0,-0.318903422213476,,,1.0,1.0
+Insecta_unspecified,Turnip/Brassica rapa,85.4762026481264,,,1.0,1.0,-14.238078988963,,,1.0,1.0
+Lucilia_spp,Carrots/Daucus carota,-17.3323704238653,,,1.0,1.0,4.06409813028167,,,1.0,1.0
+Lucilia_spp,Onions/Allium cepa,7.13012477718361,,,1.0,1.0,3.27454783522765,,,1.0,1.0
+Lucilia_spp,Turnip/Brassica rapa,69.974063241543,,,1.0,1.0,28.0073018160536,,,1.0,1.0
+Megachile_rotundata,Alsike clover/Trifolium hybridum,92.6400153764996,87.5178545157914,99.916850013278,5.0,2.0,89.9922595277029,86.3394974609408,94.4224863581787,3.0,1.0
+Megachile_rotundata,Arrowleaf clover/Trifolium vesiculosum,99.6307476777483,,,1.0,1.0,79.9933338888426,,,1.0,1.0
+Megachile_rotundata,Berseem clover/Trifolium alexandrinum,96.1627712699797,,,1.0,1.0,,,,,
+Megachile_rotundata,Cicer milkvetch/Astragalus cicer,96.5551841445146,94.4027695955676,99.5869380638996,3.0,1.0,,,,,
+Megachile_rotundata,Crimson clover/Trifolium incarnatum,94.6703364131772,,,1.0,1.0,,,,,
+Megachile_rotundata,Crown vetch/Coronilla varia,99.994209982836,99.9898458217559,100.0,3.0,1.0,,,,,
+Megachile_rotundata,Hairy vetch/Vicia villosa,99.9980040184746,,,1.0,1.0,,,,,
+Megachile_rotundata,Persian clover/Trifolium resupinatum,37.6986547671798,,,1.0,1.0,,,,,
+Megachile_rotundata,Rapeseed/Brassica napus var. napus,60.5715228389648,32.0952686050232,94.9123416574986,5.0,1.0,,,,,
+Megachile_rotundata,Red clover/Trifolium pratense,99.8065648416168,99.6171356362735,100.0,6.0,1.0,,,,,
+Megachile_rotundata,Sainfoin/Onobrychis viciifolia,97.859504801493,96.1457594729688,99.7470428102335,3.0,1.0,,,,,
+Megachile_rotundata,Soybeans/Glycine max,91.0007652748828,,,1.0,1.0,42.85204142364,,,1.0,1.0
+Megachile_rotundata,Sweet clover/Melilotus officinalis,97.8220015887631,95.9991988911288,99.6484571976151,2.0,1.0,,,,,
+Megachile_rotundata,Trefoil/Lotus corniculatus,96.9992190386943,94.1237390718948,100.0,3.0,1.0,,,,,
+Megachile_rotundata,White clover/Trifolium repens,97.5768590874274,96.7035750086041,98.2053325459214,3.0,1.0,5.10244312841085,-12.3648145962391,22.2659032936621,3.0,1.0
+Megachile_rotundata,White sweet clover/Melilotus albus,95.5618656211067,92.0621695678709,98.9716485346348,2.0,1.0,,,,,
+Megachile_rotundata,Winter vetch/Vicia villosa subsp. varia,95.9058286874864,,,1.0,1.0,49.9895855030202,,,1.0,1.0
+Megachile_rotundata,Zigzag clover/Trifolium medium,99.7315000140076,99.4616086819247,100.0,3.0,1.0,,,,,
+Megachile_spp,Alfalfa/Medicago sativa,98.6286211551336,,,1.0,1.0,62.218765624132,,,1.0,1.0
+Megachile_spp,Sunn hemp/Crotalaria juncea,12.8201019198103,,,1.0,1.0,14.6673548602267,,,1.0,1.0
+Melipona_fasciculata,Eggplants/Solanum melongena,55.8709475807406,,,1.0,1.0,49.0430328689995,,,1.0,1.0
+Melipona_quadrifasciata,Tomatoes/Solanum lycopersicum,43.0077652534995,39.6881912811532,46.3273392258458,2.0,2.0,12.9799759219198,2.92478428985887,25.4452334139563,3.0,2.0
+Melipona_subnitida,Chillies and peppers/Capsicum annuum,2.15476217387954,-5.40538714396235,9.37463079835477,2.0,2.0,29.3219836602243,,,1.0,1.0
+Meliponini_unspecified,Oranges/Citrus sinensis,13.2333148921707,10.9913297020544,15.5762697326096,2.0,1.0,3.56098968225742,3.33827083155565,3.79049874182204,2.0,1.0
+Meliponini_unspecified,Rambutan/Nephelium lappaceum,88.6417207340141,86.1723223397858,91.1762351102403,2.0,1.0,46.4592498304966,37.8374117408588,55.6333130870327,2.0,1.0
+Mimemodes_monstrosus,"Cherimoya, custard apple/Annona cherimola",99.9987623915546,,,1.0,1.0,96.0737218763786,,,1.0,1.0
+Musca_domestica,Castor oil seed/Ricinus communis,80.7895832862568,78.3910308021408,83.0664531077639,2.0,1.0,91.5978516392013,84.1982166349949,99.0123155712718,2.0,1.0
+Musca_domestica,"Ginseng, American/Panax quinquefolius",30.3568040535262,,,1.0,1.0,,,,,
+Musca_domestica,Leek/Allium porrum,50.0758948166832,,,1.0,1.0,8.70576552924933,,,1.0,1.0
+Musca_domestica,Mangoes/Mangifera indica,86.2044194132352,,,1.0,1.0,,,,,
+Musca_domestica,Sunflower seed/Helianthus annuus,-4.28042551493527,,,1.0,1.0,7.11819959146286,,,1.0,1.0
+Nannotrigona_perilampoides,Chillies and peppers/Capsicum chinense,68.742660735255,,,1.0,1.0,27.1496939945177,,,1.0,1.0
+Nannotrigona_perilampoides,Tomatoes/Solanum lycopersicum,39.0666327954741,,,1.0,1.0,24.0736230742944,,,1.0,1.0
+Nannotrigona_testaceicornis,Cucumbers and gherkins/Cucumis sativus,31.2828913029689,3.28232568461512,47.5755979578107,4.0,2.0,39.3635998614143,,,1.0,1.0
+Nannotrigona_testaceicornis,Strawberries/Fragaria x ananassa,46.8128531934134,,,1.0,1.0,28.248607472999,,,1.0,1.0
+Nitidulidae_unspecified,Atemoya/Annona × atemoya,75.7133843644719,,,1.0,1.0,,,,,
+Osmia_aglaia,Raspberries/Rubus idaeus,27.5361321154633,,,1.0,1.0,,,,,
+Osmia_bicornis,Carrots/Daucus carota,-13.5141881766938,-17.6224566194623,-5.82627360304904,3.0,1.0,3.26601117404166,-1.2428116089524,9.49092135963376,3.0,1.0
+Osmia_bicornis,"Cherries, sour/Prunus cerasus",13.5213778644218,-0.93641293307482,28.3307258849578,2.0,1.0,,,,,
+Osmia_bicornis,"Currants, black/Ribes nigrum",14.6918026982798,0.432338798601304,24.8048291500836,3.0,2.0,0.906262719022507,-2.87641522334867,3.8098881844649,3.0,2.0
+Osmia_bicornis,Onions/Allium cepa,31.8469486609158,-13.7984002238559,55.7518923733842,3.0,1.0,1.91555248129602,-2.59407162302517,7.27687764458724,3.0,1.0
+Osmia_bicornis,Rapeseed/Brassica napus var. napus,53.5304144413142,,,1.0,1.0,44.4425451903765,,,1.0,1.0
+Osmia_bicornis,Turnip/Brassica rapa,72.0446119122597,68.9360984061085,75.7928290653929,3.0,1.0,6.0534545585693,-11.9595811712128,19.2134627305021,3.0,1.0
+Osmia_cornifrons,"Blueberry, highbush/Vaccinium corymbosum",65.6373399731609,,,1.0,1.0,,,,,
+Osmia_cornuta,Apples/Malus domestica,67.9031239640516,66.2913155005949,69.642401150945,2.0,1.0,64.634272173266,54.2173280246414,75.455138646021,2.0,1.0
+Osmia_cornuta,Blackberry/Rubus vestitus,60.9226703212639,58.7095421439121,63.0703213336053,2.0,1.0,53.6651203425995,41.9633490323877,64.9979688134746,2.0,1.0
+Osmia_cornuta,"Pear, European/Pyrus communis",65.9188515862429,55.1932017607236,78.4870775201632,4.0,1.0,85.451645337626,81.6387448229544,89.2721869354933,2.0,1.0
+Osmia_cornuta,Rapeseed/Brassica napus var. napus,93.0232017306967,,,1.0,1.0,13.0939740561372,,,1.0,1.0
+Osmia_cornuta,Strawberries/Fragaria x ananassa,3.52089488643901,,,1.0,1.0,31.7114014194185,30.9527892671098,32.4579601512338,2.0,1.0
+Osmia_ribifloris,"Blueberry, Elliot's/Vaccinium elliotti",-0.182920792684422,-49.9978086136986,49.9983886923936,6.0,1.0,,,,,
+Osmia_ribifloris,"Blueberry, Small black/Vaccinium tenellum",33.225626424108,-0.006587779750518,66.6512617110575,6.0,1.0,,,,,
+Osmia_ribifloris,"Blueberry, highbush/Vaccinium corymbosum",54.196441210513,23.9913361667573,94.8285659426992,7.0,1.0,,,,,
+Osmia_ribifloris,"Blueberry, rabbit-eye/Vaccinium virgatum",62.9186329167852,26.2828946231581,100.0,3.0,1.0,,,,,
+Osmia_ribifloris,"Blueberry, southern highbush/Vaccinium darrowi",67.1290691112955,33.3270011758351,100.0,3.0,1.0,,,,,
+Paratrigona_lineata,Chillies and peppers/Capsicum annuum,2.3273666141708,,,1.0,1.0,20.6119568486397,,,1.0,1.0
+Partamona_bilineata,Tomatoes/Solanum lycopersicum,-1.69354457792352,,,1.0,1.0,7.17340253931288,,,1.0,1.0
+Philidris_cf._cordata,"Cocoa, beans/Theobroma cacao",7.85990918160007,,,1.0,1.0,-9.86546731283684,,,1.0,1.0
+Protophormia_terraenovae,Onions/Allium cepa,79.6926191526783,,,1.0,1.0,,,,,
+Scaptotrigona_aff._depilis,Cucumbers and gherkins/Cucumis sativus,71.254288998586,,,1.0,1.0,36.2205232951735,,,1.0,1.0
+Scaptotrigona_aff._depilis,Strawberries/Fragaria x ananassa,34.8232630912332,,,1.0,1.0,22.7401686332323,,,1.0,1.0
+Scaptotrigona_mexicana,Tomatoes/Solanum lycopersicum,1.35321933194679,,,1.0,1.0,9.99054773267968,,,1.0,1.0
+Simuliidae_unspecified,Leatherleaf/Chamaedaphne calyculata,54.3721067290235,,,1.0,1.0,,,,,
+Simulium_venustum,"Blueberry, lowbush/Vaccinium angustifolium",58.3211830868569,,,1.0,1.0,,,,,
+Syrphidae_unspecified,Mangoes/Mangifera indica,99.9960939025819,,,1.0,1.0,,,,,
+Syrphidae_unspecified,Rapeseed/Brassica napus var. napus,49.4499419205844,,,1.0,1.0,39.3638356419943,,,1.0,1.0
+Tetragonisca_angustula,Cucumbers and gherkins/Cucumis sativus,10.4874674605633,1.32464968513813,21.3245996852631,3.0,1.0,,,,,
+Tetragonula_carbonaria,Chillies and peppers/Capsicum annuum,22.5840863624149,,,1.0,1.0,24.2748884252975,,,1.0,1.0
+Tetragonula_carbonaria,Strawberries/Fragaria x ananassa,99.9999596774356,,,1.0,1.0,79.9703975812232,,,1.0,1.0
+Tetragonula_iridipennis,Chamomile/Matricaria chamomilla,23.9349955530279,,,1.0,1.0,29.2589219116647,,,1.0,1.0
+Tetragonula_iridipennis,Chayote/Sicyos edulis,51.0095395881369,,,1.0,1.0,12.9682168831786,,,1.0,1.0
+Tetragonula_iridipennis,Pigeon peas/Cajanus cajan,99.0552758951571,,,1.0,1.0,,,,,
+Tetragonula_iridipennis,Ribbed gourd/Luffa acutangula,99.9996910361279,99.9996865213589,99.999695605456,2.0,1.0,,,,,
+Tetragonula_iridipennis,"Squash, scallop/Cucurbita pepo var. clypeata",99.9997023818381,,,1.0,1.0,,,,,
+Tetragonula_minangkabau,Strawberries/Fragaria x ananassa,-4.40438807552709,,,1.0,1.0,14.6944692880209,,,1.0,1.0
+Thrips_spp,Elderberry/Sambucus nigra,99.9987623915546,,,1.0,1.0,,,,,
+Xylocopa_olivacea,Pigeon peas/Cajanus cajan,17.056360402336,16.157375507357,18.0206242834648,2.0,1.0,33.6274707462181,31.1162971606379,36.0888688395173,2.0,1.0
+Xylocopa_spp,Passion fruit/Passiflora edulis,99.9994760035841,,,1.0,1.0,,,,,
+Xylocopa_spp,Sunn hemp/Crotalaria juncea,8.10783419479072,,,1.0,1.0,10.5205401600279,,,1.0,1.0
+Xylocopa_varipuncta,Cotton/Gossypium hirsutum,42.0994055191362,-12.62232369447,97.5934172014828,2.0,1.0,23.1983833203038,-2.29868543926442,47.9411009331393,2.0,1.0
+Xylocopa_virginica,"Blueberry, rabbit-eye/Vaccinium virgatum",-12.7488770032171,,,1.0,1.0,32.8778742017876,26.3005043245398,39.4684251809938,2.0,1.0
+Anthophila_unspecified,"Bean, broad/Vicia faba",,,,,,-12.6279513920268,,,1.0,1.0
+Apis_cerana,Camphor basil/Ocimum kilimandscharicum,,,,,,29.3087992183497,,,1.0,1.0
+Apis_spp,Strawberries/Fragaria x ananassa,,,,,,22.6632348763607,,,1.0,1.0
+Bombus_huntii,Tomatoes/Solanum lycopersicum,,,,,,8.76667206306936,2.26878078769893,19.6689106646236,3.0,1.0
+Bombus_terrestris,Cotton/Gossypium hirsutum,,,,,,18.8232772797616,12.5879780096303,24.6481212252376,2.0,1.0
+Episyrphus_balteatus,Rapeseed/Brassica napus var. napus,,,,,,16.9588659781757,,,1.0,1.0
+Melipona_quadrifasciata,Chillies and peppers/Capsicum annuum,,,,,,22.1937225120696,,,1.0,1.0
+Melipona_scutellaris,Chillies and peppers/Capsicum annuum,,,,,,1.08205059694832,,,1.0,1.0
+Osmia_cornifrons,Chillies and peppers/Capsicum annuum,,,,,,29.8885629387418,,,1.0,1.0
+Plebeia_nigriceps,Strawberries/Fragaria x ananassa,,,,,,29.2279438197752,26.9072136695826,32.7325285424776,3.0,1.0

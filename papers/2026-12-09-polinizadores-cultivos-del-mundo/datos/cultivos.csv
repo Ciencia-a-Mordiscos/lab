@@ -1,0 +1,437 @@
+cultivo,especie,estatus,grupo_fao,parte_consumida,origen_estimado,contrib_rendimiento_pct,clase_rendimiento,n_estudios_rendimiento,ic95_inf_rendimiento_pct,ic95_sup_rendimiento_pct,contrib_calidad_pct,ic95_inf_calidad_pct,ic95_sup_calidad_pct,n_estudios_calidad,clase_klein_2007,valor_siopa_2024
+Okra,Abelmoschus esculentus,global,Vegetables,Direct_Reproductive,meta_analisis,32.81,modest,3.0,25.91,40.89,12.96,5.86,20.03,4.0,modest,14.0
+Feijoa,Feijoa sellowiana,regional,Fruits and berries,Direct_Reproductive,meta_analisis,90.73,essential,2.0,81.4,100.0,,,,,high,95.0
+Chinese gooseberry,Actinidia chinensis,regional,Fruits and berries,Direct_Reproductive,meta_analisis,36.19,modest,1.0,,,,,,,unknown,74.0
+Kiwi fruit,Actinidia chinensis var. deliciosa,global,Fruits and berries,Direct_Reproductive,meta_analisis,49.39,high,5.0,33.98,64.68,32.36,-2.67,76.32,3.0,essential,59.0
+Cashew,Anacardium occidentale,global,Nuts,Direct_Reproductive,meta_analisis,82.68,high,6.0,67.49,100.0,,,,,high,100.0
+"Cherimoya, custard apple",Annona cherimola,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,2.0,99.99,100.0,99.66,,,1.0,essential,100.0
+Marolo,Annona crassiflora,regional,Fruits and berries,Direct_Reproductive,siopa_2024,100.0,essential,,,,,,,,unknown,100.0
+Sugar apple,Annona squamosa,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,2.0,100.0,100.0,,,,,essential,100.0
+Custard apple,Annona reticulata,regional,Fruits and berries,Direct_Reproductive,siopa_2024,100.0,essential,,,,,,,,unknown,100.0
+Peanut,Arachis hypogaea,global,Pulses,Direct_Reproductive,siopa_2024,22.0,modest,,,,,,,,little,22.0
+Jackfruit,Artocarpus heterophyllus,global,Fruits and berries,Direct_Reproductive,siopa_2024,84.0,high,,,,,,,,unknown,84.0
+Pawpaw,Asimina triloba,regional,Fruits and berries,Direct_Reproductive,siopa_2024,86.0,high,,,,,,,,essential,86.0
+Carambola,Averrhoa carambola,global,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,high,93.0
+"Brazil nuts, with shell",Bertholletia excelsa,regional,Nuts,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,essential,100.0
+Annatto,Bixa orellana,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,siopa_2024,98.0,essential,,,,,,,,unknown,98.0
+"Mustard, brown",Brassica juncea,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,25.01,modest,14.0,18.72,30.25,18.83,12.9,23.44,8.0,unknown,40.0
+Rapeseed,Brassica napus var. napus,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,29.07,modest,34.0,21.74,36.58,13.86,9.52,18.38,33.0,modest,27.0
+Turnip,Brassica rapa,global,Vegetables,Indirect_Vegetative,meta_analisis,68.1,high,4.0,49.05,88.16,17.15,-8.75,42.87,3.0,high,39.0
+Rapeseed,Brassica rapa,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,67.95,high,12.0,52.46,84.59,37.05,22.26,51.5,6.0,high,39.0
+Pigeon peas,Cajanus cajan,global,Pulses,Direct_Reproductive,meta_analisis,38.62,modest,10.0,22.8,51.94,20.22,13.44,26.06,5.0,little,17.0
+Camellia oil,Camellia oleifera,regional,Oil-bearing crops,Direct_Reproductive,meta_analisis,94.98,essential,1.0,,,,,,,unknown,87.0
+Capers,Capparis spinosa,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,siopa_2024,83.0,high,,,,,,,,increase,83.0
+Chillies and peppers,Capsicum annuum,global,Vegetables,Direct_Reproductive,meta_analisis,23.6,modest,19.0,14.81,31.09,16.3,10.63,20.72,20.0,little,48.0
+Chillies and peppers,Capsicum chinense,regional,Vegetables,Direct_Reproductive,meta_analisis,68.74,high,1.0,,,48.08,27.27,69.75,2.0,unknown,85.0
+Papayas,Carica papaya,global,Fruits and berries,Direct_Reproductive,meta_analisis,46.87,high,2.0,31.58,62.5,99.7,,,1.0,little,91.0
+Safflower seed,Carthamus tinctorius,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,42.38,high,7.0,29.37,55.66,7.86,-0.62,14.97,5.0,little,58.0
+Caraway,Carum carvi,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,43.45,high,1.0,,,,,,,modest,20.0
+"Chestnut, Japanese",Castanea crenata,regional,Nuts,Direct_Reproductive,meta_analisis,38.25,modest,1.0,10.61,61.69,71.94,51.55,94.85,1.0,unknown,77.0
+"Chestnut, Chinese",Castanea mollissima,regional,Nuts,Direct_Reproductive,meta_analisis,5.53,little,1.0,-0.62,8.92,,,,,unknown,6.0
+"Chestnut, European",Castanea sativa,global,Nuts,Direct_Reproductive,meta_analisis,55.31,high,2.0,41.42,70.81,63.25,,,1.0,modest,35.0
+"Chestnut, Euro-Japanese",Castanea sativa x crenata,regional,Nuts,Direct_Reproductive,meta_analisis,39.2,modest,1.0,18.89,64.38,90.2,80.3,100.0,1.0,unknown,76.0
+Chick peas,Cicer arietinum,global,Pulses,Direct_Reproductive,meta_analisis,38.83,modest,1.0,,,24.48,,,1.0,no contribution,27.0
+Watermelons,Citrullus lanatus,global,Fruits and berries,Direct_Reproductive,meta_analisis,80.36,high,9.0,66.2,96.96,31.97,14.86,54.92,2.0,essential,87.0
+Lemons,Citrus limon,global,Fruits and berries,Direct_Reproductive,meta_analisis,52.64,high,6.0,34.37,69.43,14.51,-0.84,35.49,2.0,little,80.0
+Grapefruit,Citrus paradisi,global,Fruits and berries,Direct_Reproductive,meta_analisis,58.59,high,4.0,36.78,77.62,99.99,,,1.0,little,63.0
+Tangelo,Citrus x tangelo,global,Fruits and berries,Direct_Reproductive,meta_analisis,52.53,high,3.0,37.27,67.02,54.62,25.05,88.35,3.0,little,100.0
+"Mandarins (Mandarins, Tangerins, Clementins)",Citrus reticulata,global,Fruits and berries,Direct_Reproductive,meta_analisis,46.01,high,12.0,28.67,63.57,31.19,18.12,45.12,8.0,little,67.0
+Oranges,Citrus sinensis,global,Fruits and berries,Direct_Reproductive,meta_analisis,51.45,high,8.0,37.66,65.22,14.73,-7.43,27.75,5.0,little,19.0
+Coconuts,Cocos nucifera,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,36.2,modest,1.0,,,,,,,modest,36.0
+Coffee,Coffea arabica,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,12.98,modest,13.0,2.64,25.06,8.59,-2.12,15.07,4.0,modest,31.0
+Coffee,Coffea canephora,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,49.01,high,3.0,0.64,79.15,,,,,high,63.0
+Coriander,Coriandrum sativum,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,44.44,high,11.0,30.54,57.05,15.43,-0.19,33.96,6.0,high,47.0
+"Melons, other",Cucumis melo,global,Vegetables,Direct_Reproductive,meta_analisis,87.24,high,5.0,74.09,100.0,20.93,,,1.0,essential,100.0
+Cucumbers and gherkins,Cucumis sativus,global,Vegetables,Direct_Reproductive,meta_analisis,52.02,high,19.0,38.57,64.9,32.92,21.55,41.75,18.0,high,56.0
+"Squash, winter",Cucurbita maxima,global,Vegetables,Direct_Reproductive,meta_analisis,100.0,essential,1.0,100.0,100.0,,,,,essential,100.0
+"Squash, butternut",Cucurbita moschata,global,Vegetables,Direct_Reproductive,meta_analisis,86.07,high,3.0,73.53,100.0,,,,,essential,90.0
+"Squash, pumpkin",Cucurbita pepo var. pepo,global,Vegetables,Direct_Reproductive,meta_analisis,77.42,high,5.0,59.47,100.0,30.01,-18.48,79.18,2.0,essential,100.0
+"Squash, zucchini",Cucurbita pepo var. cylindrica,global,Vegetables,Direct_Reproductive,meta_analisis,69.22,high,2.0,42.86,95.0,40.8,21.08,59.55,2.0,essential,31.0
+Cumin,Cuminum cyminum,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,65.37,high,2.0,53.82,76.84,-1.95,,,1.0,high,29.0
+Quinces,Cydonia oblonga,global,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,2.0,100.0,100.0,,,,,unknown,100.0
+Longan,Dimocarpus longan,regional,Fruits and berries,Direct_Reproductive,meta_analisis,64.84,high,1.0,,,,,,,little,50.0
+Persimmons,Diospyros kaki,global,Fruits and berries,Direct_Reproductive,meta_analisis,23.54,modest,5.0,-1.85,46.23,56.83,30.05,84.13,4.0,little,60.0
+Durian,Durio zibethinus,regional,Fruits and berries,Direct_Reproductive,meta_analisis,97.43,essential,2.0,94.68,100.0,,,,,high,92.0
+"Oil, palm",Elaeis guineensis,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,41.81,high,1.0,,,24.78,,,1.0,little,81.0
+Cardamom,Elettaria cardamomum,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,siopa_2024,99.0,essential,,,,,,,,high,99.0
+Loquat,Eriobotrya japonica,global,Fruits and berries,Direct_Reproductive,meta_analisis,60.07,high,5.0,35.5,83.59,27.59,9.96,41.68,3.0,high,75.0
+Acai,Euterpe oleracea,regional,Fruits and berries,Direct_Reproductive,meta_analisis,84.37,high,1.0,,,,,,,unknown,84.0
+Buckwheat,Fagopyrum esculentum,global,Cereals,Direct_Reproductive,meta_analisis,44.91,high,8.0,28.93,60.5,19.57,-4.21,40.0,5.0,high,49.0
+Figs,Ficus carica,global,Fruits and berries,Direct_Reproductive,siopa_2024,32.0,modest,,,,,,,,modest,32.0
+Fennel,Foeniculum vulgare,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,51.23,high,6.0,34.07,66.65,-3.3,-22.74,17.02,4.0,high,87.0
+Strawberries,Fragaria x ananassa,global,Fruits and berries,Direct_Reproductive,meta_analisis,50.31,high,28.0,44.0,56.44,22.68,17.85,28.05,36.0,modest,54.0
+Cotton,Gossypium hirsutum,global,Fibre crops,Direct_Reproductive,meta_analisis,30.66,modest,6.0,12.03,43.59,17.85,7.81,25.88,7.0,modest,20.0
+Sunflower seed,Helianthus annuus,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,40.82,high,49.0,37.6,43.58,16.95,13.62,20.38,30.0,modest,54.0
+Barbados nut,Jatropha curcas,regional,Nuts,Direct_Reproductive,meta_analisis,67.16,high,15.0,54.88,78.65,26.17,10.13,38.28,9.0,unknown,58.0
+Linseed,Linum usitatissimum,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,27.11,modest,2.0,-12.59,56.7,4.5,3.86,5.07,1.0,little,3.0
+Lychee,Litchi chinensis,global,Fruits and berries,Direct_Reproductive,meta_analisis,76.99,high,16.0,66.78,87.96,34.4,4.26,60.47,7.0,little,80.0
+Honeysuckle,Lonicera caerulea,regional,Fruits and berries,Direct_Reproductive,meta_analisis,81.51,high,1.0,73.02,90.63,34.0,30.11,37.49,1.0,unknown,64.0
+Ribbed gourd,Luffa acutangula,global,Vegetables,Direct_Reproductive,meta_analisis,100.0,essential,1.0,100.0,100.0,,,,,unknown,100.0
+Egyptian cucumber,Luffa aegyptiaca,global,Vegetables,Direct_Reproductive,siopa_2024,100.0,essential,,,,,,,,unknown,100.0
+Macadamia nut,Macadamia integrifolia,regional,Nuts,Direct_Reproductive,meta_analisis,78.82,high,5.0,70.32,88.82,0.35,,,1.0,essential,76.0
+Acerola,Malpighia emarginata,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,2.0,100.0,100.0,-2.54,-7.88,3.0,1.0,unknown,86.0
+Apples,Malus domestica,global,Fruits and berries,Direct_Reproductive,meta_analisis,88.9,high,28.0,85.26,92.92,44.71,31.49,57.23,12.0,high,73.0
+Mangoes,Mangifera indica,global,Fruits and berries,Direct_Reproductive,meta_analisis,69.84,high,11.0,52.09,89.12,70.56,40.47,95.22,2.0,high,71.0
+Sapodilla,Manilkara zapota,regional,Fruits and berries,Direct_Reproductive,meta_analisis,77.69,high,2.0,69.66,85.43,,,,,essential,90.0
+Bitter gourd,Momordica charantia,regional,Vegetables,Direct_Reproductive,meta_analisis,100.0,essential,3.0,100.0,100.0,,,,,unknown,96.0
+"Nutmeg, mace",Myristica fragrans,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,siopa_2024,100.0,essential,,,,,,,,high,100.0
+Rambutan,Nephelium lappaceum,regional,Fruits and berries,Direct_Reproductive,meta_analisis,94.23,essential,2.0,88.45,98.22,46.82,37.84,55.63,1.0,little,54.0
+Black cumin,Nigella sativa,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,36.73,modest,4.0,30.11,43.65,26.09,,,1.0,unknown,47.0
+Prickly pear,Opuntia ficus-indica,global,Fruits and berries,Direct_Reproductive,siopa_2024,41.0,high,,,,,,,,modest,41.0
+Peony,Paeonia ostii,regional,Oil-bearing crops,Direct_Reproductive,siopa_2024,52.0,high,,,,,,,,unknown,52.0
+Poppy,Papaver somniferum,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,siopa_2024,41.0,high,,,,,,,,unknown,41.0
+Passion fruit,Passiflora edulis,global,Fruits and berries,Direct_Reproductive,meta_analisis,93.38,essential,6.0,86.35,100.0,90.0,,,1.0,essential,100.0
+Sweet granadilla,Passiflora ligularis,regional,Fruits and berries,Direct_Reproductive,meta_analisis,93.85,essential,1.0,,,99.98,,,1.0,unknown,99.0
+Avocados,Persea americana,global,Fruits and berries,Direct_Reproductive,meta_analisis,65.06,high,6.0,46.77,83.84,-0.72,-1.47,0.07,2.0,high,86.0
+"Bean, scarlet runner",Phaseolus coccineus,regional,Vegetables,Direct_Reproductive,meta_analisis,70.8,high,6.0,55.6,85.61,30.47,3.97,54.28,3.0,little,78.0
+"Bean, common",Phaseolus vulgaris,global,Pulses,Direct_Reproductive,meta_analisis,9.25,little,3.0,-0.23,18.2,3.87,,,1.0,little,19.0
+Camapu,Physalis angulata,global,Fruits and berries,Direct_Reproductive,siopa_2024,100.0,essential,,,,,,,,unknown,100.0
+Cape gooseberry,Physalis peruviana,regional,Fruits and berries,Direct_Reproductive,meta_analisis,39.51,modest,1.0,,,14.3,8.88,19.74,2.0,unknown,34.0
+Anise,Pimpinella anisum,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,siopa_2024,45.0,high,,,,,,,,unknown,45.0
+Chichituna,Polaskia chichipe,regional,Fruits and berries,Direct_Reproductive,siopa_2024,67.0,high,,,,,,,,unknown,67.0
+Apricots,Prunus armeniaca,global,Fruits and berries,Direct_Reproductive,meta_analisis,34.32,modest,2.0,14.25,52.83,6.2,,,1.0,high,95.0
+Cherries,Prunus avium,global,Fruits and berries,Direct_Reproductive,meta_analisis,84.65,high,10.0,79.67,90.82,0.68,-3.71,4.87,2.0,high,82.0
+"Cherries, sour",Prunus cerasus,global,Fruits and berries,Direct_Reproductive,meta_analisis,68.25,high,10.0,61.36,76.15,2.04,-3.25,7.82,2.0,high,75.0
+Plums,Prunus domestica,global,Fruits and berries,Direct_Reproductive,meta_analisis,37.41,modest,5.0,21.81,51.33,0.03,-2.43,3.6,1.0,high,60.0
+"Almonds, with shell",Prunus amygdalus,global,Fruits and berries,Direct_Reproductive,meta_analisis,77.62,high,20.0,73.04,82.22,0.13,-1.84,1.99,4.0,high,84.0
+Peaches,Prunus persica,global,Fruits and berries,Direct_Reproductive,meta_analisis,19.37,modest,9.0,11.8,26.9,0.03,-15.75,22.6,3.0,high,37.0
+Guavas,Psidium guajava,global,Fruits and berries,Direct_Reproductive,meta_analisis,53.81,high,6.0,37.91,68.53,33.16,-1.26,59.19,3.0,modest,8.0
+"Bean, winged",Psophocarpus tetragonolobus,regional,Vegetables,Direct_Reproductive,siopa_2024,69.0,high,,,,,,,,unknown,69.0
+Pomegranate,Punica granatum,global,Fruits and berries,Direct_Reproductive,meta_analisis,47.82,high,3.0,32.86,60.53,,,,,modest,40.0
+"Pear, European",Pyrus communis,global,Fruits and berries,Direct_Reproductive,meta_analisis,58.06,high,9.0,48.05,70.1,37.56,16.58,59.35,7.0,high,74.0
+"Currants, Red",Ribes rubrum,global,Fruits and berries,Direct_Reproductive,meta_analisis,2.8,little,1.0,-4.69,9.92,8.84,3.06,14.58,1.0,modest,42.0
+Gooseberries,Ribes uva-crispa,regional,Fruits and berries,Direct_Reproductive,meta_analisis,66.86,high,1.0,,,73.74,,,1.0,unknown,45.0
+Castor oil seed,Ricinus communis,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,87.73,high,1.0,86.33,89.29,94.92,90.52,99.27,1.0,unknown,81.0
+Rose hips,Rosa multiflora,regional,Fruits and berries,Direct_Reproductive,meta_analisis,98.99,essential,1.0,,,89.7,,,1.0,high,99.0
+Blackberry,Rubus vestitus,regional,Fruits and berries,Direct_Reproductive,meta_analisis,53.25,high,2.0,42.28,66.52,49.85,36.31,62.75,1.0,high,45.0
+Raspberries,Rubus idaeus,global,Fruits and berries,Direct_Reproductive,meta_analisis,37.74,modest,7.0,24.02,51.89,27.49,13.58,38.14,7.0,high,55.0
+Dragonfruit,Selenicereus undatus,global,Fruits and berries,Direct_Reproductive,meta_analisis,10.8,modest,2.0,0.0,21.91,-0.36,-19.5,16.92,2.0,unknown,22.0
+Dragonfruit,Selenicereus costaricensis,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,100.0,100.0,,,,,unknown,100.0
+Sesame seed,Sesamum indicum,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,31.86,modest,9.0,25.96,38.06,19.36,8.51,26.5,8.0,modest,25.0
+Tomatoes,Solanum lycopersicum,global,Vegetables,Direct_Reproductive,meta_analisis,30.27,modest,25.0,21.91,38.7,19.59,13.63,24.75,25.0,little,27.0
+Eggplants,Solanum melongena,global,Vegetables,Direct_Reproductive,meta_analisis,38.67,modest,11.0,29.9,47.06,22.46,14.39,30.16,7.0,modest,83.0
+Naranjillo,Solanum quitoense,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,high,100.0
+"Mombin, yellow",Spondias mombin,regional,Fruits and berries,Direct_Reproductive,meta_analisis,64.51,high,1.0,,,,,,,little,78.0
+"Cocoa, beans",Theobroma cacao,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,74.87,high,3.0,49.38,100.0,27.83,,,1.0,essential,100.0
+Snake gourd,Trichosanthes cucumerina,global,Vegetables,Direct_Reproductive,meta_analisis,88.41,high,1.0,76.56,100.0,,,,,unknown,91.0
+Pointed gourd,Trichosanthes dioica,regional,Vegetables,Direct_Reproductive,siopa_2024,100.0,essential,,,,,,,,unknown,100.0
+Berseem clover,Trifolium alexandrinum,regional,Fodder crops,Indirect_Vegetative,meta_analisis,56.78,high,4.0,50.41,63.8,,,,,unknown,24.0
+"Blueberry, highbush",Vaccinium corymbosum,global,Fruits and berries,Direct_Reproductive,meta_analisis,68.45,high,17.0,59.34,78.11,43.63,34.03,53.04,11.0,high,53.0
+"Cranberries, American",Vaccinium macrocarpon,regional,Fruits and berries,Direct_Reproductive,meta_analisis,43.63,high,4.0,28.11,58.08,36.12,9.42,54.6,4.0,high,58.0
+Bilberry,Vaccinium myrtillus,regional,Fruits and berries,Direct_Reproductive,meta_analisis,81.82,high,1.0,,,,,,,high,93.0
+"Blueberry, rabbit-eye",Vaccinium virgatum,regional,Fruits and berries,Direct_Reproductive,meta_analisis,75.97,high,5.0,68.55,84.95,48.81,32.9,65.45,3.0,high,79.0
+Lingonberry,Vaccinium vitis-idaea,regional,Fruits and berries,Direct_Reproductive,meta_analisis,98.46,essential,2.0,96.76,100.0,62.38,,,1.0,unknown,88.0
+Vanilla,Vanilla planifolia,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,siopa_2024,100.0,essential,,,,,,,,essential,100.0
+"Bean, broad",Vicia faba,global,Pulses,Direct_Reproductive,meta_analisis,25.35,modest,23.0,19.99,30.56,7.72,4.0,11.19,16.0,modest,5.0
+Bambara beans,Vigna subterranea,regional,Pulses,Direct_Reproductive,meta_analisis,32.33,modest,1.0,17.38,47.46,45.32,44.6,46.06,1.0,little,87.0
+"Cow peas, dry",Vigna unguiculata,global,Pulses,Direct_Reproductive,meta_analisis,1.21,little,2.0,-4.79,7.23,12.08,-8.66,25.53,3.0,little,22.0
+Karite nuts,Vitellaria paradoxa,regional,Oil-bearing crops,Direct_Reproductive,meta_analisis,60.13,high,4.0,42.67,81.33,-36.29,-43.89,-28.37,1.0,modest,54.0
+Jujube,Ziziphus jujuba,regional,Fruits and berries,Direct_Reproductive,meta_analisis,85.06,high,4.0,76.8,95.16,50.33,4.38,97.38,2.0,modest,97.0
+Pulasan,Nephelium ramboutan-ake,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Elephant apple,Dillenia indica,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Nance,Byrsonima crassifolia,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Parkia timoriana,Parkia timoriana,regional,Others,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Gherkins,Cucumis anguria,regional,Vegetables,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Bitter bean,Parkia speciosa,regional,Pulses,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Bitter tomato,Solanum insanum,regional,Vegetables,Direct_Reproductive,meta_analisis,100.0,essential,1.0,100.0,100.0,,,,,unknown,
+Calabash,Lagenaria siceraria,regional,Vegetables,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Elderberry,Sambucus nigra,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,modest,
+Nisinda,Vitex negundo,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Pitaya,Stenocereus queretaroensis,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,100.0,100.0,,,,,unknown,
+Japanese Cornelian Cherry,Cornus officinalis,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Gum arabic,Senegalia senegal,regional,Others,Indirect_Vegetative,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Acacia,Acacia pycnantha,regional,Others,Indirect_Vegetative,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Pomelo,Citrus maxima,global,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,little,
+Mountain ash,Alniaria alnifolia,regional,Others,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Sloe,Prunus spinosa,global,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,high,
+Pongamia,Pongamia pinnata,regional,Oil-bearing crops,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Soursop,Annona muricata,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Crossberry,Grewia occidentalis,regional,Fruits and berries,Direct_Reproductive,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Salai guggul,Boswellia serrata,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Crown vetch,Coronilla varia,regional,Fodder crops,Indirect_Vegetative,meta_analisis,100.0,essential,2.0,100.0,100.0,,,,,unknown,
+Cratylia,Cratylia argentea,regional,Fodder crops,Indirect_Vegetative,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Bitter Aloe,Aloe ferox,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Karaya,Sterculia urens,regional,Others,Indirect_Vegetative,meta_analisis,100.0,essential,1.0,,,,,,,unknown,
+Korean raspberry,Rubus crataegifolius,regional,Fruits and berries,Direct_Reproductive,meta_analisis,99.99,essential,1.0,,,,,,,unknown,
+Arjuna,Terminalia arjuna,regional,Fodder crops,Indirect_Vegetative,meta_analisis,99.99,essential,1.0,,,,,,,unknown,
+Durian,Durio kutejensis,regional,Fruits and berries,Direct_Reproductive,meta_analisis,99.99,essential,1.0,,,,,,,unknown,
+Glandular clover,Trifolium glanduliferum,regional,Fodder crops,Indirect_Vegetative,meta_analisis,99.99,essential,1.0,,,,,,,unknown,
+Zigzag clover,Trifolium medium,regional,Fodder crops,Indirect_Vegetative,meta_analisis,99.78,essential,1.0,99.59,100.0,,,,,unknown,
+"Blueberry, velvetleaf",Vaccinium myrtilloides,regional,Fruits and berries,Direct_Reproductive,meta_analisis,99.65,essential,1.0,,,,,,,unknown,
+Hairy clover,Trifolium argutum,regional,Fodder crops,Indirect_Vegetative,meta_analisis,99.51,essential,1.0,99.49,99.53,,,,,unknown,
+Asparagus,Asparagus officinalis,global,Vegetables,Indirect_Vegetative,meta_analisis,99.2,essential,1.0,,,,,,,increase,
+Arrowleaf clover,Trifolium vesiculosum,regional,Fodder crops,Indirect_Vegetative,meta_analisis,99.04,essential,2.0,98.41,99.67,81.81,,,1.0,unknown,
+"Squash, scallop",Cucurbita pepo var. clypeata,global,Vegetables,Direct_Reproductive,meta_analisis,98.8,essential,2.0,97.56,100.0,3.23,,,1.0,essential,
+Mountain hawthorn,Crataegus pinnatifida,regional,Fruits and berries,Direct_Reproductive,meta_analisis,98.65,essential,1.0,,,98.53,,,1.0,unknown,
+Red clover,Trifolium pratense,global,Fodder crops,Indirect_Vegetative,meta_analisis,98.6,essential,4.0,97.28,100.0,,,,,unknown,
+Winter vetch,Vicia villosa subsp. varia,regional,Fodder crops,Indirect_Vegetative,meta_analisis,98.55,essential,2.0,98.51,98.58,59.34,34.96,82.85,2.0,unknown,
+Sainfoin,Onobrychis viciifolia,regional,Fodder crops,Indirect_Vegetative,meta_analisis,98.31,essential,1.0,97.07,100.0,,,,,unknown,
+Sweet clover,Melilotus officinalis,regional,Fodder crops,Indirect_Vegetative,meta_analisis,98.14,essential,1.0,96.65,99.64,,,,,unknown,
+Muskmelon,Cucumis melo var. reticulatus,global,Vegetables,Direct_Reproductive,meta_analisis,98.02,essential,4.0,95.99,100.0,20.94,-14.75,46.68,2.0,essential,
+Broad-leaved bulbine,Bulbine latifolia,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,97.9,essential,1.0,,,,,,,unknown,
+Cicer milkvetch,Astragalus cicer,regional,Fodder crops,Indirect_Vegetative,meta_analisis,97.72,essential,2.0,96.49,99.04,65.38,,,1.0,unknown,
+Indian gooseberry,Phyllanthus emblica,regional,Fruits and berries,Direct_Reproductive,meta_analisis,97.52,essential,2.0,96.18,98.93,,,,,unknown,
+Golden-flowered tea,Camellia petelotii,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,97.5,essential,1.0,,,,,,,unknown,
+Pallidum clover,Trifolium pallidum,regional,Fodder crops,Indirect_Vegetative,meta_analisis,97.42,essential,1.0,,,,,,,unknown,
+Trefoil,Lotus corniculatus,global,Fodder crops,Indirect_Vegetative,meta_analisis,97.19,essential,1.0,94.33,100.0,,,,,unknown,
+Tallowtree seed,Triadica sebifera,regional,Oil-bearing crops,Direct_Reproductive,meta_analisis,97.12,essential,1.0,,,,,,,unknown,
+Isthmocarpum clover,Trifolium isthmocarpum,regional,Fodder crops,Indirect_Vegetative,meta_analisis,96.92,essential,1.0,95.05,98.69,,,,,unknown,
+Hairy vetch,Vicia villosa,global,Fodder crops,Indirect_Vegetative,meta_analisis,96.89,essential,2.0,93.93,100.0,7.92,,,1.0,unknown,
+Balansa clover,Trifolium michelianum,regional,Fodder crops,Indirect_Vegetative,meta_analisis,96.84,essential,1.0,95.78,97.86,,,,,unknown,
+Camellia oil,Camellia osmantha,regional,Oil-bearing crops,Direct_Reproductive,meta_analisis,96.79,essential,1.0,,,,,,,unknown,
+White sweet clover,Melilotus albus,global,Fodder crops,Indirect_Vegetative,meta_analisis,96.58,essential,1.0,94.02,99.15,,,,,unknown,
+Crimson clover,Trifolium incarnatum,global,Fodder crops,Indirect_Vegetative,meta_analisis,96.52,essential,1.0,,,,,,,unknown,
+Golden shower,Cassia fistula,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,96.09,essential,1.0,,,,,,,unknown,
+Ball clover,Trifolium nigrescens,regional,Fodder crops,Indirect_Vegetative,meta_analisis,95.05,essential,1.0,91.05,98.97,,,,,unknown,
+Broccoli,Brassica oleracea var. italica,global,Vegetables,Indirect_Vegetative,meta_analisis,94.99,essential,1.0,93.39,96.46,,,,,increase,
+Arugula,Eruca vesicaria subsp. sativa,global,Vegetables,Indirect_Vegetative,meta_analisis,93.46,essential,2.0,90.98,95.77,70.66,63.16,77.96,2.0,unknown,
+Alsike clover,Trifolium hybridum,regional,Fodder crops,Indirect_Vegetative,meta_analisis,92.98,essential,2.0,87.62,100.0,90.9,87.11,95.22,1.0,unknown,
+White clover,Trifolium repens,global,Fodder crops,Indirect_Vegetative,meta_analisis,92.53,essential,5.0,88.23,98.13,45.0,19.8,70.27,3.0,unknown,
+Cantaloupe,Cucumis melo var. cantalupensis,global,Vegetables,Direct_Reproductive,meta_analisis,92.43,essential,2.0,88.52,96.26,-19.26,,,1.0,essential,
+Atemoya,Annona × atemoya,regional,Fruits and berries,Direct_Reproductive,meta_analisis,91.83,essential,3.0,83.3,100.0,23.79,,,1.0,essential,
+Wolfberry,Lycium barbarum,regional,Fruits and berries,Direct_Reproductive,meta_analisis,91.62,essential,1.0,83.13,100.0,,,,,unknown,
+Sichuan pepper,Zanthoxylum schinifolium,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,91.48,essential,1.0,,,89.79,,,1.0,unknown,
+Camellia oil,Camellia drupifera,regional,Oil-bearing crops,Direct_Reproductive,meta_analisis,91.27,essential,1.0,,,,,,,unknown,
+Tamarind,Tamarindus indica,global,Fruits and berries,Direct_Reproductive,meta_analisis,89.88,high,1.0,,,,,,,little,
+Syrian oregano,Origanum syriacum,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,89.07,high,1.0,88.89,89.24,,,,,unknown,
+Banana passionfruit,"Passiflora tripartita var. mollissima""",regional,Fruits and berries,Direct_Reproductive,meta_analisis,87.69,high,1.0,,,-24.99,,,1.0,unknown,
+St Lucie Cherry,Prunus mahaleb,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,87.25,high,2.0,75.08,100.0,,,,,unknown,
+Alfalfa,Medicago sativa,global,Fodder crops,Indirect_Vegetative,meta_analisis,85.35,high,20.0,79.82,91.7,58.54,52.04,65.79,9.0,unknown,
+Umbrella thorn acacia,Vachellia tortilis,regional,Others,Indirect_Vegetative,meta_analisis,84.1,high,1.0,,,,,,,unknown,
+Orchard grass,Dactylis glomerata,regional,Fodder crops,Indirect_Vegetative,meta_analisis,83.62,high,1.0,,,4.29,,,1.0,unknown,
+Chervil,Chaerophyllum bulbosum,regional,Vegetables,Indirect_Vegetative,meta_analisis,83.33,high,1.0,,,,,,,unknown,
+Trifoliate orange,Citrus trifoliata,regional,Fruits and berries,Direct_Reproductive,meta_analisis,83.33,high,1.0,,,54.58,,,1.0,unknown,
+"Blueberry, lowbush",Vaccinium angustifolium,regional,Fruits and berries,Direct_Reproductive,meta_analisis,83.1,high,4.0,68.77,100.0,,,,,high,
+Rosary pea,Abrus precatorius,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,82.93,high,1.0,,,,,,,unknown,
+Bael fruit,Aegle marmelos,regional,Fruits and berries,Direct_Reproductive,meta_analisis,82.79,high,2.0,76.91,86.43,,,,,unknown,
+Scented methi,Trigonella balansae,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,82.41,high,1.0,,,15.69,,,1.0,unknown,
+Common hawthorn,Crataegus monogyna,regional,Fruits and berries,Direct_Reproductive,meta_analisis,81.63,high,1.0,,,,,,,unknown,
+"Cranberries, European",Vaccinium oxycoccos,regional,Fruits and berries,Direct_Reproductive,meta_analisis,81.32,high,1.0,,,,,,,high,
+Garambullo,Myrtillocactus schenckii,regional,Fruits and berries,Direct_Reproductive,meta_analisis,81.15,high,1.0,,,68.58,,,1.0,unknown,
+Cabbage,Brassica oleracea var. capitata,global,Vegetables,Indirect_Vegetative,meta_analisis,80.47,high,2.0,60.18,100.0,13.42,,,1.0,increase,
+Canjiqueira,Byrsonima clausseniana,regional,Fruits and berries,Direct_Reproductive,meta_analisis,80.0,high,1.0,,,,,,,unknown,
+Leatherleaf,Chamaedaphne calyculata,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,79.42,high,1.0,,,,,,,unknown,
+Onions,Allium cepa,global,Vegetables,Indirect_Vegetative,meta_analisis,78.48,high,21.0,71.12,86.56,31.54,16.37,43.5,14.0,increase,
+Key lime,Citrus aurantiifolia,global,Fruits and berries,Direct_Reproductive,meta_analisis,77.38,high,2.0,68.57,87.1,74.86,56.64,100.0,1.0,little,
+White mustard,Sinapis alba,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,76.61,high,1.0,73.21,80.07,17.38,,,1.0,modest,
+African locust bean,Parkia biglobosa,regional,Fruits and berries,Direct_Reproductive,meta_analisis,76.03,high,2.0,57.78,94.35,34.52,,,1.0,unknown,
+Bayur tree,Pterospermum acerifolium,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,76.03,high,1.0,,,,,,,unknown,
+Sandpaper raisin,Grewia flavescens,regional,Fruits and berries,Direct_Reproductive,meta_analisis,74.07,high,1.0,,,,,,,unknown,
+Muscadine grape,Vitis rotundifolia,regional,Fruits and berries,Direct_Reproductive,meta_analisis,73.68,high,1.0,57.97,93.61,16.24,8.84,23.0,1.0,unknown,
+Cardamom,Amomum subulatum,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,70.63,high,1.0,64.22,78.23,,,,,unknown,
+Tamarillo,Solanum betaceum,regional,Fruits and berries,Direct_Reproductive,meta_analisis,70.32,high,1.0,,,,,,,unknown,
+Carrots,Daucus carota,global,Vegetables,Indirect_Vegetative,meta_analisis,70.12,high,10.0,61.86,79.01,21.7,10.17,30.27,7.0,increase,
+Acerola,Malpighia glabra,regional,Fruits and berries,Direct_Reproductive,meta_analisis,69.93,high,1.0,40.68,100.0,,,,,unknown,
+Light red meranti,Rubroshorea parvifolia,regional,Others,Indirect_Vegetative,meta_analisis,69.7,high,1.0,,,,,,,unknown,
+Chayote,Sicyos edulis,global,Vegetables,Direct_Reproductive,meta_analisis,69.26,high,1.0,,,24.11,,,1.0,unknown,
+"Onion, Welsh",Allium fistulosum,global,Vegetables,Indirect_Vegetative,meta_analisis,69.05,high,1.0,,,30.08,,,1.0,increase,
+Bright eyes,Catharanthus roseus,regional,Others,Indirect_Vegetative,meta_analisis,68.8,high,1.0,,,,,,,unknown,
+Persian clover,Trifolium resupinatum,regional,Fodder crops,Indirect_Vegetative,meta_analisis,67.82,high,2.0,51.84,84.75,,,,,unknown,
+Radish,Raphanus raphanistrum subsp. sativus,global,Vegetables,Indirect_Vegetative,meta_analisis,66.25,high,9.0,49.06,84.17,35.38,17.22,51.17,6.0,increase,
+Cloudberry,Rubus chamaemorus,regional,Fruits and berries,Direct_Reproductive,meta_analisis,66.09,high,1.0,58.78,74.0,41.88,31.01,52.7,1.0,high,
+"Blueberry, southern highbush",Vaccinium darrowi,regional,Fruits and berries,Direct_Reproductive,meta_analisis,65.46,high,1.0,33.33,100.0,,,,,unknown,
+Stevia,Stevia rebaudiana,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,65.43,high,1.0,,,59.65,,,1.0,unknown,
+Parsley,Petroselinum crispum,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,64.08,high,1.0,62.12,66.05,,,,,increase,
+Chamomile,Matricaria chamomilla,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,63.23,high,1.0,,,66.1,,,1.0,unknown,
+Codonopsis,Codonopsis subglobosa,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,60.93,high,1.0,,,,,,,unknown,
+Cauliflower,Brassica oleracea var. botrytis,global,Vegetables,Indirect_Vegetative,meta_analisis,60.76,high,9.0,49.05,71.81,18.06,4.61,30.16,8.0,increase,
+Hop Trefoil,Trifolium campestre,regional,Fodder crops,Indirect_Vegetative,meta_analisis,60.68,high,1.0,39.13,82.27,,,,,unknown,
+Dill,Anethum graveolens,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,60.58,high,1.0,31.33,87.35,,,,,unknown,
+Bok choy,Brassica rapa subsp. chinensis,regional,Vegetables,Indirect_Vegetative,meta_analisis,56.71,high,2.0,49.05,64.46,36.48,,,1.0,unknown,
+Niger seed,Guizotia abyssinica,regional,Oil-bearing crops,Direct_Reproductive,meta_analisis,55.58,high,7.0,35.48,73.67,36.36,9.54,57.81,6.0,unknown,
+"Pear, Asian",Pyrus pyrifolia,global,Fruits and berries,Direct_Reproductive,meta_analisis,54.15,high,2.0,42.94,67.11,29.42,22.04,35.26,1.0,unknown,
+Lebbeck,Albizia lebbeck,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,53.76,high,1.0,,,33.05,,,1.0,unknown,
+Safou,Pachylobus edulis,regional,Fruits and berries,Direct_Reproductive,meta_analisis,52.96,high,1.0,,,,,,,unknown,
+Perilla,Perilla frutescens,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,51.71,high,2.0,30.15,73.36,25.91,17.72,34.04,2.0,unknown,
+Walnuts,Juglans regia,global,Nuts,Direct_Reproductive,meta_analisis,51.65,high,1.0,50.32,52.95,,,,,unknown,
+Guayule,Parthenium argentatum,regional,Others,Indirect_Vegetative,meta_analisis,50.82,high,4.0,41.06,61.9,20.69,-3.32,42.65,4.0,unknown,
+Basil,Ocimum basilicum,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,50.3,high,1.0,28.89,73.73,,,,,unknown,
+Chinese plum,Prunus salicina,regional,Fruits and berries,Direct_Reproductive,meta_analisis,49.4,high,2.0,31.48,66.88,-3.69,,,1.0,unknown,
+Uraria picta,Uraria picta,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,48.39,high,1.0,,,,,,,unknown,
+Laran Tree of Sabah,Breonia chinensis,regional,Others,Indirect_Vegetative,meta_analisis,48.22,high,1.0,,,,,,,unknown,
+Leek,Allium porrum,global,Vegetables,Indirect_Vegetative,meta_analisis,47.14,high,1.0,40.34,56.54,8.49,6.25,11.04,1.0,unknown,
+Veronia,Centrapalus pauciflorus,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,46.81,high,1.0,,,15.58,,,1.0,unknown,
+Huito,Genipa americana,regional,Fruits and berries,Direct_Reproductive,meta_analisis,46.7,high,1.0,,,,,,,unknown,
+"Currants, black",Ribes nigrum,global,Fruits and berries,Direct_Reproductive,meta_analisis,44.99,high,7.0,38.29,52.13,15.76,11.36,19.82,6.0,modest,
+"Mustard, Black",Brassica nigra,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,44.35,high,2.0,27.31,61.92,33.27,,,1.0,modest,
+Piassava palm,Attalea funifera,regional,Others,Indirect_Vegetative,meta_analisis,44.0,high,1.0,,,,,,,unknown,
+"Jujube, wild",Sarcomphalus mistol,regional,Fruits and berries,Direct_Reproductive,meta_analisis,43.08,high,1.0,,,,,,,unknown,
+Ceiba,Ceiba pentandra,regional,Oil-bearing crops,Direct_Reproductive,meta_analisis,41.83,high,1.0,,,,,,,unknown,
+Tagar,Nardostachys jatamansi,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,41.7,high,1.0,,,40.1,,,1.0,unknown,
+American Persimmon,Diospyros virginiana,regional,Fruits and berries,Direct_Reproductive,meta_analisis,41.4,high,1.0,28.18,48.84,30.72,26.47,34.56,1.0,little,
+Phalsa,Grewia asiatica,regional,Fruits and berries,Direct_Reproductive,meta_analisis,40.76,high,2.0,39.64,41.86,,,,,unknown,
+American basil,Ocimum americanum,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,40.03,high,1.0,-4.83,62.16,,,,,unknown,
+Egyptian riverhemp,Sesbania sesban,regional,Fodder crops,Indirect_Vegetative,meta_analisis,39.89,modest,1.0,,,3.59,,,1.0,unknown,
+Tucum,Astrocaryum vulgare,regional,Fruits and berries,Direct_Reproductive,meta_analisis,39.74,modest,1.0,,,,,,,unknown,
+Turkey berry,Solanum violaceum,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,37.76,modest,1.0,,,4.17,,,1.0,unknown,
+Moriche palm,Mauritia flexuosa,regional,Fruits and berries,Direct_Reproductive,meta_analisis,35.92,modest,1.0,,,,,,,unknown,
+African yam bean,Sphenostylis stenocarpa,regional,Pulses,Direct_Reproductive,meta_analisis,32.8,modest,1.0,25.07,40.77,25.97,10.4,42.25,1.0,unknown,
+"Blueberry, Small black",Vaccinium tenellum,regional,Fruits and berries,Direct_Reproductive,meta_analisis,32.57,modest,1.0,-0.0,66.65,,,,,unknown,
+Chillies and peppers,Capsicum frutescens,regional,Vegetables,Direct_Reproductive,meta_analisis,32.39,modest,2.0,28.8,35.93,7.83,,,1.0,little,
+Drumstick tree,Moringa oleifera,global,Vegetables,Direct_Reproductive,meta_analisis,31.74,modest,2.0,8.94,55.53,,,,,unknown,
+"Bean, guar",Cyamopsis tetragonoloba,regional,Pulses,Direct_Reproductive,meta_analisis,30.75,modest,2.0,19.15,44.26,-6.35,-9.15,-2.82,2.0,little,
+Pistachios,Pistacia vera,global,Nuts,Direct_Reproductive,meta_analisis,27.69,modest,1.0,,,10.61,,,1.0,unknown,
+Neem,Azadirachta indica,global,Others,Direct_Reproductive,meta_analisis,26.26,modest,1.0,,,,,,,unknown,
+Nance,Byrsonima coccolobifolia,regional,Fruits and berries,Direct_Reproductive,meta_analisis,25.0,modest,1.0,,,,,,,unknown,
+Pearl millet,Cenchrus americanus,global,Cereals,Direct_Reproductive,meta_analisis,24.45,modest,1.0,22.37,26.6,,,,,no contribution,
+Nectarines,Prunus persica var. nucipersica,global,Fruits and berries,Direct_Reproductive,meta_analisis,24.39,modest,3.0,11.97,39.85,,,,,high,
+"Lupine, white",Lupinus albus,regional,Fodder crops,Direct_Reproductive,meta_analisis,23.89,modest,1.0,,,4.03,,,1.0,unknown,
+"Pear, hybrid",Pyrus communis x pyrifolia,global,Fruits and berries,Direct_Reproductive,meta_analisis,22.88,modest,1.0,,,,,,,unknown,
+Tree cotton,Gossypium arboreum,regional,Fibre crops,Direct_Reproductive,meta_analisis,21.68,modest,3.0,18.02,23.69,8.51,8.18,8.98,3.0,modest,
+Camelina,Camelina sativa,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,19.79,modest,1.0,,,13.5,,,1.0,unknown,
+"Ginseng, American",Panax quinquefolius,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,19.58,modest,1.0,6.08,32.47,,,,,unknown,
+"Lupine, narrow-leaf",Lupinus angustifolius,global,Fodder crops,Direct_Reproductive,meta_analisis,18.51,modest,1.0,,,-0.87,,,1.0,unknown,
+Sunn hemp,Crotalaria juncea,regional,Fodder crops,Indirect_Vegetative,meta_analisis,12.82,modest,1.0,,,14.14,,,1.0,unknown,
+Fox grapes,Vitis labrusca,regional,Fruits and berries,Direct_Reproductive,meta_analisis,10.31,modest,1.0,,,1.95,,,1.0,unknown,
+Loganberry,Rubus loganobaccus,regional,Fruits and berries,Direct_Reproductive,meta_analisis,9.64,little,1.0,,,37.55,,,1.0,unknown,
+Pennycress,Thlaspi arvense,regional,Oil-bearing crops,Direct_Reproductive,meta_analisis,7.37,little,1.0,,,-1.02,,,1.0,unknown,
+Meadowfoam,Limnanthes alba,regional,Oil-bearing crops,Direct_Reproductive,meta_analisis,7.29,little,1.0,-3.03,17.86,,,,,unknown,
+"Pepper, black green and white",Piper nigrum,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis,5.66,little,1.0,4.17,7.54,,,,,no contribution,
+Chou moellier,Brassica oleracea,regional,Vegetables,Indirect_Vegetative,meta_analisis,4.08,little,1.0,,,16.34,,,1.0,increase,
+"Bean, mung",Vigna radiata,global,Pulses,Direct_Reproductive,meta_analisis,2.69,little,1.0,,,,,,,little,
+Indian Abutilion,Abutilon indicum,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis,2.34,little,1.0,,,,,,,unknown,
+Tangor,Citrus reticulata × sinensis,global,Fruits and berries,Direct_Reproductive,meta_analisis,1.06,little,1.0,-21.05,22.86,81.38,69.77,95.27,2.0,little,
+"Blueberry, Elliot's",Vaccinium elliotti,regional,Fruits and berries,Direct_Reproductive,meta_analisis,0.12,little,1.0,-50.0,50.0,,,,,unknown,
+Grapes,Vitis vinifera,global,Fruits and berries,Direct_Reproductive,meta_analisis,0.02,little,3.0,-7.58,8.41,,,,,no contribution,
+Jambul,Syzygium cumini,regional,Fruits and berries,Direct_Reproductive,meta_analisis,0.0,no contribution,1.0,,,,,,,unknown,
+Strawberry guava,Psidium cattleyanum,regional,Fruits and berries,Direct_Reproductive,meta_analisis,-1.19,no contribution,1.0,,,,,,,unknown,
+Pyrethrum,Tanacetum cinerariifolium,regional,Others,Indirect_Vegetative,meta_analisis,-1.94,no contribution,1.0,-20.13,15.48,14.23,7.4,20.51,1.0,unknown,
+Carobs,Ceratonia siliqua,regional,Fruits and berries,Direct_Reproductive,meta_analisis,-10.03,no contribution,1.0,,,8.85,,,1.0,unknown,
+Mahua oil,Madhuca longifolia,regional,Oil-bearing crops,Direct_Reproductive,meta_analisis,-10.06,no contribution,2.0,-47.47,31.79,,,,,unknown,
+Mayapple,Podophyllum peltatum,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,meta_analisis_solo_calidad,,unknown,,,,99.99,,,1.0,unknown,
+American gooseberry,Ribes hirtellum,regional,Fruits and berries,Direct_Reproductive,meta_analisis_solo_calidad,,unknown,,,,51.16,,,1.0,unknown,
+Golden wattle,Acacia longifolia,regional,Others,Indirect_Vegetative,meta_analisis_solo_calidad,,unknown,,,,41.99,,,1.0,unknown,
+Camphor basil,Ocimum kilimandscharicum,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis_solo_calidad,,unknown,,,,36.68,,,1.0,unknown,
+Ethiopian mustard,Brassica carinata,regional,Vegetables,Indirect_Vegetative,meta_analisis_solo_calidad,,unknown,,,,19.83,,,1.0,unknown,
+Field mint,Mentha longifolia,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,meta_analisis_solo_calidad,,unknown,,,,9.67,-11.77,49.97,1.0,unknown,
+Chillies and peppers,Capsicum baccatum,regional,Vegetables,Direct_Reproductive,meta_analisis_solo_calidad,,unknown,,,,5.43,-2.76,13.53,1.0,unknown,
+Olives,Olea europaea,global,Oil-bearing crops,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,1.49,-0.08,2.92,2.0,no contribution,
+Barley,Hordeum vulgare,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Dates,Phoenix dactylifera,global,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Lentils,Vicia lens,global,Pulses,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Lettuce,Lactuca sativa,global,Vegetables,Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Limes,Citrus × latifolia,global,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+Maize,Zea mays,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Mangosteens,Garcinia mangostana,global,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Millet,Panicum miliaceum,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Oats,Avena sativa,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+"Peas, field",Lathyrus oleraceus,global,Pulses,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+"Peas, green",Lathyrus oleraceus,global,Vegetables,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+"Pumpkin, cushaw",Cucurbita argyrosperma,regional,Vegetables,Direct_Reproductive,klein_2007_punto_medio,95.0,essential,,,,,,,,essential,
+"Rice, paddy",Oryza sativa,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Rye,Secale cereale,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Spinach,Spinacia oleracea,global,Vegetables,Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+"Squash, acorn",Cucurbita pepo var. turbinata,global,Vegetables,Direct_Reproductive,klein_2007_punto_medio,95.0,essential,,,,,,,,essential,
+"Squash, cocozelle",Cucurbita pepo var. longa,global,Vegetables,Direct_Reproductive,klein_2007_punto_medio,95.0,essential,,,,,,,,essential,
+"Squash, gourds",Cucurbita pepo var. ovifera,global,Vegetables,Direct_Reproductive,klein_2007_punto_medio,95.0,essential,,,,,,,,essential,
+"Squash, marrow",Cucurbita pepo var. fastigata,global,Vegetables,Direct_Reproductive,klein_2007_punto_medio,95.0,essential,,,,,,,,essential,
+Sugar beet,Beta vulgaris,global,Sugar crops,Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Sugar cane,Saccharum officinarum,global,Sugar crops,Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Triticale,Triticosecale,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Wheat,Triticum aestivum,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Allspice,Pimenta dioica,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,klein_2007_punto_medio,65.0,high,,,,,,,,high,
+Azarole,Crataegus azarolus,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+Babaco,Vasconcellea × pentagona,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Bamboo,Bambusa vulgaris,regional,Others,Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+"Bean, adzuki",Vigna angularis,global,Pulses,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+"Bean, black gram",Vigna mungo,global,Pulses,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+"Bean, jack",Canavalia ensiformis,regional,Fodder crops,Indirect_Vegetative,klein_2007_punto_medio,25.0,modest,,,,,,,,modest,
+"Bean, lablab",Lablab purpureus,regional,Fodder crops,Indirect_Vegetative,klein_2007_punto_medio,25.0,modest,,,,,,,,modest,
+"Bean, lima",Phaseolus lunatus,global,Vegetables,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+"Bean, moth",Vigna aconitifolia,regional,Pulses,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+"Bean, rice",Vigna umbellata,regional,Pulses,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+"Bean, sword",Canavalia gladiata,regional,Vegetables,Direct_Reproductive,klein_2007_punto_medio,25.0,modest,,,,,,,,modest,
+"Bean, tepary",Phaseolus acutifolius,regional,Pulses,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+Bergamot,Citrus bergamia,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+Chufa,Cyperus esculentus,global,Roots and tubers,Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Citron,Citrus medica,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+Cress,Lepidium sativum,global,Vegetables,Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Honeydew,Cucumis melo var. inodorus,global,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,95.0,essential,,,,,,,,essential,
+Kola nuts,Cola acuminata,regional,Nuts,Direct_Reproductive,klein_2007_punto_medio,65.0,high,,,,,,,,high,
+Kumquat,Citrus japonica,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+Mammee,Mammea americana,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,25.0,modest,,,,,,,,modest,
+"Pepper, long",Piper longum,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Quinoa,Chenopodium quinoa,regional,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Rhubarb,Rheum,regional,Vegetables,Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Rowanberry,Sorbus aucuparia,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,95.0,essential,,,,,,,,essential,
+Service-apple,Cormus domestica,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,25.0,modest,,,,,,,,modest,
+Sorrel,Rumex acetosa,regional,Vegetables,Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Star apple,Chrysophyllum cainito,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+Tarragon,Artemisia dracunculus,global,"Spices, stimulants, condiments, medicine, and aromatic herbs",Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Tree-strawberry,Arbutus unedo,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,25.0,modest,,,,,,,,modest,
+Watercress,Nasturtium officinale,regional,Vegetables,Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Millet,Echinochloa colona subsp. edulis,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+African millet,Eleusine coracana,regional,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+African rice,Oryza glaberrima,regional,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Ambarella,Spondias dulcis,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+Creole cotton,Gossypium barbadense,global,Fibre crops,Direct_Reproductive,klein_2007_punto_medio,25.0,modest,,,,,,,,modest,
+Durum wheat,Triticum turgidum subsp. durum,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Einkorn wheat,Triticum monococcum,regional,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Emmer wheat,Triticum turgidum subsp. dicoccum,regional,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Foxtail millet,Setaria italica,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Khorasan wheat,Triticum turgidum subsp. turanicum,regional,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+"Mombin, purple",Spondias purpurea,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+Oldham’s bamboo,Bambusa oldhamii,global,Others,Indirect_Vegetative,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Polish wheat,Triticum turgidum subsp. polonicum,regional,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Spelt wheat,Triticum aestivum subsp. spelta,regional,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Tef,Eragrostis tef,regional,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+"Jack bean, Horse bean, Sword bean",Canavalia rosea,global,Vegetables,Direct_Reproductive,klein_2007_punto_medio,25.0,modest,,,,,,,,modest,
+"Jack bean, Horse bean, Sword bean",Canavalia cathartica,regional,Vegetables,Direct_Reproductive,klein_2007_punto_medio,25.0,modest,,,,,,,,modest,
+Horse-gram,Macrotyloma biflorum,regional,Pulses,Direct_Reproductive,klein_2007_punto_medio,25.0,modest,,,,,,,,modest,
+Northern dewberry,Rubus flagellaris,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,65.0,high,,,,,,,,high,
+Southern dewberry,Rubus trivialis,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,65.0,high,,,,,,,,high,
+Imbuzeiro,Spondias tuberosa,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,5.0,little,,,,,,,,little,
+Cola nut,Cola nitida,regional,Nuts,Direct_Reproductive,klein_2007_punto_medio,65.0,high,,,,,,,,high,
+Bahia vanilla,Vanilla pompona,regional,"Spices, stimulants, condiments, medicine, and aromatic herbs",Direct_Reproductive,klein_2007_punto_medio,95.0,essential,,,,,,,,essential,
+Kodo millet,Paspalum scrobiculatum,regional,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+Nigerian cotton,Gossypium herbaceum,regional,Fibre crops,Direct_Reproductive,klein_2007_punto_medio,25.0,modest,,,,,,,,modest,
+Air potato,Dioscorea bulbifera,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Bananas,Musa acuminata,global,,Direct_Reproductive,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Bitter yam,Dioscorea dumetorum,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Cassava,Manihot esculenta,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Chicory,Cichorium intybus,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Chinese yam,Dioscorea polystachya,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Garlic,Allium sativum,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Lesser yam,Dioscorea esculenta,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Pineapples,Ananas comosus,global,,Direct_Reproductive,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Plantains and Bananas,Musa × paradisiaca,global,,Direct_Reproductive,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Potatoes,Solanum tuberosum,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Purple yam,Dioscorea alata,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Shallots,Allium cepa var. aggregatum,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Sorghum,Sorghum bicolor,global,Cereals,Direct_Reproductive,klein_2007_punto_medio,0.0,no contribution,,,,,,,,no contribution,
+"Squash, crookneck",Cucurbita pepo var. torticollis,global,Vegetables,Direct_Reproductive,klein_2007_punto_medio,95.0,essential,,,,,,,,essential,
+"Squash, straightneck",Cucurbita pepo var. recticollis,global,Vegetables,Direct_Reproductive,klein_2007_punto_medio,95.0,essential,,,,,,,,essential,
+Sweet potatoes,Ipomoea batatas,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Taro,Colocasia esculenta,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+White yam,Dioscorea cayennensis subsp. rotundata,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Arracacha,Arracacia xanthorrhiza,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Arrowroot,Maranta arundinacea,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Black salsify,Pseudopodospermum hispanicum,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Broccoflower,Brassica oleracea var. italica x botrytis,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Brussels sprouts,Brassica oleracea var. gemmifera,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Cardoons,Cynara cardunculus,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Celery,Apium graveolens,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Chervil,Anthriscus cerefolium,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Collard greens,Brassica oleracea var. viridis,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Escarole,Cichorium endivia,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Horseradish,Armoracia rusticana,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Jerusalem artichoke,Helianthus tuberosus,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Kai-lan (Chinese broccoli),Brassica oleracea var. alboglabra,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Kale,Brassica oleracea var. acephala,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Kohlrabi,Brassica oleracea var. gongylodes,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Mashua,Tropaeolum tuberosum,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Oca,Oxalis tuberosa,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Parsnip,Pastinaca sativa,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Rose hips,Rosa blanda,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,65.0,high,,,,,,,,high,
+Rose hips,Rosa canina,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,65.0,high,,,,,,,,high,
+Rose hips,Rosa virginiana,regional,Fruits and berries,Direct_Reproductive,klein_2007_punto_medio,65.0,high,,,,,,,,high,
+Sago palm,Metroxylon sagu,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Salsify,Tragopogon porrifolius,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Ulluca,Ullucus tuberosus,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Chinese yam,Dioscorea oppositifolia,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Indian yam,Dioscorea trifida,global,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Coffee,Coffea liberica,regional,,Direct_Reproductive,klein_2007_sin_clase,,increase,,,,,,,,increase,
+European crab apple,Malus sylvestris,regional,,Direct_Reproductive,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Rutabaga,Brassica napus var. napobrassica,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Sweet cassava,Manihot palmata,regional,,Indirect_Vegetative,klein_2007_sin_clase,,increase,,,,,,,,increase,
+Soybeans,Glycine max,global,Oil-bearing crops,Direct_Reproductive,meta_analisis,16.73,modest,7.0,2.78,29.92,6.39,-0.31,10.94,4.0,modest,19.0

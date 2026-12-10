@@ -4,6 +4,11 @@ chapters:
 - file: categorias/ecologia
   title: "Ecología"
   sections:
+  - file: papers/2026-12-09-polinizadores-cultivos-del-mundo/README
+    title: "Polinizadores y cultivos del mundo"
+    sections:
+    - file: papers/2026-12-09-polinizadores-cultivos-del-mundo/notebook
+      title: Notebook
   - file: papers/2026-11-28-neumaticos-oscurecen-nieve-hielo/README
     title: "Neumáticos sobre la nieve"
     sections:

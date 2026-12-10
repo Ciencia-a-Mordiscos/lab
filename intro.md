@@ -28,6 +28,19 @@ comparación la eligieron los propios autores.
 
 ---
 
+### ¿Cuánto de lo que comemos le debemos a los polinizadores?
+
+**Ecología** · *Nature* · Un meta-análisis de experimentos de exclusión en 436 cultivos: entre 389 y 392 (casi 9 de cada 10)
+rinden más o salen de mejor calidad con polinizadores, frente al 75 % que se estimaba en 2007. Sin
+ellos, el rendimiento cae en promedio 55,3 %, más en los cultivos regionales (60,5 %) que en los
+globales (48,3 %; d = 0,34). ⚠️ El 55 % es un techo y mezcla 86 puntos medios de clases de 2007.
+⚠️ El 13,4 % de la producción mundial cuenta China dos veces en la suma por países: contándola una
+vez da 12,0 %.
+
+[Ver notebook](papers/2026-12-09-polinizadores-cultivos-del-mundo/notebook) · [Leer más](papers/2026-12-09-polinizadores-cultivos-del-mundo/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-09-polinizadores-cultivos-del-mundo/notebook.ipynb)
+
+---
+
 ### La cáscara de huevo aguanta 1,6 veces más empujada desde dentro que desde fuera
 
 **Biología** · *Nature* · En 37 tiras de cáscara de emú dobladas hasta romperse, las cargadas desde dentro aguantan 1,60 veces más (36,09 frente a 22,54 MPa, d = 3,00) y ninguna se solapa con las de fuera. Desde fuera, romperlas cuesta 2,23 veces más energía, y la membrana pone el 71 % (9 de 9 tiras). La membrana es la 3.ª más sensible a la muesca de 16 materiales blandos, y en 61 especies de aves la capa de conos ocupa cerca del 32 % de la cáscara (R² ajustado = 0,9549). ⚠️ Son tiras, no huevos enteros, con 9-10 por condición; el papel de la forma del huevo y de la incubación lo afirma el paper y no se puede reproducir con las tablas.

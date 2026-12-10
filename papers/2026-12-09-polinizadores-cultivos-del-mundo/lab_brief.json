@@ -1,0 +1,375 @@
+{
+  "version": "1.0",
+  "paper_id": 3282,
+  "doi": "10.1038/s41586-026-11389-4",
+  "paper_type": "meta-analysis",
+  "study_design": "experimental",
+  "species": "n/a",
+  "verification_table": [
+    {
+      "claim": "Casi 90 % de los cultivos se benefician de los polinizadores",
+      "supported": "yes",
+      "detail": "Entre 389 y 392 de 436 (89,2–89,9 %) mejoran en rendimiento o en calidad, según si cuentan 3 cultivos cuyo intervalo de calidad baja de cero; solo en rendimiento, 382 de 429 con dato (89,0 %)",
+      "metric": "pct_cultivos_benefician",
+      "certainty_tier": "T1",
+      "abstract_verb": "found",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "Sin polinizadores el rendimiento cae 55 % en promedio",
+      "supported": "partial",
+      "detail": "Media por cultivo 55,3 % (IC 95 % 51,8–59,0; n = 386). Es un techo y la distribución es muy abierta (rango intercuartílico 25–92,5 %). Solo con los 280 estimados propios del meta-análisis da 64,4 %",
+      "metric": "media_rend_todos",
+      "certainty_tier": "T1",
+      "abstract_verb": "reduces",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "La calidad cae 30 % en promedio",
+      "supported": "partial",
+      "detail": "30,5 % (IC 95 % 26,1–35,1; n = 154 cultivos). Igual que el rendimiento, es un techo, y hay cultivos con valor negativo",
+      "metric": "media_calidad_todos",
+      "certainty_tier": "T1",
+      "abstract_verb": "reduces",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "Los cultivos regionales dependen más que los globales",
+      "supported": "partial",
+      "detail": "Rendimiento: 60,5 % vs 48,3 %, +12,2 puntos, Mann-Whitney p = 0,0003, d = 0,34 (pequeño). Calidad: 34,7 % vs 27,1 %, p = 0,12 (no distinguible del azar con este test)",
+      "metric": "diferencia_rend_reg_menos_glob_pp",
+      "certainty_tier": "T1",
+      "abstract_verb": "benefit more",
+      "effect_size": {
+        "measure": "cohen_d",
+        "value": 0.34,
+        "interpretation": "pequeño"
+      },
+      "supported_by_data": true
+    },
+    {
+      "claim": "La dependencia es mayor de lo que se estimaba (75 % en 2007)",
+      "supported": "yes",
+      "detail": "Proporción: 89,0 % de los cultivos mejoran en rendimiento frente a 75 %; solo con los globales ya da 85,7 %. Magnitud: en 110 cultivos con ambos datos, +14,1 puntos sobre el punto medio de la clase de Klein; 70 % queda por encima; d pareado 0,49 (entre pequeño y medio), Wilcoxon p = 4,0e-6. Sube en las clases bajas y baja en «esencial» (86,4 % frente a 95 %)",
+      "metric": "klein_dif_media_pp",
+      "certainty_tier": "T2",
+      "abstract_verb": "reveal",
+      "effect_size": {
+        "measure": "cohen_d_pareado",
+        "value": 0.49,
+        "interpretation": "entre pequeño y medio"
+      },
+      "supported_by_data": true
+    },
+    {
+      "claim": "Los polinizadores aportan 13,4 % de la producción mundial (16 Gt)",
+      "supported": "partial",
+      "detail": "Reproducimos 13,4 % y 16,0 Gt con la tabla del paper, pero esa suma cuenta China dos veces. Contándola una vez: 12,0 % y 12,0 Gt. Ambas son cálculos (efecto por cultivo × producción FAOSTAT), no mediciones",
+      "metric": "pct_produccion_paper",
+      "certainty_tier": "T2",
+      "abstract_verb": "responsible for",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "El aporte creció 21 % entre 2012 y 2022",
+      "supported": "yes",
+      "detail": "21,3 % con la tabla del paper; 22,4 % contando China una vez",
+      "metric": "crecimiento_aporte_paper_pct",
+      "certainty_tier": "T1",
+      "abstract_verb": "found",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "893 estudios en 80 países",
+      "supported": "partial",
+      "detail": "80 países, sí. Las tablas traen 908 identificadores de estudio, no 893; el paper no explica la diferencia",
+      "metric": "n_estudios_paper",
+      "certainty_tier": "T1",
+      "abstract_verb": "present",
+      "effect_size": null,
+      "supported_by_data": true
+    },
+    {
+      "claim": "1.041 taxones visitantes de flores",
+      "supported": "partial",
+      "detail": "Cifra del paper; con su regla de conteo mixta (especies más órdenes, familias y géneros sin especie) no la reprodujimos",
+      "metric": "n_taxa_visitantes_paper",
+      "certainty_tier": "T1",
+      "abstract_verb": "document",
+      "effect_size": null,
+      "supported_by_data": false
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 436,
+      "unit": "cultivos",
+      "metric": "n_cultivos",
+      "context": "436 cultivos analizados: 182 globales y 254 regionales (Supplementary Table 1)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 893,
+      "unit": "estudios",
+      "metric": "n_estudios_paper",
+      "context": "893 estudios en 80 países según el paper; las tablas suplementarias traen 908 identificadores de estudio",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 89.22,
+      "unit": "por ciento",
+      "metric": "pct_cultivos_benefician",
+      "context": "389 de 436 cultivos mejoran en rendimiento o calidad con criterio estricto (392, 89,91 %, contando toda mejora de calidad > 0); el paper dice «casi 90 %»",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "casi 90 %",
+        "our_calculation": "89,22 % (estricto) / 89,91 %",
+        "discrepancy_pct": 0.9,
+        "reason": "el paper no detalla el criterio de calidad; 3 cultivos con IC de calidad bajo cero"
+      }
+    },
+    {
+      "value": 89.04,
+      "unit": "por ciento",
+      "metric": "pct_cultivos_rend_mejora",
+      "context": "382 de 429 cultivos con clase de rendimiento rinden más con polinizadores (solo globales: 156 de 182, 85,7 %; regionales: 226 de 247, 91,5 %)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 75,
+      "unit": "por ciento",
+      "metric": "pct_klein_2007",
+      "context": "Estimación previa (Klein et al. 2007) de cultivos cuyo rendimiento mejora con polinizadores",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 55.34,
+      "unit": "por ciento",
+      "metric": "media_rend_todos",
+      "context": "Contribución media de los polinizadores al rendimiento, por cultivo (IC 95 % bootstrap 51,77–58,99; n = 386). Estimado de techo",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "55 % (IC 52–58)",
+        "our_calculation": "55,34 % (IC 51,77–58,99)",
+        "discrepancy_pct": 0.6,
+        "reason": "redondeo"
+      }
+    },
+    {
+      "value": 60.63,
+      "unit": "por ciento",
+      "metric": "mediana_rend_todos",
+      "context": "Mediana de la contribución al rendimiento por cultivo: 60,63 %, con rango intercuartílico 25–92,5 % (distribución dispersa)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 30.49,
+      "unit": "por ciento",
+      "metric": "media_calidad_todos",
+      "context": "Contribución media a la calidad, por cultivo (IC 95 % 26,09–35,08; n = 154)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 60.51,
+      "unit": "por ciento",
+      "metric": "media_rend_regional",
+      "context": "Contribución media al rendimiento en cultivos regionales (n = 222)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 48.34,
+      "unit": "por ciento",
+      "metric": "media_rend_global",
+      "context": "Contribución media al rendimiento en cultivos globales (n = 164)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.34,
+      "unit": "d de Cohen",
+      "metric": "cohens_d_rend",
+      "context": "Regionales vs globales en rendimiento: +12,17 puntos, Mann-Whitney p = 0,000334, efecto pequeño",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 73,
+      "unit": "cultivos",
+      "metric": "esenciales_regional",
+      "context": "Cultivos regionales esenciales (≥90 %): 73 de 247 con clase de rendimiento (29,55 %), frente a 30 de 182 globales (16,48 %); Fisher p = 0,002, h = 0,31",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 64.36,
+      "unit": "por ciento",
+      "metric": "media_rend_solo_meta_valor",
+      "context": "Media del rendimiento solo con los 280 cultivos con estimado propio del meta-análisis",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 14.12,
+      "unit": "puntos porcentuales",
+      "metric": "klein_dif_media_pp",
+      "context": "110 cultivos con clase de Klein 2007 y estimado propio: el meta-análisis queda 14,12 puntos por encima del punto medio de la clase; 70 % por encima; d pareado 0,49; Wilcoxon p = 4,0e-6",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 13.4,
+      "unit": "por ciento",
+      "metric": "pct_produccion_paper",
+      "context": "Producción mundial atribuida a polinizadores con la tabla del paper, media 2012–2022: 13,4 % (reproducido: 13,42 %)",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "13,4 %",
+        "our_calculation": "13,42 % con su tabla; 11,98 % contando China una vez",
+        "discrepancy_pct": 10.7,
+        "reason": "doble conteo de China en la suma por países"
+      }
+    },
+    {
+      "value": 11.98,
+      "unit": "por ciento",
+      "metric": "pct_produccion_sin_doble_china",
+      "context": "La misma cuenta contando China una vez: las tablas suman el agregado «China» de FAOSTAT y sus 4 componentes",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 16.01,
+      "unit": "Gt",
+      "metric": "aporte_total_paper_Gt",
+      "context": "Aporte de los polinizadores 2012–2022 con la tabla del paper",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "16 Gt",
+        "our_calculation": "16,01 Gt con su tabla; 11,95 Gt contando China una vez",
+        "discrepancy_pct": 25.4,
+        "reason": "doble conteo de China en la suma por países"
+      }
+    },
+    {
+      "value": 11.95,
+      "unit": "Gt",
+      "metric": "aporte_total_sin_doble_china_Gt",
+      "context": "Aporte 2012–2022 contando China una vez",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 21.3,
+      "unit": "por ciento",
+      "metric": "crecimiento_aporte_paper_pct",
+      "context": "Crecimiento del aporte de 2012 a 2022 con la tabla del paper (22,4 % contando China una vez)",
+      "source": "fact_sheet",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "present",
+      "tier": "T1",
+      "cam_attenuator": "\"presentan\" / \"construyeron\""
+    },
+    {
+      "abstract_verb": "reveal",
+      "tier": "T1",
+      "cam_attenuator": "\"revelan\" — afirmación directa"
+    },
+    {
+      "abstract_verb": "underscor",
+      "tier": "T2",
+      "cam_attenuator": "\"los autores plantean que subraya\""
+    },
+    {
+      "abstract_verb": "responsible for",
+      "tier": "T2",
+      "cam_attenuator": "\"según el cálculo de los autores, los polinizadores aportan\""
+    },
+    {
+      "abstract_verb": "reduces",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa sobre experimentos de exclusión: \"sin polinizadores, el rendimiento cae en promedio 55 %\""
+    },
+    {
+      "abstract_verb": "significantly greater than previously estimated",
+      "tier": "T2",
+      "cam_attenuator": "\"mayor de lo que se estimaba\" — sin \"drásticamente\""
+    }
+  ],
+  "narrative_hooks": [
+    "Casi 9 de cada 10 cultivos rinden más o salen mejores con polinizadores; en 2007 se creía que eran 3 de cada 4",
+    "Los cultivos regionales, como el açaí o el níger, dependen más de los polinizadores que el café o la manzana: 60,5 % frente a 48,3 % del rendimiento",
+    "La cifra del 13,4 % de la cosecha mundial cuenta China dos veces; contándola una vez, es 12,0 %"
+  ],
+  "limitations": [
+    "La contribución es un estimado de techo (la comparación con la diferencia más grande), no la pérdida esperada en un campo",
+    "86 cultivos llevan el punto medio de una clase de Klein 2007 (42 de ellos un 0) y no un dato propio; solo con estimados propios la media sube a 64,4 %",
+    "La distribución por cultivo es muy dispersa: mediana 60,6 %, rango intercuartílico 25–92,5 %",
+    "La diferencia regional/global en calidad no es distinguible del azar (Mann-Whitney p = 0,12)",
+    "El 13,4 % mundial suma China dos veces; contándola una vez es 12,0 %. Ambas cifras son cálculos efecto × producción FAOSTAT, no mediciones",
+    "Las tablas traen 908 estudios frente a los 893 del paper; los 1.041 taxones visitantes no se reprodujeron",
+    "La comparación con Klein usa el punto medio de cada clase, una simplificación nuestra que favorece quedar por encima en las clases bajas y por debajo en la más alta",
+    "El paper atribuye el salto de 75 % a 89 % sobre todo a incluir cultivos regionales, pero solo con los globales ya da 85,7 %"
+  ],
+  "suggested_word_range": {
+    "min": 190,
+    "max": 250,
+    "reason": "3 claims yes, 6 partial; 19 números clave"
+  },
+  "notebook_slug": "2026-12-09-polinizadores-cultivos-del-mundo",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-12-09-polinizadores-cultivos-del-mundo/notebook.html",
+  "generated_at": "2026-12-10T17:24:07+00:00",
+  "texto_completo_leido": true,
+  "angulo": "antes_y_ahora",
+  "corto_previo_publicado": "",
+  "eslabones": [
+    {
+      "orden": 1,
+      "camino": "clasificar por categorías la dependencia de los cultivos de comercio mundial (Klein et al. 2007)",
+      "cifra": {
+        "valor": 75,
+        "unidad": "% de cultivos"
+      },
+      "sobre_que": "la proporción de cultivos cuyo rendimiento mejora con polinizadores animales",
+      "cita": "This estimate is more than 14 percentage points higher than the previously suggested 75% (ref. 7)",
+      "fuente": {
+        "nivel": 0,
+        "doi": "10.1038/s41586-026-11389-4"
+      },
+      "por_que_fallo": "dejaba fuera los cultivos regionales, que dependen más de la polinización animal que los globales"
+    },
+    {
+      "orden": 2,
+      "camino": "meta-análisis de experimentos de exclusión en 436 cultivos, globales y regionales",
+      "cifra": {
+        "valor": 89,
+        "unidad": "% de cultivos"
+      },
+      "sobre_que": "la proporción de cultivos cuyo rendimiento mejora con polinizadores animales",
+      "cita": "Overall, 89% of crops have increased yields (such as, fruit or seed set or weight per area) in the presence of animal pollinators",
+      "fuente": {
+        "nivel": 0,
+        "doi": "10.1038/s41586-026-11389-4"
+      }
+    }
+  ]
+}

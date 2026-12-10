@@ -1,0 +1,53 @@
+titulo: "¿Cuánto de lo que comemos le debemos a los polinizadores?"
+titulo_corto: "Polinizadores y cultivos del mundo"
+card_descripcion: |
+  Un meta-análisis de experimentos de exclusión en 436 cultivos: entre 389 y 392 (casi 9 de cada 10)
+  rinden más o salen de mejor calidad con polinizadores, frente al 75 % que se estimaba en 2007. Sin
+  ellos, el rendimiento cae en promedio 55,3 %, más en los cultivos regionales (60,5 %) que en los
+  globales (48,3 %; d = 0,34). ⚠️ El 55 % es un techo y mezcla 86 puntos medios de clases de 2007.
+  ⚠️ El 13,4 % de la producción mundial cuenta China dos veces en la suma por países: contándola una
+  vez da 12,0 %.
+fecha: 2026-12-09
+categoria: ecologia
+tags: [polinizadores, abejas, agricultura, seguridad-alimentaria, meta-analisis, cultivos]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1038/s41586-026-11389-4"
+    titulo: "The contribution of animal pollinators to world crops"
+    journal: Nature
+    autores: "Obregon et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "cultivos.csv"
+    descripcion: "436 cultivos (254 regionales, 182 globales): contribución de los polinizadores al rendimiento y a la calidad, clase, IC 95 % y origen del estimado (Supplementary Table 1)"
+    fuente: "Supplementary Tables (MOESM3, mismo DOI)"
+  - nombre: "observaciones.csv"
+    descripcion: "6.681 efectos medidos (3.879 de rendimiento, 2.802 de calidad) de 908 estudios, recortados a 11 columnas (Supplementary Table 3)"
+    fuente: "Supplementary Tables (MOESM3, mismo DOI)"
+  - nombre: "estudios.csv"
+    descripcion: "908 estudios: año, país, coordenadas e idioma (Supplementary Table 6)"
+    fuente: "Supplementary Tables (MOESM3, mismo DOI)"
+  - nombre: "paises.csv"
+    descripcion: "199 países: producción y aporte de los polinizadores sumados 2012-2022, sin el agregado «China» de FAOSTAT (Supplementary Table 2)"
+    fuente: "Supplementary Tables (MOESM3, mismo DOI)"
+  - nombre: "produccion_mundial_anual.csv"
+    descripcion: "Producción mundial y aporte de los polinizadores por año, 2012-2022: totales del paper (Supplementary Table 9) y recálculo contando China una vez"
+    fuente: "Supplementary Tables (MOESM3, mismo DOI)"
+  - nombre: "polinizadores_manejados.csv"
+    descripcion: "307 combinaciones de polinizador manejado y cultivo con su contribución al rendimiento y a la calidad (Supplementary Table 4)"
+    fuente: "Supplementary Tables (MOESM3, mismo DOI)"
+  - nombre: "visitantes_florales.csv"
+    descripcion: "3.359 registros de visitantes florales por estudio y cultivo, con su taxonomía (Supplementary Table 5, recortada)"
+    fuente: "Supplementary Tables (MOESM3, mismo DOI)"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "cultivos.csv (estimados por cultivo), observaciones.csv (efectos de experimentos de exclusión) y paises.csv/produccion_mundial_anual.csv (cálculo efecto × producción FAOSTAT)"
+  falta: null
+  corto_id: null
+  corto_video: null

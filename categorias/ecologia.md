@@ -1,5 +1,18 @@
 # Ecología
 
+## ¿Cuánto de lo que comemos le debemos a los polinizadores?
+
+*Nature* · Un meta-análisis de experimentos de exclusión en 436 cultivos: entre 389 y 392 (casi 9 de cada 10)
+rinden más o salen de mejor calidad con polinizadores, frente al 75 % que se estimaba en 2007. Sin
+ellos, el rendimiento cae en promedio 55,3 %, más en los cultivos regionales (60,5 %) que en los
+globales (48,3 %; d = 0,34). ⚠️ El 55 % es un techo y mezcla 86 puntos medios de clases de 2007.
+⚠️ El 13,4 % de la producción mundial cuenta China dos veces en la suma por países: contándola una
+vez da 12,0 %.
+
+[Ver notebook](../papers/2026-12-09-polinizadores-cultivos-del-mundo/notebook) · [Leer más](../papers/2026-12-09-polinizadores-cultivos-del-mundo/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-09-polinizadores-cultivos-del-mundo/notebook.ipynb)
+
+---
+
 ## Neumáticos que oscurecen la nieve
 
 *Nature Climate Change* · Cada frenada deja polvo de neumático que puede viajar y caer sobre la nieve. Según el modelo
