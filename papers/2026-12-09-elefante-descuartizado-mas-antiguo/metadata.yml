@@ -1,0 +1,45 @@
+titulo: "¿Quién se comió al elefante hace 2,6 millones de años?"
+titulo_corto: "El elefante descuartizado más antiguo"
+card_descripcion: |
+  En Ali Toyta 2 (Etiopía, unos 2,6 millones de años) hay un solo elefante, 513 herramientas de piedra
+  y 777 fragmentos de hueso en la capa del hallazgo: 297 de los 310 con talla determinable son de
+  talla 5 (95,8 %). Uno solo tiene marcas de corte, una costilla derecha con 4 rayas paralelas, y el
+  18,2 % de los de talla 5 lleva mordidas de carnívoro. Del lado izquierdo se conservan 16 de 19
+  costillas y del derecho 9 (p = 0,038). ⚠️ Las costillas derechas salen más mordidas, pero sin
+  significancia (p = 0,35), y la idea de que trabajaron varios individuos viene del paper: no se puede
+  rehacer con los datos públicos.
+fecha: 2026-12-09
+categoria: arqueologia
+tags: [evolucion-humana, olduvayense, zooarqueologia, elefante, herramientas-de-piedra, etiopia]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1038/s41586-026-11386-7"
+    titulo: "The oldest known elephant butchery event"
+    journal: Nature
+    autores: "Braun et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "fauna_at2.csv"
+    descripcion: "788 fragmentos de hueso y diente >10 mm, uno por fila: taxón, talla, elemento, lado, marcas, meteorización, costra y medidas (21 de 76 columnas)"
+    fuente: "Supplementary Table 5 (MOESM3, mismo DOI)"
+  - nombre: "liticos_por_tipo.csv"
+    descripcion: "513 herramientas de piedra por tipo, con el porcentaje del paper"
+    fuente: "Extended Data Table 1 (transcrita)"
+  - nombre: "costillas_mne.csv"
+    descripcion: "Número mínimo de costillas por segmento y lado (16 izquierdas y 9 derechas de 19 posiciones)"
+    fuente: "Supplementary Table 6 (MOESM1, transcrita)"
+  - nombre: "marcas_por_elemento_paper.csv"
+    descripcion: "Fragmentos con marcas de diente por parte del esqueleto según el paper (266 NISP)"
+    fuente: "Extended Data Table 2 (transcrita)"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "fauna_at2.csv (inventario de fragmentos con marcas y meteorización) y tres tablas transcritas del paper; registro observacional sin dinámica"
+  falta: null
+  corto_id: null
+  corto_video: null

@@ -836,6 +836,11 @@ chapters:
 - file: categorias/arqueologia
   title: "Arqueología"
   sections:
+  - file: papers/2026-12-09-elefante-descuartizado-mas-antiguo/README
+    title: "El elefante descuartizado más antiguo"
+    sections:
+    - file: papers/2026-12-09-elefante-descuartizado-mas-antiguo/notebook
+      title: Notebook
   - file: papers/2026-07-23-lenguas-diversidad-holoceno/README
     title: "Antes de la agricultura, el mundo hablaba menos idiomas que hoy"
     sections:

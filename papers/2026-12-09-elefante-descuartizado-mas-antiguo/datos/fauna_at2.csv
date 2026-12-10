@@ -1,0 +1,789 @@
+specnumber,capa,en_unidad_9,hallazgo_superficie,taxon,talla,elemento,lado,marcas_diente_hoyos,marcas_diente_surcos,marcas_diente_muescas,marcas_diente_total,con_marca_diente,marca_cocodrilo,marcas_corte,estadio_meteorizacion,costra_carbonato,erosion_astillada,visibilidad_superficie,largo_mm,ancho_mm
+316903,9,True,False,Mammal,indeterminada,Tooth Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,20
+316904,9,True,False,Elephant,5,Tooth,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,110,47
+316905,9,True,False,Elephant,5,Tooth,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,95,45
+316906,9,True,False,Mammal,indeterminada,Tooth Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,40
+316907,9,True,False,Mammal,indeterminada,Tooth Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,75,35
+316908,9,True,False,Mammal,indeterminada,Tooth Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,25
+316909,9,True,False,Mammal,indeterminada,Tooth Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,12,10
+316911,9,True,False,Mammal,indeterminada,Tooth Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,14
+316914,9,True,False,Elephant,5,Tooth,Not Recorded,0,0,0,0,False,False,0,1.0,True,True,1.0,-1,-1
+316915,9,True,False,Elephant,5,Tooth,Not Recorded,0,0,0,0,False,False,0,1.0,True,True,1.0,-1,-1
+316917,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.2,40,35
+316918,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,40
+316920,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,138,42
+316924,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,0.0,False,False,0.1,72,53
+316925,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+316926,9,True,False,Mammal,5,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,91,54
+316927,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,210,95
+316928,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,14
+316929,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,15
+316930,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+316931,9,True,False,Elephant,5,Vertebra,Not Relevant,1,0,0,1,True,False,0,1.0,False,False,0.0,43,35
+316936,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.0,138,56
+316938,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,214,57
+316940,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,True,1.0,215,50
+316941,9,True,False,Elephant,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,130,55
+316942,9,True,False,Elephant,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,158,55
+316943,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,40
+316944,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.1,64,53
+316945,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+316946,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,50
+316947,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+316952,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,53,24
+316953,9,True,False,Elephant,5,Long-Bone Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,True,True,1.0,840,190
+316954,9,True,False,Elephant,5,To be determined,Not Recorded,0,0,0,0,False,False,0,1.0,True,True,1.0,88,45
+316955,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,240,100
+316956,9,True,False,Elephant,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,5.0,True,True,1.0,145,46
+316957,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,30
+316958,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,260,140
+316959,9,True,False,Mammal,5,Vertebra,Not Relevant,1,0,0,1,True,False,0,1.0,False,False,0.0,98,74
+316960,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,87,56
+316961,9,True,False,Elephant,5,Rib,Right,0,0,0,0,False,False,0,1.0,True,False,0.0,110,83
+316962,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,130,55
+316963,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,83,42
+316967,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,50
+316968,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,150,40
+316969,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,110,100
+316970,9,True,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,-1,-1
+316978,9,True,False,Mammal,5,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,70,52
+316979,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.0,310,162
+316980,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,False,False,0.0,175,50
+316981,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,90,30
+316986,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,50
+316987,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,79,60
+316988,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,25
+316989,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,1.0,125,75
+316990,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,20
+316991,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,False,False,0.0,41,21
+316994,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,130,60
+316995,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,90,40
+316996,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+316997,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,20
+316998,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,170,60
+316999,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,25
+317000,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,25
+317001,9,True,False,Elephant,5,Vertebra?,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.8,115,109
+317003,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,50
+317004,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,110,50
+317007,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,35
+317008,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,20
+317009,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,100,80
+317010,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.1,166,64
+317011,9,True,False,Elephant,5,Thoracic,Not Relevant,0,1,0,1,True,False,0,1.0,False,False,0.0,203,50
+317013,9,True,False,Elephant,5,Long-Bone Fragment,Not Recorded,5,0,0,5,True,False,0,1.0,False,False,0.0,148,120
+317014,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,32,26
+317015,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,64,44
+317016,9,True,False,Mammal,5,Vertebra?,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,60,41
+317017,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,45,26
+317018,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,90,55
+317019,9,True,False,Elephant,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,-1.0,False,False,0.0,60,45
+317020,9,True,False,Elephant,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,60,85
+317022,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,1.0,292,68
+317023,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,40
+317025,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,62,30
+317027,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,64,24
+317028,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,30
+317029,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,20
+317030,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,40
+316807,9,True,False,Elephant,5,Long-Bone Fragment,Not Recorded,0,0,0,0,False,False,0,5.0,False,False,1.0,240,125
+316808,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,40
+316809,9,True,False,Mammal,indeterminada,Horn core?,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,130,35
+316810,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,30
+316811,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,20
+316812,9,True,False,Mammal,indeterminada,Tooth Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,20
+316814,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,25
+316816,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,2.0,False,False,0.0,110,50
+316818,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,90,50
+316835,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,30
+316836,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,40
+316839,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,40
+316842,Likely 9,True,True,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,-1.0,False,False,0.0,130,125
+316843,Likely 9,True,True,Elephant,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,140,83
+316845,Likely 9,True,True,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,5.0,True,False,0.0,86,52
+316846,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,30
+316850,Likely 9,True,True,Elephant,5,Rib?,Indeterminate,0,0,0,0,False,False,0,-1.0,False,False,1.0,54,32
+316851,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,90,30
+316854,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,20
+316855,9,True,False,Non-ID,indeterminada,Bone Pebble,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,15
+316857,Likely 9,True,True,Elephant,5,Rib/Vert,Indeterminate,1,2,0,3,True,False,0,1.0,False,False,0.1,111,62
+316858,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,30
+316859,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,140,60
+316860,Likely 9,True,True,Elephant,5,Humerus,Right,3,0,0,3,True,False,0,1.0,False,False,0.6,180,164
+316861,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,160,110
+316863,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,24
+316864,Likely 9,True,True,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,5.0,False,False,0.0,56,46
+316865,Likely 9,True,True,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,90,110
+316867,Likely 9,True,True,Elephant,5,Rib?,Indeterminate,0,0,0,0,False,False,0,-1.0,False,False,1.0,70,34
+316871,9,True,False,Mammal,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,72,43
+316872,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,2.0,False,False,0.3,91,54
+316873,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,90,72
+316874,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,63,42
+316875,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,40
+316877,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,160,65
+316878,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,92,60
+316879,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,235,150
+316880,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,30
+316881,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,165,120
+316882,9,True,False,Elephant,5,Long-Bone Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,1.0,155,130
+316883,9,True,False,Elephant,5,Scapula,Left,0,0,0,0,False,False,0,1.0,False,False,0.0,122,70
+316884,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.0,124,75
+316890,9,True,False,Mammal,indeterminada,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.2,32,21
+316892,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,20
+316893,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+316894,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,6
+316895,9,True,False,Clarias,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,30,28
+316896,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,37,14
+316899,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,38,20
+317031,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,60,26
+317032,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,37
+317033,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,205,65
+317034,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,20
+317035,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,116,64
+317036,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,90,55
+317037,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,110,80
+317038,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,80
+317039,9,True,False,Elephant,5,Femur,Right,0,1,0,1,True,False,0,1.0,False,True,0.0,225,168
+317040,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,40
+317043,9,True,False,Mammal,5,To be determined,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,150,65
+317044,9,True,False,Elephant,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,-1.0,False,False,1.0,170,140
+317045,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,30
+317046,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,30
+317047,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,40
+317048,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,40
+317049,9,True,False,Mammal,indeterminada,Tooth Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,15
+317050,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,1.0,370,140
+317051,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,32,20
+317054,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,120,40
+317055,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,3.0,False,False,0.0,122,60
+317057,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,40
+317069,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,174,51
+317070,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,120,52
+317071,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.0,255,66
+317073,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,25
+317074,9,True,False,Bovid,2,Metatarsal,Right,0,0,0,0,False,False,0,1.0,False,False,0.0,88,28
+317078,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,120,55
+317079,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,75,20
+317080,9,True,False,Elephant,5,Thoracic,Not Relevant,5,0,0,5,True,False,0,1.0,False,False,0.0,275,60
+317082,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.1,138,58
+317083,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,True,0.0,152,65
+317084,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,120,60
+317085,9,True,False,Mammal,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,50,30
+317086,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,115,40
+317087,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,92,53
+317088,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.1,163,50
+317089,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,155,110
+317090,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,40
+317091,9,True,False,Mammal,indeterminada,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.2,30,25
+317092,9,True,False,Elephant,5,Rib,Right,0,0,0,0,False,False,0,1.0,False,False,0.0,282,69
+317093,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.0,257,71
+317094,9,True,False,Mammal,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,32,23
+317095,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,110,120
+317097,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,5.0,True,True,0.0,61,57
+317098,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,True,0.0,172,80
+317099,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+317100,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,30
+317105,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,30
+317106,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,30
+317107,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+317108,9,True,False,Elephant,5,Rib,Right,4,1,1,6,True,False,0,1.0,False,False,1.0,230,72
+317109,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,1.0,92,83
+317110,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,0.1,123,49
+317112,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,20
+317113,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,0.0,True,False,0.0,154,37
+317115,9,True,False,Elephant,5,Femur,Right,0,2,0,2,True,False,0,1.0,False,False,0.0,185,170
+317116,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,250,120
+317117,9,True,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,True,True,1.0,-1,-1
+317118,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,60
+317119,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,120,100
+317120,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,True,0.0,140,49
+317120.2,9,True,False,Elephant,5,Long-Bone Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,140,76
+317121,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,0.0,210,54
+317122,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,0.0,94,55
+317123,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,0.0,False,False,0.0,125,48
+317124,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,0.0,False,False,0.0,124,52
+317126,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,52,15
+317157,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,90,60
+317157.1,9,True,False,Mammal,5,Rib?,Indeterminate,0,0,0,0,False,False,0,-1.0,False,True,0.0,67,52
+317158,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,True,1.0,102,64
+317159,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,20
+317161,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,4.0,False,False,0.0,164,35
+317162,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,5
+317163,9,True,False,Elephant,5,Rib,Left,1,0,0,1,True,False,0,1.0,False,True,0.4,144,53
+317163.2,9,True,False,Elephant,5,Thoracic,Not Relevant,1,0,0,1,True,False,0,1.0,False,False,0.1,350,55
+317164,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,20
+317167,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,-1.0,False,True,0.0,144,27
+317168,9,True,False,Mammal,5,Rib/Vert,Indeterminate,1,0,0,1,True,False,0,1.0,False,False,0.0,75,31
+317170,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,90,80
+317173,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,40
+317174,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,True,0.0,128,52
+317175,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,165,38
+317176,9,True,False,Elephant,5,Rib,Left,3,1,0,4,True,False,0,2.0,True,False,0.0,140,65
+317178,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,48,45
+317179,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,40,30
+317180,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,True,0.0,190,82
+317181,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,True,0.0,193,54
+317183,9,True,False,Elephant,5,Rib,Left,5,0,0,5,True,False,0,3.0,False,False,0.1,415,59
+317186,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,5.0,False,False,0.0,490,44
+317187,9,True,False,Elephant,5,Scapula,Left,47,6,0,53,True,True,0,1.0,False,False,0.6,300,220
+317188,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,30
+317189,9,True,False,Elephant,5,Rib,Left,2,0,0,2,True,False,0,0.0,True,True,0.0,274,48
+317190,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,14
+317195,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,110,30
+317199,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,20
+317205,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,115,40
+317206,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,12
+317208,9,True,False,Elephant,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,70,35
+317209,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,20
+317210,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,119,80
+317211,9,True,False,Mammal,5,To be determined,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,158,105
+317212,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,0.0,95,45
+317213,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,True,1.0,150,37
+317215,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,85,38
+317215.2,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,50,38
+317216,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.1,50,28
+317217,9,True,False,Elephant,5,Rib,Left,3,0,0,3,True,False,0,1.0,False,False,0.0,115,73
+317218,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,10
+317219,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,114,65
+317220,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,40
+317221,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,95,50
+317222,9,True,False,Elephant,5,Rib,Right,0,0,0,0,False,False,0,1.0,True,True,0.0,163,88
+317223,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,25
+317224,9,True,False,Mammal,indeterminada,To be determined,Not Recorded,1,0,0,1,True,False,0,1.0,False,False,0.0,110,61
+317226,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,95,58
+317228,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,50,38
+317229,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,True,0.2,439,55
+317230,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,145,45
+317231,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,4.0,False,True,0.2,72,55
+317232,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,3.0,True,False,0.1,76,81
+317233,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,1.0,92,87
+317239,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,1,1,False,False,0,1.0,False,False,0.0,118,27
+317240,9,True,False,Elephant,5,Thoracic,Not Relevant,2,0,0,2,True,False,0,1.0,False,False,0.1,159,118
+317241,9,True,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,-1,-1
+317242,9,True,False,Elephant,5,Thoracic,Not Relevant,2,0,0,2,True,False,0,1.0,False,False,0.1,140,110
+317243,9,True,False,Elephant,5,Rib,Left,4,0,0,4,True,False,0,1.0,False,False,0.7,203,76
+317245,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,55,37
+317246,9,True,False,Elephant,5,Scapula,Left,7,7,2,16,True,False,0,1.0,False,True,0.0,232,80
+317247,9,True,False,Elephant,5,Rib,Left,1,2,0,3,True,False,0,1.0,False,False,0.1,232,67
+317248,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,30
+317249,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,15
+317250,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+317253,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,0.1,125,56
+317265,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,40
+317266,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,3.0,False,True,0.0,137,50
+317267,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,1.0,91,60
+317268,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,20
+317269,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+317270,9,True,False,Mammal,5,Rib/Vert,Indeterminate,1,0,0,1,True,False,0,1.0,False,False,0.0,85,25
+317271,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,30
+317272,9,True,False,Elephant,5,Rib,Indeterminate,0,1,0,1,True,False,0,1.0,True,False,0.0,135,60
+317273,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,2.0,False,False,0.0,120,56
+317274,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,True,False,0.0,110,70
+317276,9,True,False,Elephant,5,Rib,Right,0,0,0,0,False,False,0,1.0,False,False,0.0,105,49
+317277,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,15
+317279,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,81,45
+317280,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,30
+317281,9,True,False,Elephant,5,Thoracic,Not Relevant,4,0,0,4,True,False,0,1.0,False,False,0.0,193,45
+317282,9,True,False,Elephant,5,Long-Bone Fragment,Not Recorded,0,0,0,0,False,False,0,,False,False,1.0,930,150
+317284,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,81,28
+317285,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,160,40
+317286,9,True,False,Elephant,5,Rib,Right,14,0,0,14,True,False,0,1.0,True,False,0.1,276,126
+317287,9,True,False,Elephant,5,Rib,Right,0,0,0,0,False,False,0,3.0,False,False,0.0,152,60
+317289,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+317290,9,True,False,Snake,indeterminada,Vertebra,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.1,25,21
+317291,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,20
+317292,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,64,41
+317293,9,True,False,Elephant,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.1,50,40
+317295,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,70,26
+317296,9,True,False,Mammal,5,Vertebra?,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.2,72,33
+317297,9,True,False,Elephant,5,Rib?,Indeterminate,0,0,0,0,False,False,0,-1.0,False,False,1.0,120,35
+317299,9,True,False,Elephant,5,Thoracic,Not Relevant,3,0,0,3,True,False,0,1.0,False,False,0.1,330,105
+317302,9,True,False,Elephant,5,Scapula,Left,24,0,0,24,True,False,0,-1.0,False,False,0.1,250,175
+317303,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,30
+317334,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,3.0,False,False,1.0,230,53
+317335,9,True,False,Mammal,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,95,32
+317336,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,160,54
+317337,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,16
+317338,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,70,58
+317339,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,25
+317340,9,True,False,Elephant,5,Rib,Right,2,0,0,2,True,False,0,1.0,False,False,0.0,121,76
+317342,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,44,15
+317343,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,20
+317346,9,True,False,Elephant,5,Scapula,Left,7,9,5,21,True,True,0,1.0,False,True,0.1,430,311
+317346.2,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,50,60
+317347,9,True,False,Elephant,5,Rib,Right,0,0,0,0,False,False,0,1.0,True,False,0.0,150,92
+317369,9,True,False,Elephant,5,Rib,Right,0,0,0,0,False,False,0,1.0,True,False,0.0,125,100
+317370,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,True,0.0,192,60
+317371,9,True,False,Elephant,5,Thoracic,Not Relevant,3,0,0,3,True,False,0,1.0,False,False,0.0,135,84
+317372,9,True,False,Elephant,5,Thoracic,Not Relevant,0,1,0,1,True,False,0,1.0,False,False,0.0,480,115
+317373,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,220,64
+317374,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,25
+317375,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,4.0,False,False,0.0,146,45
+317376,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,25
+317377,9,True,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,-1,-1
+317385,9,True,False,Elephant,5,Rib,Right,3,0,1,4,True,False,0,1.0,True,True,0.0,877,111
+317386,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,True,0.0,32,55
+317387,9,True,False,Mammal,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,False,True,0.0,189,45
+317388,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,-1.0,True,False,0.0,71,54
+317389,9,True,False,Elephant,5,Rib,Left,5,3,4,12,True,False,0,1.0,False,False,0.7,145,113
+317390,9,True,False,Elephant,5,Thoracic,Not Relevant,1,1,0,2,True,False,0,1.0,False,False,0.0,142,62
+317391,9,True,False,Elephant,5,Thoracic,Not Relevant,2,1,0,3,True,False,0,1.0,False,False,0.0,315,95
+317392,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,75,50
+317393,9,True,False,Elephant,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,70,85
+317394,9,True,False,Elephant,5,Thoracic,Not Relevant,0,1,0,1,True,False,0,1.0,False,False,0.0,160,150
+317395,9,True,False,Elephant,5,Thoracic,Not Relevant,8,1,0,9,True,False,0,1.0,False,False,0.0,300,168
+317396,9,True,False,Mammal,5,Vertebra?,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.5,65,55
+317397,9,True,False,Elephant,5,Rib,Indeterminate,9,3,3,15,True,False,0,1.0,False,False,0.4,38,110
+317398,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,40
+317399,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.0,132,42
+317400,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,48,25
+317401,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+317402,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,54,39
+317404,9,True,False,Mammal,indeterminada,Innominate,Indeterminate,3,0,0,3,True,False,0,0.0,False,False,1.0,32,21
+317405,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,0.0,205,50
+317406,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.0,255,62
+317407,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,63,45
+317409,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.1,115,110
+317411,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.0,175,138
+317412,9,True,False,Elephant,5,Thoracic,Not Relevant,2,0,0,2,True,False,0,1.0,False,False,0.1,330,180
+317413,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+317416,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,10
+317418,9,True,False,Elephant,5,Rib,Left,2,0,0,2,True,False,0,1.0,False,False,0.1,105,58
+317419,9,True,False,Mammal,5,Rib/Vert,Indeterminate,8,2,0,10,True,True,0,1.0,False,True,0.0,172,37
+317420,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,1.0,540,55
+317422,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,3.0,False,False,0.0,335,55
+317423,9,True,False,Elephant,5,Rib,Right,1,0,0,1,True,False,0,1.0,True,False,0.0,521,68
+317423.1,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,-1.0,True,False,0.0,175,55
+317424,9,True,False,Elephant,5,Rib,Right,0,0,0,0,False,False,0,1.0,True,False,0.0,168,58
+317430,9,True,False,Elephant,5,Thoracic,Not Relevant,2,1,0,3,True,False,0,1.0,False,False,0.0,345,230
+317431,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,15
+317433,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,0.1,155,76
+317440,9,True,False,Elephant,5,Rib,Left,0,1,0,1,True,False,0,1.0,True,False,0.0,95,54
+318918,9,True,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,-1,-1
+319007,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,20
+319008,9,True,False,Mammal,indeterminada,Tooth Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,10,12
+319009,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,10
+319014,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,30
+319017,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,25
+319018,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,100,80
+319019,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,15
+319020,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,15
+319021,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,20
+319022,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,60
+319026,Likely 9,True,True,Elephant,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.4,95,72
+319027,Likely 9,True,True,Elephant,5,Long-Bone Fragment,Not Recorded,0,0,0,0,False,False,0,5.0,False,False,1.0,160,74
+319032,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,5.0,False,False,0.0,95,58
+319033,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+319034,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,75,30
+319035,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,1.0,52,32
+319038,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,3.0,True,False,0.1,93,80
+319040,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,30
+319041,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+319044,9,True,False,Mammal,indeterminada,Tooth Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,12
+319045,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.0,82,63
+319046,9,True,False,Crocodile,indeterminada,Mandible/maxilla,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,105,45
+319052,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,4.0,False,True,0.0,185,67
+319053,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,90,40
+319054,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,3.0,True,False,0.0,153,76
+319055,9,True,False,Fish,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,0.0,False,False,0.6,23,10
+319057,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,25
+319058,9,True,False,Mammal,5,Vertebra,Not Relevant,2,0,0,2,True,False,0,1.0,False,False,0.0,93,45
+319062,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,25
+319063,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,55,30
+319073,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,210,70
+319075,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,48,28
+319077,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,50,46
+319078,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,True,0.0,220,70
+319080,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,90,60
+319082,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,100,26
+319083,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,True,0.0,154,58
+319084,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,100,40
+319087,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,15
+319088,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,30
+319090,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,100,60
+319092,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.0,229,64
+319097,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,190,62
+319109,9,True,False,Mammal,5,Vertebra,Not Relevant,1,0,0,1,True,False,0,1.0,True,False,0.0,86,55
+319110,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,3.0,False,False,0.0,72,54
+319113,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,True,0.0,285,68
+319122,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.3,31,24
+319124,9,True,False,Elephant,5,Rib,Left,3,0,0,3,True,False,0,1.0,True,False,0.0,80,63
+319132,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,55,35
+319137,9,True,False,Fish,indeterminada,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,0.0,False,False,1.0,14,5
+319139,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+319140,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,40
+319141,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,60
+319149,9,True,False,Elephant,5,Rib,Right,0,0,0,0,False,False,0,1.0,True,True,0.0,249,59
+319150,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,195,60
+319151,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,True,False,0.0,62,54
+319152,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,145,70
+319165,9,True,False,Elephant,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,-1.0,False,False,1.0,60,34
+319166,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,10
+319167,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,12
+319168,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,True,0.0,154,83
+319169,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,56,53
+319170,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,True,True,0.0,385,68
+319171,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,215,62
+319180,9,True,False,Elephant,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,5.0,False,True,1.0,134,25
+319196,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,25
+319199,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,30
+319211,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,90,70
+319212,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,40
+319213,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,63,45
+319215,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.9,36,14
+319216,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,10
+319219,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,20
+319222,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,10,10
+319223,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,30
+319224,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,17,5
+319225,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,46,9
+319226,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,20
+319228,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,20
+319229,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,13
+319231,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+319273,9,True,False,Mammal,5,Rib?,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,1.0,194,63
+319275,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,10
+319279,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,-1.0,True,False,0.0,175,80
+319281,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,0.0,True,False,0.0,260,44
+319282,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,True,False,0.0,220,60
+319284,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,20
+319285,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,15
+319293,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+319297,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,15
+319298,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,90,70
+319299,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,20
+319300,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,5
+319302,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,20
+319303,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,40
+319304,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,26
+319310,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+319311,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,25
+319313,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,25
+319317,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,10
+319324,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,20
+319325,9,True,False,Mammal,indeterminada,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,25,12
+319326,9,True,False,Fish,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,36,19
+319327,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,15
+319328,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,30
+319330,9,True,False,Elephant,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,-1.0,False,False,1.0,115,65
+319333,10,False,False,Elephant,5,Humerus,Right,0,0,0,0,False,False,0,1.0,False,False,0.0,235,134
+319334,10,False,False,Elephant,5,Humerus,Right,0,0,0,0,False,False,0,-1.0,False,False,0.0,60,40
+319335,9,True,False,Elephant,5,To be determined,Not Recorded,0,0,0,0,False,False,0,5.0,False,False,1.0,230,170
+319336,10,False,False,Elephant,5,Humerus,Right,0,0,0,0,False,False,0,1.0,False,False,0.0,145,92
+319337,9,True,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,True,True,1.0,-1,-1
+319341,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,25
+319342,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,37,20
+319343,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,43,30
+319346,9,True,False,Reptile,indeterminada,Vertebra,Not Recorded,0,0,0,0,False,False,0,0.0,False,False,1.0,10,8
+319348,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,10
+319354,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,25
+319355,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,110,55
+319358,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,14
+319360,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,12
+319361,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,33,20
+319363,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,0.0,True,False,0.0,24,53
+319367,9,True,False,Mammal,indeterminada,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,34,28
+319368,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,35,31
+319369,10,False,False,Elephant,5,Humerus,Right,0,0,0,0,False,False,0,0.0,False,False,1.0,600,275
+319370,Indeterminate,False,False,Mammal,5,Long-Bone Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,1.0,120,110
+319385,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,30
+319386,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,30
+319387,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+319389,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,20
+319391,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,25
+319393,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,40
+319395,9,True,False,Mammal,indeterminada,Long-Bone Fragment?,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,88,22
+319396,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,15,8
+319408,10,False,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,300,140
+319412,10,False,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,-1,-1
+319413,10,False,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,-1,-1
+319415,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+319416,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,100,40
+319417,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,40
+319418,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,64,30
+319419,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,60,45
+319420,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,55
+319421,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,30
+319422,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,20
+319423,9,True,False,Mammal,5,Rib?,Indeterminate,0,0,0,0,False,False,0,-1.0,False,False,1.0,136,46
+319424,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,56,50
+319425,9,True,False,Elephant,5,Rib,Right,0,0,0,0,False,False,0,1.0,True,False,0.0,543,75
+319428,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,20
+319440,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,30
+319441,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,50
+319442,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,65,40
+319444,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,55,15
+319445,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,0.2,110,78
+319446,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,110,50
+319448,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,40
+319449,10,False,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,True,True,1.0,-1,-1
+319450,10,False,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,True,True,1.0,-1,-1
+319553,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,28,20
+319554,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,100,70
+319563,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,25
+319566,9,True,False,Crocodile,indeterminada,Tooth,Not Recorded,0,0,0,0,False,False,0,0.0,False,False,0.9,15,5
+319568,10,False,False,Elephant,5,Tusk,Not Recorded,0,0,0,0,False,False,0,1.0,True,True,1.0,-1,-1
+319569,9,True,False,Mammal,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,130,25
+319579,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,30
+319583,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,15,3
+319584,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+319596,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,30
+319599,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,31,15
+319601,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,20
+319602,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,20
+319603,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,50
+319604,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.5,28,20
+319605,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,2.0,True,False,0.0,334,72
+319606,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,30
+319607,9,True,False,Elephant,5,Rib,Right,0,0,0,0,False,False,0,1.0,False,True,0.0,270,90
+319608,9,True,False,Mammal,indeterminada,Long-Bone Flake,Not Recorded,0,0,0,0,False,False,0,0.0,False,False,1.0,20,5
+319618,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,25
+319619,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.9,16,12
+319622,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+319626,9,True,False,Mammal,indeterminada,To be determined,Not Recorded,1,0,0,1,True,False,0,1.0,False,False,0.5,27,20
+319627,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,35
+319628,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,36,27
+319643,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,46,45
+319644,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,55,30
+319645,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,30
+319646,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,45
+319647,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,54,34
+319648,9,True,False,Mammal,5,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,76,54
+319649,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,40
+319650,9,True,False,Mammal,2,Long-Bone Flake,Not Recorded,0,0,0,0,False,False,0,0.0,False,False,0.0,50,26
+319651,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,10
+319652,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,35
+319653,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,10
+319654,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,110,20
+319668,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,10
+319671,9,True,False,Mammal,indeterminada,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,48,45
+319676,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,65
+319677,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+319680,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,30
+319682,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,15
+319683,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,True,False,0.0,150,25
+319685,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,10,10
+319693,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,203,51
+319694,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,30
+319695,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,25
+319696,9,True,False,Elephant,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,63,32
+319707,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,20
+319708,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,10
+319713,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,110,80
+319714,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,45
+319716,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,85,45
+319717,9,True,False,Mammal,2,Long-Bone Flake,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.7,42,18
+319718,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,30
+319720,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,25
+319724,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,20
+319727,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,130,60
+319728,9,True,False,Mammal,2,Long-Bone Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.1,65,26
+319729,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,155,40
+319731,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+319735,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,22,15
+319736,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,20
+319737,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,50
+319738,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,40
+319739,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,40
+319740,9,True,False,Elephant,5,Thoracic,Not Relevant,1,3,0,4,True,False,0,1.0,False,False,0.0,355,65
+319742,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,10,15
+319749,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,25
+319750,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,50
+319751,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,17
+319752,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,84,23
+319758,9,True,False,Bovid,2,Tooth,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,11,4
+319759,9,True,False,Bovid,2,Tooth,Not Recorded,0,0,0,0,False,False,0,0.0,False,False,1.0,16,12
+319763,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,42,20
+319764,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,15
+319765,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,20
+319766,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,55,13
+319767,9,True,False,Fish,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,0.0,False,False,0.5,11,6
+319771,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,170,90
+319777,9,True,False,Mammal,2,Lumbar,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.9,80,65
+319778,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,210,46
+319779,9,True,False,Mammal,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,41,28
+319781,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,120,70
+319786,9,True,False,Elephant,5,Rib,Indeterminate,1,0,0,1,True,False,0,1.0,False,False,0.0,300,55
+319787,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.0,108,62
+319789,9,True,False,Elephant,5,Cervical/Thoracic,Not Relevant,0,0,0,0,False,False,0,0.0,False,False,0.1,275,100
+319790,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,20
+319792,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,120,80
+319794,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,55,20
+319795,9,True,False,Mammal,indeterminada,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.8,50,23
+319796,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,-1.0,True,False,0.0,97,75
+319797,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,30
+319799,9,True,False,Bovid,2,Metapodial,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.8,21,14
+319800,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,170,40
+319801,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,110,30
+319802,9,True,False,Elephant,5,To be determined,Not Recorded,0,0,0,0,False,False,0,-1.0,True,False,0.0,125,48
+319804,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,40,30
+319815,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,True,0.0,308,76
+319819,9,True,False,Mammal,indeterminada,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.2,50,22
+319826,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,0.0,428,155
+319839,9,True,False,Elephant,5,Rib,Right,3,0,0,3,True,False,4,1.0,True,False,0.0,640,60
+319840,9,True,False,Elephant,5,Rib,Left,20,2,0,22,True,False,0,1.0,True,False,0.1,1243,105
+319841,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,140,90
+319844,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,90,40
+319845,9,True,False,Mammal,5,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,50,35
+319846,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,80,20
+319848,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,13
+319851,9,True,False,Elephant,5,Rib,Left,3,6,0,9,True,False,0,1.0,True,False,0.0,885,160
+319854,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,30
+319855,9,True,False,Elephant,5,Atlas,Not Relevant,0,0,0,0,False,False,0,1.0,False,True,0.0,510,270
+319863,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,75,40
+319884,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,30
+319898,9,True,False,Elephant,5,Thoracic,Not Relevant,0,0,0,0,False,False,0,1.0,True,False,0.0,320,90
+319902,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,False,0.0,290,45
+319903,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,58,25
+319905,9,True,False,Elephant,5,Rib,Indeterminate,0,0,0,0,False,False,0,-1.0,True,True,0.0,135,56
+319912,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,50,40
+319915,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,70,20
+319931,9,True,False,Mammal,5,Rib?,Indeterminate,0,0,0,0,False,False,0,1.0,False,True,0.0,300,101
+319939,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,100,60
+319940,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,125,80
+319941,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,60,30
+319943,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,30
+319945,9,True,False,Mammal,5,To be determined,Not Recorded,0,0,0,0,False,False,0,-1.0,True,False,0.0,90,65
+319946,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,170,40
+319949,Likely 9,True,True,Elephant,5,To be determined,Not Recorded,0,0,0,0,False,False,0,5.0,False,False,1.0,280,130
+319950,Likely 9,True,True,Elephant,5,Long-Bone Fragment,Not Recorded,0,0,0,0,False,False,0,5.0,False,False,1.0,170,120
+319951,9,True,False,Mammal,indeterminada,Tooth Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,15
+319952,Likely 9,True,True,Elephant,5,Femur,Right,0,0,0,0,False,False,0,1.0,False,False,1.0,176,125
+319953,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,170,80
+319954,Likely 9,True,True,Elephant,5,Long-Bone Fragment,Not Recorded,0,0,0,0,False,False,0,5.0,True,True,0.0,218,185
+319961,9,True,False,Elephant,5,Rib,Left,0,0,0,0,False,False,0,1.0,False,False,0.0,191,92
+320100,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+320104,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+320105,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,14
+320106,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,13
+320107,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,23
+320108,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320109,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,15
+320110,9,True,False,Bovid,2,Tooth,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,11,4
+320111,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,15
+320112,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320113,9,True,False,Mammal,2,Long-Bone Fragment,Not Recorded,0,1,0,1,True,False,0,2.0,False,False,0.8,35,9
+320116,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,15
+320118,9,True,False,Mammal,5,Petrous?,Not Recorded,0,0,0,0,False,False,0,0.0,False,False,0.4,52,32
+320119,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,45,20
+320120,9,True,False,Non-ID,indeterminada,Bone Pebble,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320121,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,20
+320123,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+320124,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,10
+320125,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,22,14
+320126,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+320127,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,10
+320128,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+320129,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,15,10
+320131,9,True,False,Fish,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,14,6
+320133,9,True,False,Mammal,5,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,60,42
+320134,9,True,False,Mammal,indeterminada,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,31,25
+320135,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.1,38,40
+320136,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,15
+320137,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,6
+320138,9,True,False,Mammal,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,32,25
+320139,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,20
+320140,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,6
+320141,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,20
+320142,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.3,31,17
+320143,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,14
+320144,9,True,False,Fish,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,0.0,False,False,1.0,19,13
+320145,9,True,False,Bovid,2,Tooth,Not Recorded,0,0,0,0,False,False,0,0.0,False,False,1.0,10,4
+320146,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,24,16
+320148,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,10
+320149,9,True,False,Clarias,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.4,46,30
+320150,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,15
+320152,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,27,15
+320153,9,True,False,Non-ID,indeterminada,Bone Pebble,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320154,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,14
+320156,9,True,False,Mammal,indeterminada,Tusk?,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.6,36,14
+320157,9,True,False,Fish,indeterminada,To be determined,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,10,5
+320162,9,True,False,Mammal,5,Vertebra,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,0.5,87,56
+320167,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,20
+320168,9,True,False,Bovid,2,Tooth,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,10,6
+320172,9,True,False,Crocodile,indeterminada,Tooth,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,14,6
+320173,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,15,9
+320177,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.1,34,24
+320178,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320179,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,20
+320181,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,20
+320182,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,10
+320183,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,35
+320185,9,True,False,Fish,indeterminada,Vertebra,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,1.0,14,11
+320187,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+320188,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,20
+320189,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,27,18
+320190,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,10
+320192,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,25
+320193,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,20
+320194,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,10
+320195,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,35
+320196,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,25
+320197,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+320198,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,15
+320201,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+320202,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,10
+320203,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,32,18
+320204,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,30
+320205,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+320206,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,30,22
+320207,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,27,15
+320208,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,16,10
+320209,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,27,15
+320210,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320211,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,10
+320212,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,15
+320215,9,True,False,Mammal,indeterminada,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.5,33,30
+320218,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.3,15,8
+320219,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,15
+320221,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,10
+320222,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,15
+320223,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320224,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,15
+320225,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,50,20
+320226,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,25
+320228,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,10
+320229,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,14
+320230,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,10
+320231,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,5
+320232,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+320233,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,20
+320234,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.2,32,18
+320236,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320237,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,15,20
+320238,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,4
+320239,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,10,10
+320240,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320242,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320244,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,15
+320245,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,7
+320246,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,20
+320247,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,25
+320248,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,25
+320249,9,True,False,Elephant,5,Rib/Vert,Indeterminate,0,0,0,0,False,False,0,1.0,False,False,0.0,28,14
+320250,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.0,26,13
+320251,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,10
+320254,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,20
+320255,9,True,False,Mammal,2,Lumbar,Not Relevant,0,0,0,0,False,False,0,1.0,False,False,1.0,30,20
+320256,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,25
+320257,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,20,10
+320258,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,20
+320259,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320260,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,16
+320261,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,15,15
+320262,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,40,35
+320263,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,35,10
+320264,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320265,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,25
+320266,9,True,False,Mammal,indeterminada,Tusk Frag,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,10
+320268,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,32,16
+320271,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,15
+320273,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,20
+320274,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.1,40,27
+320275,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,20
+320276,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,15
+320278,9,True,False,Mammal,indeterminada,Cranial Fragment,Not Recorded,0,0,0,0,False,False,0,1.0,False,False,0.0,20,20
+320279,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,25,15
+320280,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,15
+320281,9,True,False,Non-ID,indeterminada,Non-ID,Not Recorded,0,0,0,0,False,False,0,,False,False,,30,15
+320284,9,True,False,Mammal,indeterminada,Cranial Fragment?,Not Recorded,0,0,0,0,False,False,0,-1.0,False,False,0.1,50,29

@@ -41,6 +41,20 @@ vez da 12,0 %.
 
 ---
 
+### ¿Quién se comió al elefante hace 2,6 millones de años?
+
+**Arqueología** · *Nature* · En Ali Toyta 2 (Etiopía, unos 2,6 millones de años) hay un solo elefante, 513 herramientas de piedra
+y 777 fragmentos de hueso en la capa del hallazgo: 297 de los 310 con talla determinable son de
+talla 5 (95,8 %). Uno solo tiene marcas de corte, una costilla derecha con 4 rayas paralelas, y el
+18,2 % de los de talla 5 lleva mordidas de carnívoro. Del lado izquierdo se conservan 16 de 19
+costillas y del derecho 9 (p = 0,038). ⚠️ Las costillas derechas salen más mordidas, pero sin
+significancia (p = 0,35), y la idea de que trabajaron varios individuos viene del paper: no se puede
+rehacer con los datos públicos.
+
+[Ver notebook](papers/2026-12-09-elefante-descuartizado-mas-antiguo/notebook) · [Leer más](papers/2026-12-09-elefante-descuartizado-mas-antiguo/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-09-elefante-descuartizado-mas-antiguo/notebook.ipynb)
+
+---
+
 ### ¿Qué tan rápido creció el dengue en el mundo?
 
 **Medicina** · *Nature* · En 1990 se reportaron unos 433.000 casos de dengue; en 2024, 14,7 millones. Con 35 años de vigilancia reconstruida en 143 países, los casos reportados crecen un 9,0 % al año ajustado por población (⚠️ parte es, probablemente, mejor vigilancia). Crece más rápido donde el dengue llegó hace poco (⚠️ el cálculo asume cero casos antes de la llegada) y las epidemias de distintos países van cada vez más al compás.

@@ -1,0 +1,403 @@
+{
+  "version": "1.0",
+  "paper_id": 3280,
+  "doi": "10.1038/s41586-026-11386-7",
+  "paper_type": "observational",
+  "study_design": "observational",
+  "species": "n/a",
+  "verification_table": [
+    {
+      "claim": "De los 310 fragmentos con talla determinable, 297 son de talla 5 (95,8 %)",
+      "supported": "yes",
+      "metric": "n_talla5",
+      "supported_by_data": true,
+      "detail": "Conteo exacto en la Tabla Suplementaria 5: 297 = 232 de proboscídeo + 65 de tamaño proboscídeo, igual que el paper",
+      "certainty_tier": "T1",
+      "abstract_verb": "report",
+      "effect_size": null
+    },
+    {
+      "claim": "Un solo fragmento tiene marcas de corte: una costilla derecha con 4 marcas paralelas",
+      "supported": "yes",
+      "metric": "n_especimenes_con_corte",
+      "supported_by_data": true,
+      "detail": "El archivo y el paper coinciden (espécimen 319839, que además tiene marcas de diente); el paper atribuye la escasez a la costra, que deja ver el 25 % de la superficie",
+      "certainty_tier": "T1",
+      "abstract_verb": "report",
+      "effect_size": null
+    },
+    {
+      "claim": "El 18,2 % de los fragmentos de talla 5 tiene al menos una marca de diente (54 de 297)",
+      "supported": "yes",
+      "metric": "pct_talla5_marca_diente",
+      "supported_by_data": true,
+      "detail": "Exacto; la tabla por elemento del paper (48 de 266) no cuadra fila a fila con el archivo",
+      "certainty_tier": "T1",
+      "abstract_verb": "report",
+      "effect_size": null
+    },
+    {
+      "claim": "Las costillas derechas tienen más marcas de diente que las izquierdas",
+      "supported": "partial",
+      "metric": "costillas_por_lado",
+      "supported_by_data": true,
+      "detail": "Misma dirección (35,3 % contra 22,8 %; el paper da 35 % y 19 %), pero con 17 contra 57 costillas Fisher p = 0,35; la cifra izquierda del paper no se reproduce",
+      "certainty_tier": "T1",
+      "abstract_verb": "report",
+      "effect_size": null
+    },
+    {
+      "claim": "Del lado izquierdo se conservan 16 de las 19 posiciones de costilla; del derecho, 9",
+      "supported": "yes",
+      "metric": "mne_costillas_izq",
+      "supported_by_data": true,
+      "detail": "Test exacto de Fisher p = 0,038, igual que el paper (Tabla Suplementaria 6)",
+      "certainty_tier": "T1",
+      "abstract_verb": "report",
+      "effect_size": null
+    },
+    {
+      "claim": "219 de los 251 fragmentos de talla 5 con meteorización legible están en estadio 0 o 1",
+      "supported": "yes",
+      "metric": "n_talla5_estadio_0_1",
+      "supported_by_data": true,
+      "detail": "Exacto (87,3 %); que indique un entierro rápido es la interpretación del equipo («suggest»)",
+      "certainty_tier": "T2",
+      "abstract_verb": "suggest",
+      "effect_size": null
+    },
+    {
+      "claim": "El tallado de herramientas se concentró sobre el cadáver",
+      "supported": "partial",
+      "metric": "r_artefactos_fosiles",
+      "supported_by_data": false,
+      "detail": "Sale del paper (remontajes y ρ de Spearman = 0,91, p < 0,001, entre zonas de tallado y de fósiles); no reproducible sin coordenadas en los datos públicos",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "effect_size": null
+    },
+    {
+      "claim": "Varios individuos participaron en el tallado y el descuartizamiento",
+      "supported": "partial",
+      "metric": "n_cantos_max",
+      "supported_by_data": false,
+      "detail": "El paper lo plantea como sugerencia, a partir de la masa de los cantos transportados (17 a 65) y de cómo se reparten las secuencias de tallado; no reproducible con estos datos",
+      "certainty_tier": "T2",
+      "abstract_verb": "suggest",
+      "effect_size": null
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 2.6,
+      "unit": "millones de años",
+      "metric": "edad_ma",
+      "context": "Edad del sitio AT2: unos 2,6 millones de años (paper)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 513,
+      "unit": "herramientas",
+      "metric": "n_liticos",
+      "context": "513 herramientas de piedra talladas de más de 20 mm (Extended Data Table 1)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 26,
+      "unit": "coprolitos",
+      "metric": "n_coprolitos",
+      "context": "26 coprolitos compatibles con hiénidos (paper)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 10433,
+      "unit": "kg",
+      "metric": "masa_elefante_kg",
+      "context": "Masa estimada del elefante: 10.433 kg, unas 10 toneladas; estimación alométrica aproximada a partir del atlas (paper)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 788,
+      "unit": "fragmentos",
+      "metric": "n_total_fauna",
+      "context": "788 fragmentos de hueso y diente de más de 10 mm (Tabla Suplementaria 5)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 297,
+      "unit": "fragmentos",
+      "metric": "n_talla5",
+      "context": "297 fragmentos de talla 5 (más de 970 kg) de 310 con talla determinable: 232 de proboscídeo + 65 de tamaño proboscídeo",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 95.8,
+      "unit": "por ciento",
+      "metric": "pct_talla5_de_determinables",
+      "context": "95,8 % = 297 ÷ 310 fragmentos con talla determinable son de talla 5 (más de 970 kg)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 46.1,
+      "unit": "por ciento",
+      "metric": "pct_sin_talla_ni_taxon",
+      "context": "358 de 777 fragmentos (46,1 %) sin talla ni taxón",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1,
+      "unit": "fragmento",
+      "metric": "n_especimenes_con_corte",
+      "context": "De 777 fragmentos, 1 con marcas de corte: la costilla derecha 319839, con 4 marcas paralelas",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 25,
+      "unit": "por ciento",
+      "metric": "pct_superficie_visible_talla5",
+      "context": "La costra de carbonato restringía la visibilidad al 25 % de la superficie de los fragmentos de talla 5 (paper)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 5,
+      "unit": "por ciento",
+      "metric": "mejora_acido_acetico",
+      "context": "El ácido acético mejoró la visibilidad un 5 % en los primeros 53 especímenes tratados (paper)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 18.2,
+      "unit": "por ciento",
+      "metric": "pct_talla5_marca_diente",
+      "context": "54 de 297 fragmentos de talla 5 (18,2 %) con al menos una marca de diente de carnívoro",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 3,
+      "unit": "fragmentos",
+      "metric": "n_marca_cocodrilo",
+      "context": "3 fragmentos con marcas de diente de cocodrilo (2 escápulas y 1 costilla o vértebra)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 38.1,
+      "unit": "por ciento",
+      "metric": "marcas_por_elemento_lab",
+      "context": "Vértebras torácicas mordidas: 16 de 42 (38,1 %); costillas: 22 de 148 (14,9 %); Fisher p = 0,002, orientativo (fragmentos del mismo animal); talla 5, Unidad 9",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 48,
+      "unit": "fragmentos",
+      "metric": "ed_table2_total",
+      "context": "Extended Data Table 2: 19 costillas mordidas (el archivo tiene 22) y 48 de 266 en total (18,0 %)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 35.3,
+      "unit": "por ciento",
+      "metric": "costillas_por_lado",
+      "context": "Costillas con marca de diente: derecha 6 de 17 (35,3 %), izquierda 13 de 57 (22,8 %); el paper da 35 % y 19 %",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "35 % / 19 %",
+        "our_calculation": "35,3 % / 22,8 %",
+        "discrepancy_pct": 20.0,
+        "reason": "la izquierda no se reproduce con los mismos denominadores que sí cuadran costra (49,1 %) y erosión (15,8 %)"
+      }
+    },
+    {
+      "value": 0.35,
+      "unit": "p",
+      "metric": "fisher_diente_der_vs_izq_p",
+      "context": "Fisher derecha vs izquierda: marca de diente p = 0,35; costra p = 0,28; erosión p = 0,48 (17 contra 57 costillas)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 16,
+      "unit": "costillas",
+      "metric": "mne_costillas_izq",
+      "context": "Número mínimo de costillas: izquierda 16 de 19 posiciones (84,2 %), derecha 9 de 19 (47,4 %); Fisher p = 0,038",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 2,
+      "unit": "semanas",
+      "metric": "tiempo_exposicion_semanas_min",
+      "context": "El cadáver quedó expuesto más de 2 semanas (paper)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 219,
+      "unit": "fragmentos",
+      "metric": "n_talla5_estadio_0_1",
+      "context": "219 de 251 fragmentos de talla 5 con meteorización legible en estadio 0 o 1 (87,3 %)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1,
+      "unit": "mes",
+      "metric": "tiempo_disponible_meses_max",
+      "context": "El cadáver estuvo disponible para los carroñeros menos de 1 mes (paper)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 135,
+      "unit": "mm",
+      "metric": "largo_mm_talla5",
+      "context": "Largo de los 289 fragmentos de talla 5 con medida: mediana 135 mm, mitad central 86–205 mm (8 sin medida excluidos)",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "no reportado",
+        "our_calculation": "135 mm (n = 289)",
+        "discrepancy_pct": null,
+        "reason": "el fact_sheet del extract daba 132 mm incluyendo 8 fragmentos con largo −1 (sin medida); se excluyeron"
+      }
+    },
+    {
+      "value": 640,
+      "unit": "mm",
+      "metric": "largo_costilla_corte",
+      "context": "Costilla con cortes: 640 mm, más larga que el 97,9 % de los fragmentos de talla 5 con medida (283 de 289)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 17,
+      "unit": "grupos",
+      "metric": "n_remontajes_liticos",
+      "context": "17 grupos de remontaje de piezas de piedra (paper)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 0.91,
+      "unit": "rho",
+      "metric": "r_artefactos_fosiles",
+      "context": "Zonas de tallado vs zonas de fósiles: ρ de Spearman = 0,91, p < 0,001, sobre 6.600 celdas de 10 × 10 cm (paper; r de Pearson 0,871)",
+      "source": "paper",
+      "verified": true
+    },
+    {
+      "value": 17,
+      "unit": "cantos",
+      "metric": "n_cantos_min",
+      "context": "Cantos llevados al sitio: al menos 17 (remontajes) y hasta 65 (colorimetría y volumen) (paper)",
+      "source": "paper",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "demonstrates",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa: \"AT2 muestra que las herramientas olduvayenses más antiguas se usaron para aprovechar el mayor mamífero del paisaje\""
+    },
+    {
+      "abstract_verb": "show",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa"
+    },
+    {
+      "abstract_verb": "show",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa: la talla se hizo sobre el cadáver"
+    },
+    {
+      "abstract_verb": "suggests",
+      "tier": "T2",
+      "cam_attenuator": "\"todo apunta a que varios individuos\" / \"los datos sugieren\""
+    },
+    {
+      "abstract_verb": "links",
+      "tier": "T1",
+      "cam_attenuator": "\"vincula directamente la fabricación con el descuartizamiento\""
+    },
+    {
+      "abstract_verb": "provide strong support",
+      "tier": "T2",
+      "cam_attenuator": "\"respalda con fuerza los modelos que...\" — NO \"prueba que la talla impulsó la expansión\""
+    },
+    {
+      "abstract_verb": "could",
+      "tier": "—",
+      "cam_attenuator": "no es hedge: \"más de lo que una sola persona podía cargar\" (capacidad), se puede afirmar como lo dice el paper"
+    }
+  ],
+  "narrative_hooks": [
+    "De 777 fragmentos de hueso, uno solo tiene marcas de corte: una costilla derecha con 4 rayas paralelas, de hace unos 2,6 millones de años",
+    "La costilla con cortes mide 640 mm, más larga que el 97,9 % de los fragmentos de talla 5",
+    "El elefante quedó tumbado sobre el costado izquierdo: de ese lado se conservan 16 de 19 costillas, del derecho 9"
+  ],
+  "limitations": [
+    "La evidencia directa de corte es un solo hueso; la costra deja ver el 25 % de la superficie, así que ausencia de marcas no es ausencia de carnicería",
+    "Un sitio y un elefante, diseño observacional: sin grupos comparables ni réplica",
+    "Las diferencias derecha/izquierda en costillas (diente, costra, erosión) no son significativas (Fisher p = 0,35 / 0,28 / 0,48)",
+    "Lo espacial (remontajes, ρ = 0,91, cantos 17–65, varios individuos) viene del paper: no hay coordenadas en los datos públicos",
+    "La masa de 10.433 kg es una estimación alométrica aproximada; la especie (Elephas shungurensis) es una atribución tentativa",
+    "Tres de las cuatro tablas de datos/ son transcripciones de tablas del paper"
+  ],
+  "suggested_word_range": {
+    "min": 220,
+    "max": 270,
+    "reason": "5 claims verificados yes, 26 números clave"
+  },
+  "notebook_slug": "2026-12-09-elefante-descuartizado-mas-antiguo",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-12-09-elefante-descuartizado-mas-antiguo/notebook.html",
+  "generated_at": "2026-12-10T17:59:56+00:00",
+  "texto_completo_leido": true,
+  "angulo": "otra_medida",
+  "corto_previo_publicado": "",
+  "eslabones": [
+    {
+      "orden": 1,
+      "camino": "contar los cantos a partir de los remontajes de piezas talladas",
+      "cifra": {
+        "valor": 17,
+        "unidad": "cantos (al menos)"
+      },
+      "sobre_que": "los cantos transportados al cadáver del elefante de AT2",
+      "cita": "the large number of cobbles transported to the site—at least 17 based on refit sets",
+      "fuente": {
+        "nivel": 0,
+        "doi": "10.1038/s41586-026-11386-7"
+      }
+    },
+    {
+      "orden": 2,
+      "camino": "estimar los cantos por grupos de color (colorimetría) y por el volumen total de artefactos transportados",
+      "cifra": {
+        "valor": 65,
+        "unidad": "cantos (como máximo)"
+      },
+      "sobre_que": "los cantos transportados al cadáver del elefante de AT2",
+      "cita": "up to 65 based on both colorimetric clusters and inferences of the total volume of transported artefacts",
+      "fuente": {
+        "nivel": 0,
+        "doi": "10.1038/s41586-026-11386-7"
+      }
+    }
+  ]
+}
