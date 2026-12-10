@@ -41,6 +41,14 @@ vez da 12,0 %.
 
 ---
 
+### ¿Qué tan rápido creció el dengue en el mundo?
+
+**Medicina** · *Nature* · En 1990 se reportaron unos 433.000 casos de dengue; en 2024, 14,7 millones. Con 35 años de vigilancia reconstruida en 143 países, los casos reportados crecen un 9,0 % al año ajustado por población (⚠️ parte es, probablemente, mejor vigilancia). Crece más rápido donde el dengue llegó hace poco (⚠️ el cálculo asume cero casos antes de la llegada) y las epidemias de distintos países van cada vez más al compás.
+
+[Ver notebook](papers/2026-12-09-dengue-crecimiento-global-sincronia/notebook) · [Leer más](papers/2026-12-09-dengue-crecimiento-global-sincronia/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-09-dengue-crecimiento-global-sincronia/notebook.ipynb)
+
+---
+
 ### La cáscara de huevo aguanta 1,6 veces más empujada desde dentro que desde fuera
 
 **Biología** · *Nature* · En 37 tiras de cáscara de emú dobladas hasta romperse, las cargadas desde dentro aguantan 1,60 veces más (36,09 frente a 22,54 MPa, d = 3,00) y ninguna se solapa con las de fuera. Desde fuera, romperlas cuesta 2,23 veces más energía, y la membrana pone el 71 % (9 de 9 tiras). La membrana es la 3.ª más sensible a la muesca de 16 materiales blandos, y en 61 especies de aves la capa de conos ocupa cerca del 32 % de la cáscara (R² ajustado = 0,9549). ⚠️ Son tiras, no huevos enteros, con 9-10 por condición; el papel de la forma del huevo y de la incubación lo afirma el paper y no se puede reproducir con las tablas.

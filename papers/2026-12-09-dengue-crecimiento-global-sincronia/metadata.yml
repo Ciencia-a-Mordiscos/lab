@@ -1,0 +1,54 @@
+titulo: "¿Qué tan rápido creció el dengue en el mundo?"
+titulo_corto: "Dengue: crecimiento global"
+card_descripcion: |
+  En 1990 se reportaron unos 433.000 casos de dengue; en 2024, 14,7 millones. Con 35 años de vigilancia reconstruida en 143 países, los casos reportados crecen un 9,0 % al año ajustado por población (⚠️ parte es, probablemente, mejor vigilancia). Crece más rápido donde el dengue llegó hace poco (⚠️ el cálculo asume cero casos antes de la llegada) y las epidemias de distintos países van cada vez más al compás.
+fecha: 2026-12-09
+categoria: medicina
+tags: [dengue, epidemiología, vigilancia, mosquitos, salud global, series temporales]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1038/s41586-026-11419-1"
+    titulo: "Rapid global growth and intensification of dengue since 1990"
+    journal: Nature
+    autores: "Lim et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "serie_global_anual.csv"
+    descripcion: "Casos anuales globales 1990–2024 con UI 95 % y población de los 143 países"
+    fuente: "Zenodo 10.5281/zenodo.23973357"
+  - nombre: "casos_region_anio.csv"
+    descripcion: "Casos, población y cuota del total por región y año"
+    fuente: "Zenodo 10.5281/zenodo.23973357"
+  - nombre: "crecimiento_regional.csv"
+    descripcion: "Crecimiento anual por región, con y sin ceros asumidos"
+    fuente: "Zenodo 10.5281/zenodo.23973357"
+  - nombre: "crecimiento_pais.csv"
+    descripcion: "Crecimiento anual de 108 países vs años desde los primeros casos"
+    fuente: "Zenodo 10.5281/zenodo.23973357"
+  - nombre: "comparacion_oms.csv"
+    descripcion: "Acumulado reconstruido vs fuentes de la OMS"
+    fuente: "Zenodo 10.5281/zenodo.23973357"
+  - nombre: "sincronia_pares.csv"
+    descripcion: "Sincronía media por par de países, ciclo anual y multianual"
+    fuente: "Zenodo 10.5281/zenodo.23973357"
+  - nombre: "tendencias_ciclos.csv"
+    descripcion: "Tendencias de potencia y sincronía de los ciclos epidémicos"
+    fuente: "Zenodo 10.5281/zenodo.23973357"
+  - nombre: "temporada_baja_vs_pico.csv"
+    descripcion: "Incidencia del mes más bajo y del pico por década"
+    fuente: "Zenodo 10.5281/zenodo.23973357"
+  - nombre: "casos_mensuales_region.csv"
+    descripcion: "Casos mensuales por región 1990–2024"
+    fuente: "Zenodo 10.5281/zenodo.23973357"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "serie anual y mensual de casos reportados reconstruidos por región, crecimiento por región y país, sincronía por pares"
+  falta: null
+  corto_id: null
+  corto_video: null

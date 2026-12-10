@@ -530,6 +530,11 @@ chapters:
 - file: categorias/medicina
   title: "Medicina"
   sections:
+  - file: papers/2026-12-09-dengue-crecimiento-global-sincronia/README
+    title: "Dengue: crecimiento global"
+    sections:
+    - file: papers/2026-12-09-dengue-crecimiento-global-sincronia/notebook
+      title: Notebook
   - file: papers/2026-12-01-respiracion-nocturna-detecta-antidepresivos/README
     title: "Respiración nocturna y antidepresivos"
     sections:
