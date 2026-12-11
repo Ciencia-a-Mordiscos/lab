@@ -1,5 +1,17 @@
 # Ecología
 
+## ¿Cuánto cuesta construir renovables sin pisar a las especies amenazadas?
+
+*Nature Ecology & Evolution* · Un modelo de la transición eléctrica de Queensland a 2050: excluir de las obras el 30 % del territorio
+más valioso para 545 especies y comunidades amenazadas deja fuera, en promedio, el 91 % de sus
+distribuciones y sube la factura proyectada entre 0,85 % y 2,35 %. Lo que encarece es la transmisión.
+⚠️ Pasado el 50 %, la protección sale mucho más cara: del 70 % al 90 % se gana 1 punto de cobertura
+por 2,99 de factura. ⚠️ Son escenarios de un modelo, no facturas ni poblaciones medidas.
+
+[Ver notebook](../papers/2026-12-11-renovables-sin-danar-naturaleza-queensland/notebook) · [Leer más](../papers/2026-12-11-renovables-sin-danar-naturaleza-queensland/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-11-renovables-sin-danar-naturaleza-queensland/notebook.ipynb)
+
+---
+
 ## ¿Cuánto de lo que comemos le debemos a los polinizadores?
 
 *Nature* · Un meta-análisis de experimentos de exclusión en 436 cultivos: entre 389 y 392 (casi 9 de cada 10)

@@ -1,0 +1,264 @@
+{
+  "version": "1.0",
+  "paper_id": 3299,
+  "doi": "10.1038/s41559-026-03241-9",
+  "paper_type": "computational",
+  "study_design": "descriptive",
+  "species": "n/a",
+  "verification_table": [
+    {
+      "claim": "Excluir el 30 % del territorio más valioso deja fuera de la zona edificable, en promedio, el 91 % de las distribuciones",
+      "supported": "yes",
+      "detail": "Table 1: 91 % (IC95 89–92) para 545 especies y comunidades. El abstract dice 90 %; usamos la tabla. Cobertura de distribuciones modeladas, no de poblaciones medidas.",
+      "certainty_tier": "T1",
+      "abstract_verb": "reveals",
+      "effect_size": null
+    },
+    {
+      "claim": "421 de 545 quedan cubiertas por completo con el 30 % excluido",
+      "supported": "yes",
+      "detail": "77 % (421/545), igual que el abstract. «Por completo» = al menos el 99 % de la distribución fuera de la zona edificable (información suplementaria).",
+      "certainty_tier": "T1",
+      "abstract_verb": "reveals",
+      "effect_size": null
+    },
+    {
+      "claim": "Con el 30 % excluido, el modelo proyecta que la factura de 2050 sube entre 0,85 % y 2,35 %",
+      "supported": "yes",
+      "detail": "Source Data Fig. 4, 4 combinaciones (hogar o industria × dos costos de transmisión). El abstract redondea a 1–2 %. Proyección, no factura real.",
+      "certainty_tier": "T2",
+      "abstract_verb": "predicted",
+      "effect_size": null
+    },
+    {
+      "claim": "Con el 50 % excluido, la cobertura media llega al 96 % y la factura sube entre 1,53 % y 4,32 %",
+      "supported": "yes",
+      "detail": "Table 1 y Source Data Fig. 4. El abstract redondea a 2–4 %.",
+      "certainty_tier": "T1",
+      "abstract_verb": "reveals",
+      "effect_size": null
+    },
+    {
+      "claim": "Cada punto extra de protección sale más caro",
+      "supported": "partial",
+      "detail": "Del 70 % al 90 % (costo de referencia, hogares): +1 punto de cobertura por +2,99 de factura (0,33 por punto), frente a 52,95 del BAU al 30 %. Cobertura en % enteros: el paso de 98 a 99 % puede valer entre 0 y 2 puntos, y aun así el rendimiento cae en cada paso. Métrica nuestra, no un análisis formal de costo-efectividad.",
+      "certainty_tier": "T2",
+      "abstract_verb": "n/a",
+      "effect_size": null
+    },
+    {
+      "claim": "El precio mayorista casi no cambia; lo que sube es la transmisión",
+      "supported": "yes",
+      "detail": "Extended Data Table 2: mayorista 174–176 AUD/MWh en los 10 escenarios; transmisión de 44 a 62 AUD/MWh (costo de referencia, BAU → 90 %).",
+      "certainty_tier": "T1",
+      "abstract_verb": "n/a",
+      "effect_size": null
+    },
+    {
+      "claim": "Duplicar el costo de transmisión multiplica el aumento de la factura por entre 1,72 y 1,82",
+      "supported": "yes",
+      "detail": "Cociente de los aumentos frente a BAU de Source Data Fig. 4 (TX2 ÷ TX1), en los 8 pares escenario × cliente.",
+      "certainty_tier": "T1",
+      "abstract_verb": "n/a",
+      "effect_size": null
+    },
+    {
+      "claim": "Excluir el 90 % del territorio pide 45.211 km de líneas nuevas, 2,29 veces la red existente que representa el modelo",
+      "supported": "yes",
+      "detail": "Source Data Fig. 3, costo de referencia; red existente del modelo: 19.741 km.",
+      "certainty_tier": "T1",
+      "abstract_verb": "n/a",
+      "effect_size": null
+    },
+    {
+      "claim": "Los autores afirman que estos cambios de costo son menores que la incertidumbre de los pronósticos energéticos",
+      "supported": "partial",
+      "detail": "Lo dice el abstract; con estas tablas no podemos compararlo nosotros.",
+      "certainty_tier": "T2",
+      "abstract_verb": "predicted",
+      "effect_size": null
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "0,85–2,35",
+      "unit": "por ciento",
+      "metric": "factura_rango_top30",
+      "context": "Aumento de la factura de 2050 frente a BAU del mismo costo de transmisión con el 30 % excluido: entre 0,85 % (TX1, hogares) y 2,35 % (TX2, industria), 4 combinaciones (Source Data Fig. 4); el abstract lo redondea a 1–2 %",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 545,
+      "unit": "especies y comunidades",
+      "metric": "n_rasgos",
+      "context": "545 especies y comunidades ecológicas amenazadas (MNES) usadas como rasgos de conservación (Table 1)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 91,
+      "unit": "por ciento",
+      "metric": "cobertura_media_top30_pct",
+      "context": "Cobertura media con el 30 % excluido: 91 % (IC95 89–92) en Table 1; el abstract dice «on average 90%»",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 101,
+      "unit": "TWh",
+      "metric": "demanda_twh",
+      "context": "Demanda eléctrica de Queensland en 2050 en el modelo: 101 TWh (Extended Data Table 2)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 13.5,
+      "unit": "por ciento",
+      "metric": "pct_territorio_excluido_BAU",
+      "context": "El escenario BAU (reglas de planificación actuales) ya excluye cerca del 13,5 % de Queensland (información suplementaria; Table 1 lo rotula ~13 %)",
+      "source": "notebook",
+      "verified": true
+    },
+    {
+      "value": 46,
+      "unit": "por ciento",
+      "metric": "cobertura_media_BAU_pct",
+      "context": "BAU: cobertura media 46 % (IC95 43–48) y 20 de 545 cubiertas por completo (3,7 %) (Table 1)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 21,
+      "unit": "especies y comunidades",
+      "metric": "n_sin_cobertura_BAU",
+      "context": "En BAU, 21 de 545 no tienen ninguna parte de su distribución fuera de la zona edificable (Table 1)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 421,
+      "unit": "especies y comunidades",
+      "metric": "n_cobertura_total_top30",
+      "context": "Con el 30 % excluido: cobertura media 91 % y 421 de 545 cubiertas por completo, el 77 % (77,2 % = 421/545) (Table 1)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": "96, 98, 99",
+      "unit": "por ciento",
+      "metric": "cobertura_media_top50_pct",
+      "context": "Cobertura media con el 50, 70 y 90 % excluido: 96, 98 y 99 % (Table 1)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 16.72,
+      "unit": "por ciento",
+      "metric": "factura_TX2_top90_industrial_pct",
+      "context": "Con el 90 % excluido y transmisión al doble (TX2), la factura industrial sube 16,72 % frente al BAU de ese mismo costo de transmisión (Source Data Fig. 4)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": "174–176",
+      "unit": "AUD/MWh",
+      "metric": "mayorista_rango_aud_mwh",
+      "context": "Precio mayorista de 2050 entre 174 y 176 dólares australianos por MWh en los 10 escenarios (Extended Data Table 2)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": "44→62",
+      "unit": "AUD/MWh",
+      "metric": "costo_tx_TX1_BAU_a_top90",
+      "context": "Componente de transmisión del precio de 2050, costo de referencia (TX1): de 44 a 62 dólares por MWh entre BAU y el 90 % excluido, +41 % (Extended Data Table 2)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 6.3,
+      "unit": "por ciento",
+      "metric": "tx_nueva_TX1_top30_vs_BAU_pct",
+      "context": "Con costo de referencia (TX1) y el 30 % excluido, 21.702 km de líneas nuevas frente a 20.423 km en BAU: 6,3 % más (21.702,4 / 20.423,2 = 1,063) (Source Data Fig. 3)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 45211,
+      "unit": "km",
+      "metric": "tx_nueva_TX1_top90_km",
+      "context": "Con TX1 y el 90 % excluido, 45.211 km de líneas nuevas: un 121 % más que en BAU (121,4 % = 45.211,3 / 20.423,2 − 1) y 2,29 veces la red existente del modelo (45.211,3 / 19.741,3 = 2,29) (Source Data Fig. 3)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 53,
+      "unit": "puntos de cobertura por punto de factura",
+      "metric": "marginal_BAU_top30",
+      "context": "Métrica nuestra: del BAU al 30 % (TX1, hogares) se ganan 45 puntos de cobertura media por 0,85 puntos de factura = 52,95, unos 53 por punto",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.33,
+      "unit": "puntos de cobertura por punto de factura",
+      "metric": "marginal_top70_top90",
+      "context": "Métrica nuestra: del 70 % al 90 % (TX1, hogares) se gana 1 punto de cobertura media por 2,99 puntos de factura = 0,33; con la cobertura de Table 1 en enteros, el paso de 98 a 99 % puede valer entre 0 y 2 puntos",
+      "source": "fact_sheet",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "demonstrate",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa, anclada al modelo: \"en el modelo, proteger X sube la factura Y\""
+    },
+    {
+      "abstract_verb": "reveals",
+      "tier": "T1",
+      "cam_attenuator": "\"el análisis muestra\" — cifras de escenarios modelados, no medidas en campo"
+    },
+    {
+      "abstract_verb": "predicted",
+      "tier": "T2",
+      "cam_attenuator": "\"según las proyecciones\" / \"el modelo proyecta\" para 2050"
+    },
+    {
+      "abstract_verb": "provides a transferable framework",
+      "tier": "T2",
+      "cam_attenuator": "\"los autores plantean un enfoque que se puede llevar a otras regiones\""
+    },
+    {
+      "abstract_verb": "can reconcile",
+      "tier": "T3",
+      "cam_attenuator": "\"puede reconciliar\" — posibilidad, no garantía"
+    }
+  ],
+  "narrative_hooks": [
+    "Entre 0,85 % y 2,35 %: lo que el modelo proyecta que sube la factura de 2050 si las renovables no pueden instalarse en el 30 % de Queensland más valioso para 545 especies y comunidades amenazadas, que deja fuera de las obras, en promedio, el 91 % de sus distribuciones.",
+    "Lo que encarece no es la energía (mayorista 174–176 AUD/MWh en todos los escenarios) sino el cable: la transmisión pasa de 44 a 62 dólares por MWh.",
+    "Rendimientos decrecientes: del BAU al 30 % cada punto de factura compra unos 53 puntos de cobertura; del 70 % al 90 %, 0,33."
+  ],
+  "limitations": [
+    "Es un modelo de escenarios a 2050: ni facturas reales ni poblaciones medidas; «proteger» = la distribución modelada queda fuera de la zona edificable.",
+    "Sin réplicas ni distribución muestral: 5 escenarios × 2 costos de transmisión.",
+    "La cobertura se cita de Table 1 (enteros): las curvas por especie están en Figshare, que dio 403 desde el servidor.",
+    "Cuerpo del paper con muro de pago: se usaron abstract, Table 1, Extended Data Tables, información suplementaria y Source Data.",
+    "La métrica «puntos de cobertura por punto de factura» es nuestra, no del paper.",
+    "El valor presente de la inversión (Source Data Fig. 2) viene redondeado a miles de millones enteros."
+  ],
+  "suggested_word_range": {
+    "min": 220,
+    "max": 270,
+    "reason": "7 claims yes y 2 partial; 16 números clave, el guion debe elegir"
+  },
+  "notebook_slug": "2026-12-11-renovables-sin-danar-naturaleza-queensland",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-12-11-renovables-sin-danar-naturaleza-queensland/notebook.html",
+  "generated_at": "2026-12-11T17:16:17+00:00",
+  "texto_completo_leido": false,
+  "angulo": "",
+  "corto_previo_publicado": "",
+  "eslabones": []
+}

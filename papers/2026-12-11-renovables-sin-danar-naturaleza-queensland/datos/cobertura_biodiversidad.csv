@@ -1,0 +1,6 @@
+escenario,pct_territorio_excluido,cobertura_media_pct,n_cobertura_total,n_sin_cobertura,ic95_inf_pct,ic95_sup_pct,n_rasgos
+BAU,13.5,46,20,21,43,48,545
+top30,30,91,421,0,89,92,545
+top50,50,96,466,0,95,97,545
+top70,70,98,496,0,98,99,545
+top90,90,99,513,0,99,100,545

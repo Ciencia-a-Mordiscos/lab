@@ -1,0 +1,52 @@
+titulo: "¿Cuánto cuesta construir renovables sin pisar a las especies amenazadas?"
+titulo_corto: "Renovables sin dañar la naturaleza"
+card_descripcion: |
+  Un modelo de la transición eléctrica de Queensland a 2050: excluir de las obras el 30 % del territorio
+  más valioso para 545 especies y comunidades amenazadas deja fuera, en promedio, el 91 % de sus
+  distribuciones y sube la factura proyectada entre 0,85 % y 2,35 %. Lo que encarece es la transmisión.
+  ⚠️ Pasado el 50 %, la protección sale mucho más cara: del 70 % al 90 % se gana 1 punto de cobertura
+  por 2,99 de factura. ⚠️ Son escenarios de un modelo, no facturas ni poblaciones medidas.
+fecha: 2026-12-11
+categoria: ecologia
+tags: [renovables, biodiversidad, especies-amenazadas, transmision-electrica, planificacion-espacial, australia]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1038/s41559-026-03241-9"
+    titulo: "Planning a cost-efficient state-wide renewable energy transition that avoids harming nature"
+    journal: Nature Ecology & Evolution
+    autores: "Rogers et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "cobertura_biodiversidad.csv"
+    descripcion: "Cobertura media (IC 95 %) y conteos de cobertura total de 545 especies y comunidades amenazadas en 5 escenarios (Table 1)"
+    fuente: "Table 1 del artículo"
+  - nombre: "aumento_factura.csv"
+    descripcion: "Aumento de la factura de 2050 frente a BAU: 5 escenarios × 2 costos de transmisión × hogar/industria (Source Data Fig. 4)"
+    fuente: "Source Data (MOESM7, mismo DOI)"
+  - nombre: "costo_electricidad_2050.csv"
+    descripcion: "Precio de 2050 por componente (mayorista, transmisión, distribución), AUD/MWh, 10 escenarios (Extended Data Table 2)"
+    fuente: "Extended Data Table 2 del artículo"
+  - nombre: "transmision_longitud.csv"
+    descripcion: "Km de red existente y nueva por escenario (Source Data Fig. 3)"
+    fuente: "Source Data (MOESM6, mismo DOI)"
+  - nombre: "npv_por_escenario.csv"
+    descripcion: "Valor presente de la inversión en generación y transmisión, 2030–2050, miles de millones AUD enteros (Source Data Fig. 2)"
+    fuente: "Source Data (MOESM5, mismo DOI)"
+  - nombre: "solapamiento_tx1_tx2.csv"
+    descripcion: "Solapamiento de las áreas de proyectos entre los dos costos de transmisión (Extended Data Table 1)"
+    fuente: "Extended Data Table 1 del artículo"
+  - nombre: "servidumbre_existente.csv"
+    descripcion: "Franjas de la red existente por categoría de valor para la biodiversidad (Extended Data Table 6a)"
+    fuente: "Extended Data Table 6a del artículo"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "optimización de la expansión eléctrica a 2050 + priorización Zonation; entradas en Figshare (403), nada que evolucione a la vista"
+  referencia: "tablas de escenarios: cobertura, factura, precio por componente, km de líneas y valor presente"
+  falta: null
+  corto_id: null
+  corto_video: null

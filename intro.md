@@ -14,6 +14,18 @@ Aquí sí. Cada notebook toma un paper de Nature, Science o revistas similares, 
 
 <!-- LAB-INDEX:START — generado por lab-reindex.py; no editar a mano -->
 
+### ¿Cuánto cuesta construir renovables sin pisar a las especies amenazadas?
+
+**Ecología** · *Nature Ecology & Evolution* · Un modelo de la transición eléctrica de Queensland a 2050: excluir de las obras el 30 % del territorio
+más valioso para 545 especies y comunidades amenazadas deja fuera, en promedio, el 91 % de sus
+distribuciones y sube la factura proyectada entre 0,85 % y 2,35 %. Lo que encarece es la transmisión.
+⚠️ Pasado el 50 %, la protección sale mucho más cara: del 70 % al 90 % se gana 1 punto de cobertura
+por 2,99 de factura. ⚠️ Son escenarios de un modelo, no facturas ni poblaciones medidas.
+
+[Ver notebook](papers/2026-12-11-renovables-sin-danar-naturaleza-queensland/notebook) · [Leer más](papers/2026-12-11-renovables-sin-danar-naturaleza-queensland/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-11-renovables-sin-danar-naturaleza-queensland/notebook.ipynb)
+
+---
+
 ### ¿Se puede operar a alguien desde el otro lado del Atlántico?
 
 **Medicina** · *Nature* · Desde Orlando, un cirujano operó con un robot a 10 pacientes en Luanda: la señal recorrió más de 11.500 km en cada sentido y tardó de media 143,6 ms en ir y volver en enero, con un pico de 158 ms, 42 ms por debajo de la referencia de 200 ms del estudio. Cero interrupciones de red y cero complicaciones registradas (⚠️ con n = 10, una tasa real de hasta el 30,8 % sigue siendo compatible; ⚠️ sin grupo de cirugía local, no dice si es igual de segura).
