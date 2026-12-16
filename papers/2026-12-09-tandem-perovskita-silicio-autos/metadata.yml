@@ -12,7 +12,7 @@ fecha: 2026-12-09
 categoria: tecnologia
 tags: [energia-solar, perovskita, celdas-tandem, autos-electricos, estabilidad, benchmark]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/pOlv08deOsM"
 fuentes:
   - doi: "10.1038/s41586-026-11296-8"
     titulo: "Perovskite/silicon tandem solar modules for automotive photovoltaics"
@@ -38,5 +38,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "benchmark_tandem_estabilidad.csv (tests de estabilidad de la literatura), vehiculos_superficies.csv (configuración de paneles) y cifras_paper_vipv.csv (salidas publicadas de la simulación, sin la irradiancia de entrada)"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3278
+  corto_video: "https://youtube.com/shorts/pOlv08deOsM"
