@@ -6,7 +6,7 @@ fecha: 2026-12-09
 categoria: medicina
 tags: [dengue, epidemiología, vigilancia, mosquitos, salud global, series temporales]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/YHIYUai8Imk"
 fuentes:
   - doi: "10.1038/s41586-026-11419-1"
     titulo: "Rapid global growth and intensification of dengue since 1990"
@@ -50,5 +50,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "serie anual y mensual de casos reportados reconstruidos por región, crecimiento por región y país, sincronía por pares"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3277
+  corto_video: "https://youtube.com/shorts/YHIYUai8Imk"
