@@ -1,5 +1,17 @@
 # Química
 
+## ¿Se puede hacer plástico con el CO₂ del aire?
+
+*Science* · Una mezcla de aminas y guanidinas atrapa CO₂ y se vuelve plástico en 10 segundos a 1 atm y 25 °C,
+1.080 veces más rápido que la síntesis covalente más rápida de la tabla de los autores. A 1 atm de CO₂
+puro atrapa 2,20 mmol/g, la primera de 3, y uno de sus plásticos se endurece 122 veces con el impacto.
+⚠️ En aire queda última de 4 (0,60 mmol/g) y es 7.ª de 10 en cuánto se endurece. ⚠️ Sin recubrir,
+5 de 6 se vuelven fluidos tras 1 día a 80 % de humedad.
+
+[Ver notebook](../papers/2026-12-17-plasticos-co2-del-aire/notebook) · [Leer más](../papers/2026-12-17-plasticos-co2-del-aire/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-17-plasticos-co2-del-aire/notebook.ipynb)
+
+---
+
 ## Copiar al ribosoma: péptidos de la cabeza a la cola, sin proteger nada
 
 *Nature* · El ribosoma ensambla péptidos de la cabeza a la cola sin proteger un solo aminoácido; la química de

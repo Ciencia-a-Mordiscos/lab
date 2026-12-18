@@ -1,0 +1,8 @@
+muestra,entrada_tabla1,estructura_xrd,t5_c,tg_c,eit_gpa,g_0p1hz_kpa,ratio_g100_g0p1,absorcion_agua_7d_wt_pct,adhesion_antes_mpa,adhesion_despues_1d_mpa,traccion_sin_recubrir_antes_mpa,traccion_sin_recubrir_despues_1d_mpa,traccion_parileno_antes_mpa,traccion_parileno_despues_1d_mpa,nota
+SiliPrSP2,1,amorfa,120,33,2.22,268750,1.99,3,1.11,0.78,4.0,,5.2,5.0,tracción sin recubrir tras humedad: fluida
+Sil9iPrSP2,2,amorfa,145,10,,630,122,2,3.1,0.6,0.02,,,,EIT: demasiado blanda; tracción tras humedad: fluida; parileno: se deformó al recubrir
+iPrSP3,3,amorfa,110,58,4.76,645570,1.25,7,2.8,1.8,6.2,,5.7,5.1,tracción sin recubrir tras humedad: fluida
+C2iPrSP2,4,cristalina,98,,,,,,,,,,,,quebradiza: no procesable térmicamente ni adhiere al vidrio
+C6iPrSP2,5,amorfa,97,69,2.79,130970,2.0,41,0.75,,3.8,,4.9,3.6,adhesión y tracción sin recubrir tras humedad: fluida
+mXyliPrSP2,6,amorfa,98,69,3.18,138990,1.33,19,0.43,,4.0,,3.7,1.9,adhesión y tracción sin recubrir tras humedad: fluida
+SilCySP2,8,amorfa,117,47,2.09,416340,1.1,5,1.1,1.7,5.1,0.9,4.3,3.7,

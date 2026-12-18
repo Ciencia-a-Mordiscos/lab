@@ -1,0 +1,49 @@
+titulo: "¿Se puede hacer plástico con el CO₂ del aire?"
+titulo_corto: "Plásticos hechos de CO₂"
+card_descripcion: |
+  Una mezcla de aminas y guanidinas atrapa CO₂ y se vuelve plástico en 10 segundos a 1 atm y 25 °C,
+  1.080 veces más rápido que la síntesis covalente más rápida de la tabla de los autores. A 1 atm de CO₂
+  puro atrapa 2,20 mmol/g, la primera de 3, y uno de sus plásticos se endurece 122 veces con el impacto.
+  ⚠️ En aire queda última de 4 (0,60 mmol/g) y es 7.ª de 10 en cuánto se endurece. ⚠️ Sin recubrir,
+  5 de 6 se vuelven fluidos tras 1 día a 80 % de humedad.
+fecha: 2026-12-17
+categoria: quimica
+tags: [co2, plasticos, polimeros-supramoleculares, captura-de-carbono, materiales, endurecimiento-por-impacto]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1126/science.aeg3072"
+    titulo: "Supramolecular plastics from carbon dioxide"
+    journal: Science
+    autores: "Hong et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "condiciones_sintesis.csv"
+    descripcion: "Tiempo, presión y temperatura de síntesis: este trabajo y 7 polímeros covalentes con CO₂ de otros papers (Table S2)"
+    fuente: "Supplementary Materials (mismo DOI)"
+  - nombre: "captura_co2_absorbentes.csv"
+    descripcion: "Captura de CO₂ en mmol/g a 1 atm, 0,15 atm y en aire: esta mezcla y 4 materiales de referencia (Table S1)"
+    fuente: "Supplementary Materials (mismo DOI)"
+  - nombre: "contenido_co2.csv"
+    descripcion: "Contenido calculado de CO₂ de los 7 plásticos y conversión medida por qNMR (Table S3 y leyendas de las Figs. S8-S31)"
+    fuente: "Supplementary Materials (mismo DOI)"
+  - nombre: "propiedades_sp.csv"
+    descripcion: "Estabilidad térmica, Tg, dureza, rigidez, absorción de agua, adhesión y tracción antes y después de la humedad (Tables S6 y S7)"
+    fuente: "Supplementary Materials (mismo DOI)"
+  - nombre: "endurecimiento_impacto.csv"
+    descripcion: "Rigidez a 0,1 y 100 Hz de 10 materiales que se endurecen con el impacto (Table S9)"
+    fuente: "Supplementary Materials (mismo DOI)"
+  - nombre: "impacto_bola.csv"
+    descripcion: "Placas de poliestireno rotas con y sin capa de Sil9iPrSP2, 12 por condición (leyenda de la Fig. S54)"
+    fuente: "Supplementary Materials (mismo DOI)"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "tablas de benchmark de materiales: síntesis, captura de CO₂, propiedades, agua e impacto"
+  falta: null
+  corto_id: null
+  corto_video: null

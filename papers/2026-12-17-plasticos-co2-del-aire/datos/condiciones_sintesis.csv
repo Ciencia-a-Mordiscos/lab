@@ -1,0 +1,9 @@
+monomero,tipo_enlace,tiempo_h_min,tiempo_h_max,presion_atm_min,presion_atm_max,presion_aprox,temp_c,revista,autor,anio
+SilA2/SiliPrGu2 (este trabajo),supramolecular,0.002777777777777778,0.002777777777777778,1,1,False,25,Science,T. Aida,2026
+Epóxidos,covalente,24,48,50,60,False,25,Makromol. Chem.,S. Inoue,1969
+Epóxidos,covalente,3,3,40,54,False,25,Angew. Chem. Int. Ed.,G. W. Coates,2003
+Óxido de ciclohexeno,covalente,5,5,1,1,False,25,J. Am. Chem. Soc.,X. Lu,2009
+Butadieno,covalente,4,20,50,50,True,80,Nat. Chem.,K. Nozaki,2014
+Butadieno,covalente,20,20,30,30,True,80,Nat. Chem.,I. A. Tonks,2022
+"1,4-Bis(3-aminopropil)piperazina",covalente,16,16,60,60,True,180,Adv. Mater.,F. Yan,2024
+"1,6-Hexanodiamina + 1,4-dibromobutano",covalente,24,24,10,10,False,80,Macromolecules,Y. Gnanou,2017

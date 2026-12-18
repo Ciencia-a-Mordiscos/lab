@@ -1110,6 +1110,11 @@ chapters:
 - file: categorias/quimica
   title: "Química"
   sections:
+  - file: papers/2026-12-17-plasticos-co2-del-aire/README
+    title: "Plásticos hechos de CO₂"
+    sections:
+    - file: papers/2026-12-17-plasticos-co2-del-aire/notebook
+      title: Notebook
   - file: papers/2026-11-23-sintesis-continua-peptidos-n-a-c/README
     title: "Péptidos sin proteger nada"
     sections:

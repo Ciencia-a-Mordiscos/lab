@@ -1,0 +1,9 @@
+absorbente,captura_mmol_g,aproximado,presion_parcial_co2_atm,condicion,temp_c,hr_pct,revista,autor,anio,es_este_trabajo
+SilA2/SiliPrGu2,2.2,False,1.0,CO2 puro,22,50,Science,T. Aida,2026,True
+SilA2/SiliPrGu2,0.6,False,0.0007,caja sellada (aire),22,50,Science,T. Aida,2026,True
+COF-999,2.05,False,0.0004,"columna, concentración constante",25,50,Nature,O. M. Yaghi,2024,False
+COF-999,1.28,False,0.0004,aire libre,25,50,Nature,O. M. Yaghi,2024,False
+ZnH-MFU-4,1.2,True,1.0,CO2 puro,25,50,Science,J. R. Long,2024,False
+MOF-808-AA,0.7,True,0.0004,"columna, concentración constante",25,50,J. Am. Chem. Soc.,O. M. Yaghi,2025,False
+P4-am,1.21,False,1.0,CO2 puro,20,0,Nat. Chem.,A. I. Cooper,2025,False
+P4-am,0.49,False,0.15,"columna, concentración constante",20,0,Nat. Chem.,A. I. Cooper,2025,False

@@ -1,0 +1,303 @@
+{
+  "version": "1.0",
+  "paper_id": 3318,
+  "doi": "10.1126/science.aeg3072",
+  "paper_type": "experimental",
+  "study_design": "experimental",
+  "species": "n/a",
+  "verification_table": [
+    {
+      "claim": "La mezcla polimeriza en segundos a presión y temperatura ambiente",
+      "supported": "yes",
+      "detail": "10 s, 1 atm, 25 °C (Table S2); frente a 7 síntesis covalentes de otros papers compara condiciones de reacción, no materiales",
+      "certainty_tier": "T1",
+      "abstract_verb": "proceeds",
+      "effect_size": null,
+      "supported_by_data": true,
+      "metric": "sintesis"
+    },
+    {
+      "claim": "A 1 atm de CO₂ puro es la que más atrapa de su tabla",
+      "supported": "yes",
+      "detail": "2,20 mmol/g frente a 1,21 y ~1,20; solo 3 materiales, medidos por equipos distintos",
+      "certainty_tier": "T1",
+      "abstract_verb": "can capture",
+      "effect_size": null,
+      "supported_by_data": true,
+      "metric": "ranking_1atm"
+    },
+    {
+      "claim": "Captura CO₂ del aire",
+      "supported": "partial",
+      "detail": "Última de las 4 medidas en aire de 3 materiales (0,60 mmol/g), en caja sellada a 7×10⁻⁴ atm frente a 4×10⁻⁴ atm de los otros; el valor pudo quedar limitado por el CO₂ de la caja (~87 % absorbido, cuenta nuestra)",
+      "certainty_tier": "T1",
+      "abstract_verb": "can capture",
+      "effect_size": null,
+      "supported_by_data": true,
+      "metric": "ranking_aire"
+    },
+    {
+      "claim": "Cada plástico guarda entre 61 y 191 gramos de CO₂ por kilo",
+      "supported": "partial",
+      "detail": "Contenido calculado (Table S3), no medido; la conversión por qNMR (mediana 97,8 %) sugiere que el real está cerca, salvo C6iPrSP2 (84,3 %)",
+      "certainty_tier": "T1",
+      "abstract_verb": "report",
+      "effect_size": null,
+      "supported_by_data": true,
+      "metric": "co2_wt_rango"
+    },
+    {
+      "claim": "Más CO₂ en la receta va con una Tg más alta",
+      "supported": "partial",
+      "detail": "ρ = 0,93, n = 6: exploratorio y confundido con el tipo de amina (siloxano o no)",
+      "certainty_tier": "T2",
+      "abstract_verb": "n/a",
+      "effect_size": null,
+      "supported_by_data": true,
+      "metric": "spearman_co2wt_tg"
+    },
+    {
+      "claim": "Sil9iPrSP2 se endurece con el impacto",
+      "supported": "yes",
+      "detail": "122 veces de 0,1 a 100 Hz; 1.ª de 10 en rigidez a 100 Hz, 7.ª en salto relativo; 12/12 vs 1/12 placas rotas, p = 9,6×10⁻⁶",
+      "certainty_tier": "T1",
+      "abstract_verb": "exhibited",
+      "effect_size": null,
+      "supported_by_data": true,
+      "metric": "impacto"
+    },
+    {
+      "claim": "El CO₂ atrapado se mineraliza y la mezcla queda libre para reusarse",
+      "supported": "partial",
+      "detail": "Evidencia cualitativa (rayos X, RMN; Figs. S57-S58); sin cifra de recuperación ni de ciclos",
+      "certainty_tier": "T1",
+      "abstract_verb": "results in",
+      "effect_size": null,
+      "supported_by_data": false
+    },
+    {
+      "claim": "Sin recubrimiento, la humedad deja fluidos a casi todos",
+      "supported": "yes",
+      "detail": "5 de 6 fluidos tras 1 día a 80 % de humedad (SilCySP2 conserva el 17,6 %; C2iPrSP2, quebradiza, no se ensayó); con parileno C conservan 51-96 % de su resistencia (Table S7)",
+      "certainty_tier": "T1",
+      "abstract_verb": "n/a",
+      "effect_size": null,
+      "supported_by_data": true,
+      "metric": "agua"
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 10,
+      "unit": "s",
+      "metric": "sintesis",
+      "context": "Polimerización en 10 s a 1 atm y 25 °C (Table S2)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1080,
+      "unit": "veces",
+      "metric": "veces_mas_rapido_vs_covalente_mas_rapido",
+      "context": "1.080 = 3 h ÷ 10 s; covalente más rápida de la Table S2: epóxidos (Coates 2003), 3 horas a 40-54 atm",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1800,
+      "unit": "veces",
+      "metric": "veces_mas_rapido_vs_covalente_1atm",
+      "context": "1.800 = 5 h ÷ 10 s; única covalente a 1 atm de la Table S2: óxido de ciclohexeno (Lu 2009), 5 horas",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 5,
+      "unit": "de 7",
+      "metric": "n_covalentes_ge_30atm",
+      "context": "5 de las 7 síntesis covalentes de la Table S2 piden ≥30 atm; 4 de 7 calientan a 80 °C o más",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 2.2,
+      "unit": "mmol/g",
+      "metric": "ranking_1atm",
+      "context": "Table S1, CO₂ puro a 1 atm: 2,20 mmol/g; P4-am 1,21; ZnH-MFU-4 ~1,20 (3 materiales)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.82,
+      "unit": "veces",
+      "metric": "ratio_1atm_vs_segundo",
+      "context": "1,82 = 2,20 ÷ 1,21 (P4-am, 1,21 mmol/g)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 82,
+      "unit": "%",
+      "metric": "fraccion_capacidad_1atm_pct",
+      "context": "82 % = 2,20 ÷ 2,67; tope teórico 2,67 mmol/g = 2 CO₂ por par SilA2 + SiliPrGu2 (248,51 + 500,91 g/mol), cuenta nuestra",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.6,
+      "unit": "mmol/g",
+      "metric": "ranking_aire",
+      "context": "Table S1 en aire, 4 medidas de 3 materiales: COF-999 2,05 (columna) y 1,28 (aire libre), MOF-808-AA ~0,70, esta mezcla 0,60 (caja sellada, 7×10⁻⁴ atm); otros a 4×10⁻⁴ atm",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 87,
+      "unit": "%",
+      "metric": "caja_sellada",
+      "context": "Caja de 10,8 L a 22 °C con 7×10⁻⁴ atm: 0,31 mmol de CO₂ (gas ideal); 0,60 mmol/g × 450 mg = 0,27 mmol → 86,5 % ≈ 87 %, cuenta nuestra",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 19.1,
+      "unit": "% en masa",
+      "metric": "co2_wt_rango",
+      "context": "Table S3 «Calculated CO2 contents»: 6,1 % (Sil9iPrSP2) a 19,1 % (C2iPrSP2) = 61-191 g por kilo; contenido teórico, no medido",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 97.8,
+      "unit": "%",
+      "metric": "conversion_qnmr",
+      "context": "Conversión amina→carbamato por qNMR: mediana 97,8 % (IQR 94,8-98,8 %, n = 7); mínimo 84,3 % (C6iPrSP2)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 645570,
+      "unit": "kPa",
+      "metric": "propiedades",
+      "context": "Rigidez al deformarlo despacio, G′ a 0,1 Hz, de 630 kPa (Sil9iPrSP2) a 645.570 kPa (iPrSP3), 1.025 veces (n = 6; Table S6)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 0.93,
+      "unit": "rho",
+      "metric": "spearman_co2wt_tg",
+      "context": "Spearman CO₂ (% en masa) vs Tg: ρ = 0,93, n = 6, p = 0,022 exacto por permutación (0,02); exploratorio, confundido con el tipo de amina",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 122,
+      "unit": "veces",
+      "metric": "impacto",
+      "context": "Sil9iPrSP2: G′ de 630 kPa (0,1 Hz) a 77.000 kPa (100 Hz) = 122 veces (Table S9)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1,
+      "unit": "puesto de 10",
+      "metric": "sil9_rank_por_g100",
+      "context": "Rigidez a 100 Hz: 1.ª de 10 (77.000 kPa; la 2.ª, PolyTA/Arginina SPN, 45.276 kPa → 1,7 veces)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 7,
+      "unit": "puesto de 10",
+      "metric": "sil9_rank_por_ratio",
+      "context": "Ratio 100 Hz / 0,1 Hz: Sil9iPrSP2 122 veces, 7.ª de 10; mediana de los 10: 261 veces (IQR 87-639); máximo 2.156 veces (PolyTA/Arginina SPN, red de poli(ácido tióctico) y arginina)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 12,
+      "unit": "placas",
+      "metric": "impacto_bola",
+      "context": "Fig. S54: bola de 33 g desde 55 cm (0,178 J) sobre poliestireno de 1,25 mm: 12/12 rotas sin protección vs 1/12 con 1 mm de Sil9iPrSP2; Fisher p = 9,6×10⁻⁶ (paper: p < 0,0001); en vidrio de 1,0 mm, a 0,27 J una capa de 0,5 mm ya no protege (una prueba por condición)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 5,
+      "unit": "de 6",
+      "metric": "agua",
+      "context": "Table S7: sin recubrir, 5 de 6 fluidas tras 1 día a 80 % HR y 25 °C; SilCySP2 conserva 0,9 de 5,1 MPa (17,6 %); C6iPrSP2 absorbe 41 % de su peso en 7 días, las de diamina de siloxano 2-5 %",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 96,
+      "unit": "%",
+      "metric": "retencion_traccion_parileno_pct",
+      "context": "Con parileno C, tracción tras 1 día a 80 % HR: 51,4 % (mXyliPrSP2) a 96,2 % (SiliPrSP2), n = 5",
+      "source": "fact_sheet",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "report",
+      "tier": "T1",
+      "cam_attenuator": "\"reportan\" / \"fabricaron\" — constructivo, afirmación directa del material"
+    },
+    {
+      "abstract_verb": "produce",
+      "tier": "T1",
+      "cam_attenuator": "\"produce\" — afirmación directa"
+    },
+    {
+      "abstract_verb": "can (capture)",
+      "tier": "T1",
+      "cam_attenuator": "\"captura\" — demostrado en el SM; en aire con la cifra y su régimen (caja sellada)"
+    },
+    {
+      "abstract_verb": "proceeds within seconds",
+      "tier": "T1",
+      "cam_attenuator": "\"en segundos\" (10 s, Table S2)"
+    },
+    {
+      "abstract_verb": "exhibited (anomalous impact-stiffening)",
+      "tier": "T1",
+      "cam_attenuator": "\"se endurece con el impacto\" — con la métrica nombrada"
+    },
+    {
+      "abstract_verb": "results in (mineralization)",
+      "tier": "T1",
+      "cam_attenuator": "\"convierte el CO2 en carbonato de calcio\" — sin cifra de recuperación"
+    },
+    {
+      "abstract_verb": "offers a promising (route)",
+      "tier": "T2",
+      "cam_attenuator": "\"los autores plantean que es una ruta prometedora\""
+    }
+  ],
+  "narrative_hooks": [
+    "La mezcla polimeriza en 10 segundos a 1 atm y 25 °C; la síntesis covalente más rápida de la tabla de los autores tarda 3 horas a 40-54 atm",
+    "Uno de los plásticos pasa de 630 kPa a 77.000 kPa entre 0,1 y 100 Hz: 12 de 12 placas de poliestireno se rompen sin él y 1 de 12 con 1 mm encima"
+  ],
+  "limitations": [
+    "Paper con paywall: todo sale del material suplementario; no se leyó el cuerpo del artículo",
+    "Una muestra por material y ensayo, sin réplicas",
+    "Las Tables S1, S2 y S9 comparan contra valores de otros papers medidos en condiciones distintas: comparación de literatura, no experimento",
+    "En aire la mezcla queda última de 4 (0,60 mmol/g) y en otra concentración (caja sellada 7×10⁻⁴ atm); no es «el mejor captador del aire»",
+    "Sil9iPrSP2 es 7.ª de 10 en cuánto se endurece (122 veces vs mediana 261); no es «el que más se endurece»",
+    "El contenido de CO₂ de la Table S3 es calculado, no medido",
+    "Mineralización solo cualitativa: sin cifra de recuperación de la mezcla ni número de ciclos",
+    "Sin recubrir, 5 de 6 plásticos se vuelven fluidos tras 1 día a 80 % de humedad; el abstract no lo menciona",
+    "Sil9A2 y la triamina A3 no están identificadas en el material suplementario"
+  ],
+  "suggested_word_range": {
+    "min": 190,
+    "max": 250,
+    "reason": "4 claims yes, 19 números clave"
+  },
+  "notebook_slug": "2026-12-17-plasticos-co2-del-aire",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-12-17-plasticos-co2-del-aire/notebook.html",
+  "generated_at": "2026-12-18T12:30:27-05:00"
+}
