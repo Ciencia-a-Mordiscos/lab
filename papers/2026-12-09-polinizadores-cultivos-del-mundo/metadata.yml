@@ -11,7 +11,7 @@ fecha: 2026-12-09
 categoria: ecologia
 tags: [polinizadores, abejas, agricultura, seguridad-alimentaria, meta-analisis, cultivos]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/66KfnYsn9mg"
 fuentes:
   - doi: "10.1038/s41586-026-11389-4"
     titulo: "The contribution of animal pollinators to world crops"
@@ -49,5 +49,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "cultivos.csv (estimados por cultivo), observaciones.csv (efectos de experimentos de exclusión) y paises.csv/produccion_mundial_anual.csv (cálculo efecto × producción FAOSTAT)"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3282
+  corto_video: "https://youtube.com/shorts/66KfnYsn9mg"
