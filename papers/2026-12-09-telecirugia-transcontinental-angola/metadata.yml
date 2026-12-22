@@ -6,7 +6,7 @@ fecha: 2026-12-09
 categoria: medicina
 tags: [telecirugía, cirugía robótica, cáncer de próstata, latencia, fibra óptica, ensayo clínico, Angola]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/CCuO-cFUszs"
 fuentes:
   - doi: "10.1038/s41586-026-11441-3"
     titulo: "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial"
@@ -32,5 +32,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "tablas por paciente y por caso: latencia de red, tiempos de quirófano, patología y complicaciones"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3284
+  corto_video: "https://youtube.com/shorts/CCuO-cFUszs"
