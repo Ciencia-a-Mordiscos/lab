@@ -30,6 +30,6 @@ jupyter execute notebook.ipynb
 
 ## Links
 
-- **Video:** [Pendiente]
+- **Video:** [Ver en YouTube](https://youtube.com/shorts/mbUpinmuRLU)
 - **Paper:** [Nature Ecology & Evolution — DOI: 10.1038/s41559-026-03241-9](https://doi.org/10.1038/s41559-026-03241-9)
 - **Datos originales:** [Source Data (MOESM5–7)](https://static-content.springer.com/esm/art%3A10.1038%2Fs41559-026-03241-9/MediaObjects/41559_2026_3241_MOESM5_ESM.xlsx) · [Figshare](https://doi.org/10.26188/29604590.v2)

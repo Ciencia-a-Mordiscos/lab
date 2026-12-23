@@ -10,7 +10,7 @@ fecha: 2026-12-11
 categoria: ecologia
 tags: [renovables, biodiversidad, especies-amenazadas, transmision-electrica, planificacion-espacial, australia]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/mbUpinmuRLU"
 fuentes:
   - doi: "10.1038/s41559-026-03241-9"
     titulo: "Planning a cost-efficient state-wide renewable energy transition that avoids harming nature"
@@ -48,5 +48,5 @@ modelo_simulable:
   modelo: "optimización de la expansión eléctrica a 2050 + priorización Zonation; entradas en Figshare (403), nada que evolucione a la vista"
   referencia: "tablas de escenarios: cobertura, factura, precio por componente, km de líneas y valor presente"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3299
+  corto_video: "https://youtube.com/shorts/mbUpinmuRLU"
