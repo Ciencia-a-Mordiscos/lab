@@ -1,0 +1,260 @@
+{
+  "version": "1.0",
+  "paper_id": 3323,
+  "doi": "10.1038/s41558-026-02824-5",
+  "paper_type": "computational",
+  "study_design": "observational",
+  "species": "n/a",
+  "verification_table": [
+    {
+      "claim": "La máxima de verano sube un 41 % más lento bajo bosque sin perturbar",
+      "supported": "yes",
+      "detail": "0,30 contra 0,51 °C por década (p < 0,001, n = 40 veranos). El paper da las mismas cifras. Depende del modelo",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "effect_size": {
+        "measure": "cohen_d_pareado",
+        "value": -0.65,
+        "interpretation": "medio"
+      },
+      "supported_by_data": true,
+      "metric": "reduccion_max_pct"
+    },
+    {
+      "claim": "En la media del día, el ritmo es casi el mismo dentro y fuera",
+      "supported": "yes",
+      "detail": "0,54 contra 0,55 °C por década, 2,7 % (p = 0,066). El 41 % no vale para todo el día",
+      "certainty_tier": "T1",
+      "abstract_verb": "n/a",
+      "effect_size": {
+        "measure": "cohen_d_pareado",
+        "value": -0.17,
+        "interpretation": "pequeño"
+      },
+      "supported_by_data": true,
+      "metric": "reduccion_media_pct"
+    },
+    {
+      "claim": "La mínima sube más rápido bajo los árboles",
+      "supported": "yes",
+      "detail": "0,64 contra 0,48 °C por década (p < 0,001); solo el 5,4 % de los puntos va más lento dentro",
+      "certainty_tier": "T1",
+      "abstract_verb": "n/a",
+      "effect_size": {
+        "measure": "cohen_d_pareado",
+        "value": 1.46,
+        "interpretation": "grande"
+      },
+      "supported_by_data": true,
+      "metric": "exceso_min_pct"
+    },
+    {
+      "claim": "El freno de la máxima cambia según el bioma",
+      "supported": "yes",
+      "detail": "Boreal −0,31 °C por década (d −0,92, n = 449), templado −0,20 (d −0,64, n = 4.684), mediterráneo −0,08 (d −0,22, n = 209)",
+      "certainty_tier": "T1",
+      "abstract_verb": "n/a",
+      "effect_size": null,
+      "supported_by_data": true,
+      "metric": "desacople_max_boreal"
+    },
+    {
+      "claim": "Abrir el bosque puede borrar el freno y equivaler a unas 3 décadas de calentamiento",
+      "supported": "partial",
+      "detail": "Salto medio de 1,53 °C (n = 7.861), pero la mediana da 2,2 décadas, en el 22,1 % de los sitios la máxima no sube y el modelo explica solo el 11 % de la variación en bosques perturbados",
+      "certainty_tier": "T2",
+      "abstract_verb": "can",
+      "effect_size": {
+        "measure": "cohen_d_pareado",
+        "value": 0.91,
+        "interpretation": "grande"
+      },
+      "supported_by_data": true,
+      "metric": "decadas_equivalentes"
+    },
+    {
+      "claim": "A mayor severidad, mayor salto de la máxima",
+      "supported": "partial",
+      "detail": "Relación débil: ρ de Spearman = 0,21 (p < 0,001, n = 7.861); en los incendios no aparece (ρ = −0,07, p = 0,063)",
+      "certainty_tier": "T2",
+      "abstract_verb": "n/a",
+      "effect_size": null,
+      "supported_by_data": true,
+      "metric": "rho_severidad"
+    },
+    {
+      "claim": "Los termómetros dentro del bosque marcan máximas más frescas",
+      "supported": "partial",
+      "detail": "Mediana medida de −1,32 °C (n = 4.373), pero en el 30,5 % de las series no es así",
+      "certainty_tier": "T1",
+      "abstract_verb": "n/a",
+      "effect_size": {
+        "measure": "cohen_d_pareado",
+        "value": -0.31,
+        "interpretation": "pequeño"
+      },
+      "supported_by_data": true,
+      "metric": "offset_medido_max_mediana"
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 41,
+      "unit": "por ciento",
+      "metric": "reduccion_max_pct",
+      "context": "Cuánto más lento sube la temperatura MÁXIMA de verano bajo bosque sin perturbar que a cielo abierto, 1984-2023; no vale para la media ni la mínima",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "41%",
+        "our_calculation": "41,0%",
+        "discrepancy_pct": 0,
+        "reason": "mismo valor"
+      }
+    },
+    {
+      "value": 0.51,
+      "unit": "°C por década",
+      "metric": "tend_max_aire_libre",
+      "context": "Ritmo de calentamiento de la máxima de verano a cielo abierto",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "0,51",
+        "our_calculation": "0,506",
+        "discrepancy_pct": 0.8,
+        "reason": "redondeo"
+      }
+    },
+    {
+      "value": 0.3,
+      "unit": "°C por década",
+      "metric": "tend_max_sotobosque",
+      "context": "Ritmo de calentamiento de la máxima de verano bajo bosque sin perturbar",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "0,30",
+        "our_calculation": "0,299",
+        "discrepancy_pct": 0.3,
+        "reason": "redondeo"
+      }
+    },
+    {
+      "value": 34,
+      "unit": "por ciento",
+      "metric": "exceso_min_pct",
+      "context": "Cuánto MÁS RÁPIDO sube la mínima bajo los árboles (0,64 contra 0,48 °C por década)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 2.7,
+      "unit": "por ciento",
+      "metric": "reduccion_media_pct",
+      "context": "Diferencia de ritmo en la media del día; p = 0,066, no significativa",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 76.9,
+      "unit": "por ciento de los puntos",
+      "metric": "pct_pixeles_max_mas_lento",
+      "context": "Puntos de bosque sin perturbar donde la máxima sube más lento bajo los árboles (n = 5.342)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.53,
+      "unit": "°C",
+      "metric": "salto_perturbacion_max",
+      "context": "Salto medio de la máxima bajo los árboles entre el escenario sin y con perturbación (modelado; mediana 1,12 °C)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 3,
+      "unit": "décadas",
+      "metric": "decadas_equivalentes",
+      "context": "Salto medio expresado en décadas de calentamiento a cielo abierto; con la mediana son 2,2",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "3 décadas",
+        "our_calculation": "3,0 décadas",
+        "discrepancy_pct": 0,
+        "reason": "con la media; la mediana da 2,2"
+      }
+    },
+    {
+      "value": 11,
+      "unit": "por ciento de la variación",
+      "metric": "r2_modelo_perturbados",
+      "context": "Lo que explica el modelo de la máxima en la validación independiente con bosques perturbados",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 4373,
+      "unit": "series",
+      "metric": "n_series_medidas",
+      "context": "Series de temperatura de verano medidas dentro de bosques europeos",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "4373",
+        "our_calculation": "4373",
+        "discrepancy_pct": 0,
+        "reason": "mismo valor"
+      }
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "show",
+      "tier": "T1",
+      "cam_attenuator": "\"los datos muestran\", con el apellido \"según la reconstrucción\": observacional y modelado, sin verbos causales"
+    },
+    {
+      "abstract_verb": "reconstructed",
+      "tier": "T1",
+      "cam_attenuator": "\"reconstruyeron\": no decir \"midieron durante cuatro décadas\""
+    },
+    {
+      "abstract_verb": "can",
+      "tier": "T2",
+      "cam_attenuator": "\"puede borrar\" el desacople: no \"lo borra siempre\" (sube la máxima en el 77,9 % de los eventos)"
+    },
+    {
+      "abstract_verb": "highlight",
+      "tier": "T2",
+      "cam_attenuator": "\"los autores subrayan que\""
+    }
+  ],
+  "narrative_hooks": [
+    "Las tardes de verano se calientan un 41 % más lento bajo un bosque sin perturbar, pero la temperatura mínima sube un 34 % más rápido ahí adentro",
+    "Cuando el bosque se abre, el salto medio de la máxima equivale a unas 3 décadas de calentamiento, según el modelo",
+    "El freno se nota en el bosque boreal (−0,31 °C por década) y casi desaparece en el mediterráneo (−0,08)"
+  ],
+  "limitations": [
+    "El 41 % es de la temperatura MÁXIMA de verano: en la media la diferencia es de 2,7 % (no significativa) y en la mínima se invierte. No decir «el bosque se calienta un 41 % más lento» a secas",
+    "Las curvas 1984-2023 son una reconstrucción con modelo, entrenado sobre todo con mediciones de 2007 a 2022; un revisor objetó que falta validación temporal",
+    "Los escenarios con y sin perturbación son ambos modelados; en bosques perturbados el modelo explica solo el 11 % de la variación de la máxima",
+    "Estudio observacional: compara dentro y fuera, no manipula bosques; sin verbos causales",
+    "El bosque no siempre es más fresco: en los primeros 10 veranos de la reconstrucción la máxima de adentro sale 0,24 °C por encima",
+    "Los puntos vecinos se parecen entre sí: el valor p por punto dice poco, usar tamaño del efecto",
+    "Paper con paywall: se leyeron abstract, suplementario, revisión por pares y datos, no el cuerpo"
+  ],
+  "suggested_word_range": {
+    "min": 190,
+    "max": 250,
+    "reason": "4 claims yes, 10 números clave"
+  },
+  "texto_completo_leido": false,
+  "angulo": "",
+  "corto_previo_publicado": "",
+  "eslabones": [],
+  "notebook_slug": "2026-12-22-bosques-frenan-calentamiento-sotobosque",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-12-22-bosques-frenan-calentamiento-sotobosque/notebook.html",
+  "generated_at": "2026-12-23T12:17:30-05:00"
+}

@@ -4,6 +4,11 @@ chapters:
 - file: categorias/ecologia
   title: "Ecología"
   sections:
+  - file: papers/2026-12-22-bosques-frenan-calentamiento-sotobosque/README
+    title: "Bosques que frenan el calentamiento"
+    sections:
+    - file: papers/2026-12-22-bosques-frenan-calentamiento-sotobosque/notebook
+      title: Notebook
   - file: papers/2026-12-11-renovables-sin-danar-naturaleza-queensland/README
     title: "Renovables sin dañar la naturaleza"
     sections:

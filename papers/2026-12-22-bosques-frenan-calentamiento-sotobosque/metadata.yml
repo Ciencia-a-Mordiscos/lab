@@ -1,0 +1,48 @@
+titulo: "¿Se calienta igual el aire bajo los árboles?"
+titulo_corto: "Bosques que frenan el calentamiento"
+card_descripcion: |
+  Bajo bosques europeos sin perturbar, la máxima de verano sube 0,30 °C por década, contra 0,51 a cielo
+  abierto: un 41 % más lento entre 1984 y 2023. Si el bosque se abre, el salto medio equivale a unas 3 décadas
+  de calentamiento. ⚠️ El 41 % es solo de la máxima: en la media del día la diferencia es de 2,7 % y la mínima
+  sube un 34 % más rápido bajo los árboles. ⚠️ Es una reconstrucción con modelo, no 40 años de termómetros.
+fecha: 2026-12-22
+categoria: ecologia
+tags: [bosques, microclima, cambio-climatico, sotobosque, europa, deforestacion]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1038/s41558-026-02824-5"
+    titulo: "Undisturbed forest canopies slow understory warming by more than one-third across Europe"
+    journal: Nature Climate Change
+    autores: "Haesen et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "tendencia_anual.csv"
+    descripcion: "Media de verano por año, bioma y variable, dentro y fuera del bosque, 1984-2023 (480 filas)"
+    fuente: "Zenodo 18390903 (agregado por El Lab)"
+  - nombre: "pendientes_por_pixel.csv"
+    descripcion: "Tendencia en °C por década de 5.342 puntos sin perturbar, para máxima, media y mínima (16.026 filas)"
+    fuente: "Zenodo 18390903 (agregado por El Lab)"
+  - nombre: "perturbaciones.csv"
+    descripcion: "7.861 sitios perturbados: diferencia dentro - fuera con y sin perturbación, ambas modeladas"
+    fuente: "Zenodo 18390903 (agregado por El Lab)"
+  - nombre: "area_perturbada.csv"
+    descripcion: "Superficie perturbada por año y tipo, 1986-2020 (105 filas)"
+    fuente: "Zenodo 18390903 (agregado por El Lab)"
+  - nombre: "offsets_medidos.csv"
+    descripcion: "Diferencia dentro - fuera medida en 4.373 series, para máxima, media y mínima (13.119 filas)"
+    fuente: "Zenodo 18390903 (agregado por El Lab)"
+  - nombre: "mapa_histograma.csv"
+    descripcion: "Histograma de la diferencia de ritmo en 2.119.879 píxeles del mapa europeo (180 filas)"
+    fuente: "Zenodo 18390903 (agregado por El Lab)"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "tendencias reconstruidas por aprendizaje automático y diferencias dentro - fuera medidas (offsets_medidos.csv)"
+  falta: null
+  corto_id: null
+  corto_video: null

@@ -14,6 +14,17 @@ Aquí sí. Cada notebook toma un paper de Nature, Science o revistas similares, 
 
 <!-- LAB-INDEX:START — generado por lab-reindex.py; no editar a mano -->
 
+### ¿Se calienta igual el aire bajo los árboles?
+
+**Ecología** · *Nature Climate Change* · Bajo bosques europeos sin perturbar, la máxima de verano sube 0,30 °C por década, contra 0,51 a cielo
+abierto: un 41 % más lento entre 1984 y 2023. Si el bosque se abre, el salto medio equivale a unas 3 décadas
+de calentamiento. ⚠️ El 41 % es solo de la máxima: en la media del día la diferencia es de 2,7 % y la mínima
+sube un 34 % más rápido bajo los árboles. ⚠️ Es una reconstrucción con modelo, no 40 años de termómetros.
+
+[Ver notebook](papers/2026-12-22-bosques-frenan-calentamiento-sotobosque/notebook) · [Leer más](papers/2026-12-22-bosques-frenan-calentamiento-sotobosque/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-22-bosques-frenan-calentamiento-sotobosque/notebook.ipynb)
+
+---
+
 ### ¿Se puede hacer plástico con el CO₂ del aire?
 
 **Química** · *Science* · Una mezcla de aminas y guanidinas atrapa CO₂ y se vuelve plástico en 10 segundos a 1 atm y 25 °C,
