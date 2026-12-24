@@ -1,5 +1,17 @@
 # Tecnología
 
+## ¿Cuántas citas de la ciencia apuntan a artículos que no existen?
+
+*Nature* · Más de 100.000 citas a artículos que no existen, solo en 2025 y en cuatro repositorios científicos. En arXiv,
+las referencias que nadie encuentra pasaron de 0,16 % a 0,45 %, y el exceso es mayor donde el resumen parece
+escrito con IA (2,07 puntos porcentuales contra 0,06). ⚠️ Es una estimación: calcula cuántas citas sobran, no
+señala cuál es falsa, y el 73 % viene de una muestra de PMC multiplicada por diez. ⚠️ Es una asociación, no
+prueba que la IA sea la causa.
+
+[Ver notebook](../papers/2026-12-23-citas-inventadas-ia-ciencia/notebook) · [Leer más](../papers/2026-12-23-citas-inventadas-ia-ciencia/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-23-citas-inventadas-ia-ciencia/notebook.ipynb)
+
+---
+
 ## ¿Aguantan las celdas solares tándem el día a día de un auto?
 
 *Nature* · Una celda tándem de perovskita sobre silicio pasó 1.622 horas a 85 °C y 85 % de humedad, 1,47 veces

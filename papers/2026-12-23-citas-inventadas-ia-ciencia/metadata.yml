@@ -1,0 +1,70 @@
+titulo: "¿Cuántas citas de la ciencia apuntan a artículos que no existen?"
+titulo_corto: "Citas inventadas en la ciencia"
+card_descripcion: |
+  Más de 100.000 citas a artículos que no existen, solo en 2025 y en cuatro repositorios científicos. En arXiv,
+  las referencias que nadie encuentra pasaron de 0,16 % a 0,45 %, y el exceso es mayor donde el resumen parece
+  escrito con IA (2,07 puntos porcentuales contra 0,06). ⚠️ Es una estimación: calcula cuántas citas sobran, no
+  señala cuál es falsa, y el 73 % viene de una muestra de PMC multiplicada por diez. ⚠️ Es una asociación, no
+  prueba que la IA sea la causa.
+fecha: 2026-12-23
+categoria: tecnologia
+tags: [inteligencia-artificial, citas, publicaciones-cientificas, alucinaciones, arxiv, preprints]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1038/s41586-026-11457-9"
+    titulo: "Large language model use distorts the scientific record with hallucinated citations"
+    journal: Nature
+    autores: "Zhao et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "tasa_mensual.csv"
+    descripcion: "Referencias sin verificar y exceso estimado por mes y repositorio, 2020-2025 (288 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "exceso_2025.csv"
+    descripcion: "Citas inventadas estimadas en 2025 por repositorio, con rango (4 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "uso_ia_por_paper.csv"
+    descripcion: "Exceso según el puntaje del detector de IA en el resumen, arXiv (10 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "subcampos_arxiv.csv"
+    descripcion: "Aumento del uso de IA y exceso en 148 subcampos de arXiv (148 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "autores_citados.csv"
+    descripcion: "Autores de citas inventadas y reales contra el grupo de comparación, arXiv (14 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "papers_por_fraccion.csv"
+    descripcion: "Cambio en la proporción de artículos según qué parte de su lista queda sin verificar (44 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "arxiv_moderacion.csv"
+    descripcion: "Citas inventadas estimadas por mes en envíos aceptados y rechazados por arXiv (24 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "autores_que_citan.csv"
+    descripcion: "Publicaciones previas de quienes citan, contra el control (8 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "campos.csv"
+    descripcion: "Exceso por repositorio y campo (28 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "equipo.csv"
+    descripcion: "Tasa según el tamaño del equipo (12 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "google_scholar_solo_cita.csv"
+    descripcion: "Entradas de Google Scholar que son solo cita, por trimestre (16 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "proporcion_inventada.csv"
+    descripcion: "Parte inventada estimada de las citas sin verificar, por trimestre (96 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+  - nombre: "revistas_por_impacto.csv"
+    descripcion: "Exceso por decil de impacto de la revista, PMC (10 filas)"
+    fuente: "Zenodo 24733016 (agregado por El Lab)"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "tasas mensuales de referencias sin verificar y excesos estimados por los autores (tasa_mensual.csv)"
+  falta: null
+  corto_id: null
+  corto_video: null

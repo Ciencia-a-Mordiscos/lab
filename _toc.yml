@@ -1186,6 +1186,11 @@ chapters:
 - file: categorias/tecnologia
   title: "Tecnología"
   sections:
+  - file: papers/2026-12-23-citas-inventadas-ia-ciencia/README
+    title: "Citas inventadas en la ciencia"
+    sections:
+    - file: papers/2026-12-23-citas-inventadas-ia-ciencia/notebook
+      title: Notebook
   - file: papers/2026-12-09-tandem-perovskita-silicio-autos/README
     title: "Celdas tándem en el techo de un auto"
     sections:

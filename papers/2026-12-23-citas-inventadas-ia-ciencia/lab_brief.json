@@ -1,0 +1,198 @@
+{
+  "version": "1.0",
+  "paper_id": 3326,
+  "doi": "10.1038/s41586-026-11457-9",
+  "paper_type": "observational",
+  "study_design": "observational",
+  "species": "n/a",
+  "verification_table": [
+    {
+      "claim": "En 2025 hubo más de 100.000 citas inventadas en los cuatro repositorios",
+      "supported": "partial",
+      "detail": "Es una estimación. Sumando el exceso mensual da 105.009 (rango 81.219 a 128.800, que no es un intervalo de confianza formal). El 73 % viene de PMC, donde la muestra del 10 % se multiplicó por diez",
+      "certainty_tier": "T2",
+      "abstract_verb": "estimate"
+    },
+    {
+      "claim": "La tasa de citas sin verificar subió en los cuatro repositorios frente a su nivel previo",
+      "supported": "yes",
+      "detail": "Entre 2,6 veces (PMC) y 9,9 veces (SSRN). En arXiv, d de Cohen = 4,6 entre meses (35 previos y 12 de 2025), Mann-Whitney p < 0,001; los meses no son independientes",
+      "certainty_tier": "T1",
+      "abstract_verb": "show",
+      "effect_size": {
+        "measure": "cohen_d",
+        "value": 4.6,
+        "interpretation": "grande; meses autocorrelacionados, descriptivo"
+      }
+    },
+    {
+      "claim": "Los artículos con más señales de IA en el resumen tienen más exceso de citas sin verificar",
+      "supported": "yes",
+      "detail": "De 0,06 a 2,07 puntos porcentuales entre el tramo más bajo (350.411 referencias) y el más alto (52.931). Asociación, solo en una muestra de arXiv",
+      "certainty_tier": "T1",
+      "abstract_verb": "show"
+    },
+    {
+      "claim": "Usar IA causa las citas inventadas",
+      "supported": "no",
+      "detail": "El estudio es observacional. La subida coincide con la adopción de estas herramientas, pero estos datos no prueban la causa",
+      "certainty_tier": "T2",
+      "abstract_verb": "suggest"
+    },
+    {
+      "claim": "Las citas inventadas favorecen a autores que ya eran muy citados",
+      "supported": "partial",
+      "detail": "En arXiv, +94 % de citas previas (IC 95 %: 63 a 129), pero las citas reales de los mismos artículos muestran casi lo mismo (+90 %). En publicaciones previas sí se separan: +55 % contra +13 %",
+      "certainty_tier": "T1",
+      "abstract_verb": "show"
+    },
+    {
+      "claim": "Las citas inventadas llevan más nombres masculinos",
+      "supported": "yes",
+      "detail": "En arXiv, +3,8 puntos porcentuales (IC 95 %: 1,7 a 5,9, n = 44.116). El género se infiere del nombre, no se pregunta",
+      "certainty_tier": "T1",
+      "abstract_verb": "show"
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 100000,
+      "unit": "citas inventadas (más de)",
+      "metric": "exceso_citas_2025_paper",
+      "context": "estimación del paper para 2025 en los cuatro repositorios",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 105009,
+      "unit": "citas inventadas estimadas",
+      "metric": "exceso_citas_2025_total",
+      "context": "suma del exceso mensual de los autores, PMC multiplicado por 10; rango 81.219 a 128.800, no es un IC formal",
+      "source": "fact_sheet",
+      "verified": true,
+      "cross_check": {
+        "paper_reported": "more than 100,000",
+        "our_calculation": "105.009",
+        "discrepancy_pct": 5.0,
+        "reason": "el paper da una cota redondeada; coincide"
+      }
+    },
+    {
+      "value": 0.45,
+      "unit": "por ciento",
+      "metric": "tasa_2025_pct",
+      "context": "referencias sin verificar en arXiv, promedio de 2025, contra 0,16 % antes de ChatGPT; en PMC 0,34 % contra 0,13 %",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 9.9,
+      "unit": "veces",
+      "metric": "razon_2025_vs_base",
+      "context": "SSRN contra su propio nivel previo; PMC 2,6; arXiv 2,7; bioRxiv 3,0. No comparar repositorios entre sí",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 2.07,
+      "unit": "puntos porcentuales",
+      "metric": "uso_ia_tramos",
+      "context": "exceso en arXiv en el tramo con más señales de IA en el resumen, contra 0,06 en el más bajo; asociación",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 60.5,
+      "unit": "por ciento",
+      "metric": "dispersion_por_paper",
+      "context": "parte del aumento en arXiv que son artículos con hasta un 10 % de su lista sin verificar",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 55,
+      "unit": "por ciento más",
+      "metric": "citados_publicaciones_pct",
+      "context": "publicaciones previas de los autores citados en las inventadas (arXiv)",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 3.8,
+      "unit": "puntos porcentuales",
+      "metric": "citados_masculino_pp",
+      "context": "más nombres masculinos en las citas inventadas (arXiv); en las reales de los mismos artículos 0,1",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 77.7,
+      "unit": "por ciento",
+      "metric": "arxiv_pasan_moderacion_pct",
+      "context": "citas inventadas estimadas de arXiv en 2025 que venían en envíos aceptados por la moderación",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 46.3,
+      "unit": "por ciento",
+      "metric": "persistencia_preprint_a_revista_pct",
+      "context": "62 de 134 citas falsas confirmadas a mano en bioRxiv siguen en la versión publicada; IC 95 % 38,0 a 54,7",
+      "source": "fact_sheet",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "show",
+      "tier": "T1",
+      "cam_attenuator": "\"los datos muestran\" (observacional: sin verbos causales)"
+    },
+    {
+      "abstract_verb": "corresponding to an estimate of",
+      "tier": "T2",
+      "cam_attenuator": "\"se estima que\"; nunca un conteo exacto"
+    },
+    {
+      "abstract_verb": "potentially reinforcing",
+      "tier": "T3",
+      "cam_attenuator": "\"podría reforzar\""
+    },
+    {
+      "abstract_verb": "suggesting",
+      "tier": "T2",
+      "cam_attenuator": "\"los datos sugieren\""
+    },
+    {
+      "abstract_verb": "reveal how ... can persist",
+      "tier": "T2",
+      "cam_attenuator": "\"muestran que pueden persistir\""
+    }
+  ],
+  "narrative_hooks": [
+    "Más de 100.000 citas a artículos que no existen, solo en 2025 (estimación, cuatro repositorios)",
+    "Una cita inventada suele llevar el nombre de una persona real, y en promedio favorece a quien ya había publicado mucho",
+    "De 134 citas falsas confirmadas a mano en preprints de bioRxiv, 62 llegaron a la versión publicada en revista"
+  ],
+  "limitations": [
+    "Es una estimación poblacional: calcula cuántas citas sobran, no señala cuál es falsa",
+    "Observacional: la subida coincide con la adopción de la IA, no prueba causa",
+    "El 73 % del total viene de PMC, una muestra del 10 % multiplicada por diez",
+    "Solo detecta títulos que no existen; una cita real mal usada queda fuera",
+    "Supone que los errores normales de bibliografía siguieron igual después de 2022",
+    "Los datos de autores citados y de uso de IA son solo de arXiv",
+    "Trabajamos con tablas agregadas de los autores, no con las referencias originales; el cuerpo del paper está tras paywall"
+  ],
+  "suggested_word_range": {
+    "min": 190,
+    "max": 250,
+    "reason": "3 claims verificados, 10 números clave"
+  },
+  "notebook_slug": "2026-12-23-citas-inventadas-ia-ciencia",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-12-23-citas-inventadas-ia-ciencia/notebook.html",
+  "generated_at": "2026-12-24T17:14:18+00:00",
+  "texto_completo_leido": false,
+  "angulo": "",
+  "corto_previo_publicado": "",
+  "eslabones": []
+}

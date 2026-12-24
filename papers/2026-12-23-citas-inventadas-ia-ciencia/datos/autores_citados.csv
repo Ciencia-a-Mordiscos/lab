@@ -1,0 +1,15 @@
+comparacion,medida,diferencia,ic_bajo,ic_alto,n
+referencias inventadas,autor identificado (pp),-8.839,-11.271,-6.408,89427
+reales en los mismos papers,autor identificado (pp),-0.637,-2.916,1.642,106984
+referencias inventadas,publicaciones previas (%),55.4,44.413,67.223,69607
+referencias inventadas,citas previas (%),93.531,63.47,129.119,69607
+reales en los mismos papers,publicaciones previas (%),12.622,5.08,20.704,87118
+reales en los mismos papers,citas previas (%),89.575,58.489,126.759,87118
+referencias inventadas,nombre masculino (pp),3.787,1.683,5.89,44116
+reales en los mismos papers,nombre masculino (pp),0.079,-1.661,1.82,57418
+referencias inventadas,autores por referencia,-1.547,-1.82,-1.275,19065
+reales en los mismos papers,autores por referencia,-0.31,-0.614,-0.007,20596
+referencias inventadas,último autor con más citas que el primero (pp),-7.58,-12.289,-2.87,10731
+referencias inventadas,último autor con más artículos que el primero (pp),-10.515,-15.29,-5.74,10731
+reales en los mismos papers,último autor con más citas que el primero (pp),-4.328,-8.435,-0.221,13158
+reales en los mismos papers,último autor con más artículos que el primero (pp),-5.782,-9.929,-1.635,13158
