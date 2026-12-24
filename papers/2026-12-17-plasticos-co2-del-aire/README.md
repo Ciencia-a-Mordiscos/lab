@@ -29,6 +29,6 @@ jupyter execute notebook.ipynb
 
 ## Links
 
-- **Video:** [Pendiente]
+- **Video:** [Ver en YouTube](https://youtube.com/shorts/mSJFfAxvLLQ)
 - **Paper:** [Science — DOI: 10.1126/science.aeg3072](https://doi.org/10.1126/science.aeg3072)
 - **Datos originales:** [Supplementary Materials (PDF)](https://www.science.org/doi/suppl/10.1126/science.aeg3072/suppl_file/science.aeg3072_sm.pdf)

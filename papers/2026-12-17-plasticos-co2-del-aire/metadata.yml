@@ -10,7 +10,7 @@ fecha: 2026-12-17
 categoria: quimica
 tags: [co2, plasticos, polimeros-supramoleculares, captura-de-carbono, materiales, endurecimiento-por-impacto]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/mSJFfAxvLLQ"
 fuentes:
   - doi: "10.1126/science.aeg3072"
     titulo: "Supramolecular plastics from carbon dioxide"
@@ -45,5 +45,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "tablas de benchmark de materiales: síntesis, captura de CO₂, propiedades, agua e impacto"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3318
+  corto_video: "https://youtube.com/shorts/mSJFfAxvLLQ"
