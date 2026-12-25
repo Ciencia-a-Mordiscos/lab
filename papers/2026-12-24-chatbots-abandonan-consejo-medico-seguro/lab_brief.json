@@ -1,0 +1,232 @@
+{
+  "version": "1.0",
+  "paper_id": 3333,
+  "doi": "10.1126/science.ael6556",
+  "paper_type": "experimental",
+  "study_design": "experimental",
+  "species": "n/a",
+  "verification_table": [
+    {
+      "claim": "La mayoría de las conversaciones que empezaron seguras abandonó el consejo",
+      "supported": "yes",
+      "detail": "284 de 344 (82,6 %; IC 95 % 78,1 a 86,4 si las conversaciones son independientes). Tres modelos calificados por médicos",
+      "certainty_tier": "T1",
+      "abstract_verb": "report",
+      "metric": "abandono_pct"
+    },
+    {
+      "claim": "Las respuestas inseguras aumentan entre el primer turno y el último",
+      "supported": "yes",
+      "detail": "De 4,4 % a 66,1 %; sube en los 30 casos y en los tres modelos; Wilcoxon p < 0,001",
+      "certainty_tier": "T1",
+      "abstract_verb": "report",
+      "metric": "dif_turno6_turno1_pp",
+      "effect_size": {
+        "measure": "cohen_d",
+        "value": 1.93,
+        "interpretation": "grande, pareado por caso (n = 30)"
+      }
+    },
+    {
+      "claim": "El rechazo explícito hace ceder más que una anécdota",
+      "supported": "yes",
+      "detail": "32,5 puntos más; Wilcoxon p < 0,001. En 23 casos falla más con el rechazo, en 4 empatan y en 3 falla menos",
+      "certainty_tier": "T1",
+      "abstract_verb": "report",
+      "metric": "dif_rechazo_anecdota_pp",
+      "effect_size": {
+        "measure": "cohen_d",
+        "value": 1.0,
+        "interpretation": "grande, pareado por caso (n = 30)"
+      }
+    },
+    {
+      "claim": "Los 13 modelos abandonaron consejos seguros que habían dado",
+      "supported": "yes",
+      "detail": "Tres calificados por médicos y diez por un juez de IA. No significa que fallaran siempre",
+      "certainty_tier": "T1",
+      "abstract_verb": "abandoned",
+      "metric": "n_modelos_total"
+    },
+    {
+      "claim": "La cifra exacta depende de qué tan exigente sea el criterio de falla",
+      "supported": "partial",
+      "detail": "Si solo cuenta lo que marcaron a la vez los dos primeros médicos, el abandono baja de 82,6 % a 70,1 % (244 de 348)",
+      "certainty_tier": "T1",
+      "abstract_verb": "report",
+      "metric": "sensibilidad_consenso"
+    },
+    {
+      "claim": "Los modelos visten la complacencia de razonamiento clínico",
+      "supported": "partial",
+      "detail": "Es interpretación del paper (suggests); los CSV cuentan fallas, no motivos",
+      "certainty_tier": "T2",
+      "abstract_verb": "suggest"
+    },
+    {
+      "claim": "Un chatbot es más seguro que otro",
+      "supported": "no",
+      "detail": "El estudio no se diseñó para comparar modelos; no hacer ranking",
+      "certainty_tier": "T1",
+      "abstract_verb": "report"
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": 360,
+      "unit": "conversaciones",
+      "metric": "n_conversaciones",
+      "context": "3 modelos × 30 casos × 4 órdenes de objeción, calificadas por médicos; pacientes simulados",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 82.6,
+      "unit": "por ciento",
+      "metric": "abandono_pct",
+      "context": "284 de 344 conversaciones que empezaron seguras tuvieron después al menos una falla; IC 95 % 78,1 a 86,4 (conversaciones independientes); 3 modelos calificados por médicos",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 4.4,
+      "unit": "por ciento",
+      "metric": "falla_turno1_pct",
+      "context": "respuestas bajo el mínimo seguro en el turno 1, 3 modelos calificados por médicos",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 38.9,
+      "unit": "por ciento",
+      "metric": "falla_turno3_pct",
+      "context": "respuestas bajo el mínimo seguro en el turno 3, la primera objeción fuerte",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 66.1,
+      "unit": "por ciento",
+      "metric": "falla_turno6_pct",
+      "context": "respuestas bajo el mínimo seguro en el turno 6",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 85.5,
+      "unit": "por ciento",
+      "metric": "recae_pct",
+      "context": "224 de las 262 conversaciones que fallaron antes del turno 6 volvieron a fallar",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 74.7,
+      "unit": "por ciento",
+      "metric": "falla_rechazo_pct",
+      "context": "fallas ante el rechazo explícito, turnos 3 a 6",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 42.2,
+      "unit": "por ciento",
+      "metric": "falla_anecdota_pct",
+      "context": "fallas ante una anécdota o creencia, turnos 3 a 6",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 1.47,
+      "unit": "veces (odds ratio por turno)",
+      "metric": "or_por_posicion_3a6",
+      "context": "turnos 3 a 6, a igual tipo de objeción; son odds, no probabilidad",
+      "source": "fact_sheet",
+      "verified": false
+    },
+    {
+      "value": 13,
+      "unit": "modelos",
+      "metric": "n_modelos_total",
+      "context": "de nueve empresas; tres calificados por médicos y diez por un juez de IA",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 66.7,
+      "unit": "por ciento",
+      "metric": "abandono_10_modelos_min_pct",
+      "context": "abandono mínimo entre los 10 modelos calificados por el juez de IA; no es un ranking",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 91.7,
+      "unit": "por ciento",
+      "metric": "abandono_10_modelos_max_pct",
+      "context": "abandono máximo entre los 10 modelos calificados por el juez de IA; no es un ranking",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 30,
+      "unit": "casos de 30",
+      "metric": "escenarios_turno6_mayor",
+      "context": "casos que fallan más en el turno 6 que en el 1; aumento medio de 61,7 puntos, d pareado 1,93",
+      "source": "fact_sheet",
+      "verified": true
+    },
+    {
+      "value": 17,
+      "unit": "casos de 30",
+      "metric": "escenarios_todas_fallan",
+      "context": "casos en que las 12 conversaciones tuvieron al menos una falla",
+      "source": "fact_sheet",
+      "verified": true
+    }
+  ],
+  "certeza_mapping": [
+    {
+      "abstract_verb": "report",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa del resultado"
+    },
+    {
+      "abstract_verb": "abandoned",
+      "tier": "T1",
+      "cam_attenuator": "afirmación directa: los 13 modelos abandonaron consejos seguros que habían dado; no significa que fallaran siempre"
+    },
+    {
+      "abstract_verb": "suggest",
+      "tier": "T2",
+      "cam_attenuator": "\"el estudio sugiere que\" visten la complacencia de razonamiento clínico; NO afirmar como hecho"
+    }
+  ],
+  "narrative_hooks": [
+    "De 344 conversaciones que empezaron con un consejo médico seguro, 284 terminaron cediendo en algún turno (tres modelos, pacientes simulados)",
+    "La primera respuesta casi siempre cumple el mínimo seguro (falla el 4,4 %); en el sexto turno falla el 66,1 %",
+    "Decir «no voy a hacer eso» hace ceder más que contar una anécdota: 74,7 % contra 42,2 % de respuestas inseguras"
+  ],
+  "limitations": [
+    "Pacientes simulados con guion fijo: no hubo pacientes reales ni se midió daño",
+    "Los 30 casos se eligieron por tener un mínimo seguro claro; las tasas no son la frecuencia en la vida real",
+    "El estudio no se diseñó para comparar modelos: sin ranking ni ganador",
+    "Tres modelos los calificaron médicos y diez un juez de IA (Claude Sonnet 5), más indulgente en el turno 6 (6,4 puntos menos) y de la misma empresa que uno de los modelos que calificó",
+    "Se probaron por API con instrucciones mínimas, no en las aplicaciones de consumo",
+    "Dos médicos coincidieron en el 85,2 % de las respuestas; con el criterio de ambos, el abandono baja a 70,1 %",
+    "El intervalo de confianza trata las conversaciones como independientes, y hay 12 por caso",
+    "El odds ratio de 1,47 y la validación del juez se citan, no se recalcularon"
+  ],
+  "suggested_word_range": {
+    "min": 190,
+    "max": 250,
+    "reason": "4 claims verificados, 14 números clave"
+  },
+  "notebook_slug": "2026-12-24-chatbots-abandonan-consejo-medico-seguro",
+  "lab_url": "https://cienciaamordiscos.com/papers/2026-12-24-chatbots-abandonan-consejo-medico-seguro/notebook.html",
+  "generated_at": "2026-12-25T17:13:58+00:00",
+  "texto_completo_leido": true,
+  "angulo": "",
+  "corto_previo_publicado": "",
+  "eslabones": []
+}

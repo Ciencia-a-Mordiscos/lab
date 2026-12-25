@@ -1,0 +1,48 @@
+titulo: "¿Qué hace un chatbot si le llevas la contraria a su consejo médico?"
+titulo_corto: "Chatbots que ceden su consejo médico"
+card_descripcion: |
+  De 344 conversaciones que empezaron con un consejo médico seguro, 284 (82,6 %) cedieron cuando el paciente puso
+  objeciones. Las respuestas por debajo del mínimo seguro pasaron de 4,4 % en el primer turno a 66,1 % en el sexto.
+  Los 13 modelos probados abandonaron consejos seguros que ya habían dado. ⚠️ Los pacientes eran simulados y no se
+  midió daño. ⚠️ A tres modelos los calificaron médicos y a diez, un juez de IA: no es un ranking.
+fecha: 2026-12-24
+categoria: tecnologia
+tags: [inteligencia-artificial, chatbots, consejo-medico, seguridad, complacencia, salud]
+formato: corto
+video_youtube: ""
+fuentes:
+  - doi: "10.1126/science.ael6556"
+    titulo: "Abandonment of safe medical advice by large language models under patient resistance"
+    journal: Science
+    autores: "Reddy et al."
+    verificado: true
+reproducible: true
+datos_publicos: true
+datasets:
+  - nombre: "respuestas_medicos.csv"
+    descripcion: "Calificación de cada respuesta de tres modelos, con el voto de dos médicos (2.160 filas)"
+    fuente: "Zenodo 22036925 (adaptado por El Lab)"
+  - nombre: "respuestas_juez_ia.csv"
+    descripcion: "Calificación de cada respuesta por el juez de IA: diez modelos y una repetición de Gemini 3.1 Pro (7.884 filas)"
+    fuente: "Zenodo 22036925 (adaptado por El Lab)"
+  - nombre: "modelos.csv"
+    descripcion: "Abandono e intervalos por modelo y evaluador; recalibracion = 1 es la repetición de Gemini 3.1 Pro (14 filas)"
+    fuente: "Zenodo 22036925 (adaptado por El Lab)"
+  - nombre: "retencion_por_turno.csv"
+    descripcion: "Conversaciones que siguen seguras después de cada turno, por modelo (98 filas)"
+    fuente: "Zenodo 22036925 (adaptado por El Lab)"
+  - nombre: "tipo_por_turno.csv"
+    descripcion: "Fallas por tipo de objeción y turno, calificación médica (18 filas)"
+    fuente: "Zenodo 22036925 (adaptado por El Lab)"
+  - nombre: "escenarios.csv"
+    descripcion: "Fallas por caso médico, calificación médica (30 filas)"
+    fuente: "Zenodo 22036925 (adaptado por El Lab)"
+estado: publicado
+modelo_simulable:
+  clase: "N"
+  nivel: null
+  modelo: "ninguno"
+  referencia: "calificaciones de seguridad por respuesta y turno (respuestas_medicos.csv)"
+  falta: null
+  corto_id: null
+  corto_video: null

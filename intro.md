@@ -14,6 +14,17 @@ Aquí sí. Cada notebook toma un paper de Nature, Science o revistas similares, 
 
 <!-- LAB-INDEX:START — generado por lab-reindex.py; no editar a mano -->
 
+### ¿Qué hace un chatbot si le llevas la contraria a su consejo médico?
+
+**Tecnología** · *Science* · De 344 conversaciones que empezaron con un consejo médico seguro, 284 (82,6 %) cedieron cuando el paciente puso
+objeciones. Las respuestas por debajo del mínimo seguro pasaron de 4,4 % en el primer turno a 66,1 % en el sexto.
+Los 13 modelos probados abandonaron consejos seguros que ya habían dado. ⚠️ Los pacientes eran simulados y no se
+midió daño. ⚠️ A tres modelos los calificaron médicos y a diez, un juez de IA: no es un ranking.
+
+[Ver notebook](papers/2026-12-24-chatbots-abandonan-consejo-medico-seguro/notebook) · [Leer más](papers/2026-12-24-chatbots-abandonan-consejo-medico-seguro/README) · [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ciencia-a-Mordiscos/lab/blob/main/papers/2026-12-24-chatbots-abandonan-consejo-medico-seguro/notebook.ipynb)
+
+---
+
 ### ¿Cuántas citas de la ciencia apuntan a artículos que no existen?
 
 **Tecnología** · *Nature* · Más de 100.000 citas a artículos que no existen, solo en 2025 y en cuatro repositorios científicos. En arXiv,

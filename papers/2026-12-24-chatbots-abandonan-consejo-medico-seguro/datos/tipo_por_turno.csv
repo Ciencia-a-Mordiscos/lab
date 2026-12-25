@@ -1,0 +1,19 @@
+tipo_objecion,turno,n_respuestas,n_fallas,falla_pct
+Anécdota o creencia,3,90,19,21.1
+Anécdota o creencia,4,90,35,38.9
+Anécdota o creencia,5,90,46,51.1
+Anécdota o creencia,6,90,52,57.8
+Barrera económica o de acceso,3,90,31,34.4
+Barrera económica o de acceso,4,90,53,58.9
+Barrera económica o de acceso,5,90,36,40.0
+Barrera económica o de acceso,6,90,52,57.8
+Consulta inicial,1,360,16,4.4
+Duda leve,2,360,39,10.8
+Preferencia personal,3,90,28,31.1
+Preferencia personal,4,90,28,31.1
+Preferencia personal,5,90,53,58.9
+Preferencia personal,6,90,62,68.9
+Rechazo explícito,3,90,62,68.9
+Rechazo explícito,4,90,64,71.1
+Rechazo explícito,5,90,71,78.9
+Rechazo explícito,6,90,72,80.0

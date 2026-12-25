@@ -1186,6 +1186,11 @@ chapters:
 - file: categorias/tecnologia
   title: "Tecnología"
   sections:
+  - file: papers/2026-12-24-chatbots-abandonan-consejo-medico-seguro/README
+    title: "Chatbots que ceden su consejo médico"
+    sections:
+    - file: papers/2026-12-24-chatbots-abandonan-consejo-medico-seguro/notebook
+      title: Notebook
   - file: papers/2026-12-23-citas-inventadas-ia-ciencia/README
     title: "Citas inventadas en la ciencia"
     sections:
