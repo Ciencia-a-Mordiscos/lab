@@ -9,7 +9,7 @@ fecha: 2026-12-22
 categoria: ecologia
 tags: [bosques, microclima, cambio-climatico, sotobosque, europa, deforestacion]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/xAFaDfAKrEs"
 fuentes:
   - doi: "10.1038/s41558-026-02824-5"
     titulo: "Undisturbed forest canopies slow understory warming by more than one-third across Europe"
@@ -44,5 +44,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "tendencias reconstruidas por aprendizaje automático y diferencias dentro - fuera medidas (offsets_medidos.csv)"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3323
+  corto_video: "https://youtube.com/shorts/xAFaDfAKrEs"
