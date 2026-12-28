@@ -10,7 +10,7 @@ fecha: 2026-12-23
 categoria: tecnologia
 tags: [inteligencia-artificial, citas, publicaciones-cientificas, alucinaciones, arxiv, preprints]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/bMjV_-2zyiU"
 fuentes:
   - doi: "10.1038/s41586-026-11457-9"
     titulo: "Large language model use distorts the scientific record with hallucinated citations"
@@ -66,5 +66,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "tasas mensuales de referencias sin verificar y excesos estimados por los autores (tasa_mensual.csv)"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3326
+  corto_video: "https://youtube.com/shorts/bMjV_-2zyiU"

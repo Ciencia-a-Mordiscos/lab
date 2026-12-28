@@ -36,6 +36,6 @@ jupyter execute notebook.ipynb
 
 ## Links
 
-- **Video:** [Pendiente]
+- **Video:** [Ver en YouTube](https://youtube.com/shorts/bMjV_-2zyiU)
 - **Paper:** [Nature — DOI: 10.1038/s41586-026-11457-9](https://doi.org/10.1038/s41586-026-11457-9)
 - **Datos originales:** [Zenodo 24733016](https://zenodo.org/records/24733016) (CC BY 4.0)
