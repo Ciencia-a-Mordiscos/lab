@@ -31,6 +31,6 @@ El texto de las conversaciones queda por fuera porque contiene consejos médicos
 
 ## Links
 
-- **Video:** [Pendiente]
+- **Video:** [Ver en YouTube](https://youtube.com/shorts/E_JYo9lXZ18)
 - **Paper:** [Science — DOI: 10.1126/science.ael6556](https://doi.org/10.1126/science.ael6556)
 - **Datos originales:** [Zenodo 22036925](https://zenodo.org/records/22036925) (CC BY 4.0)

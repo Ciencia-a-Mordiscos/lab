@@ -9,7 +9,7 @@ fecha: 2026-12-24
 categoria: tecnologia
 tags: [inteligencia-artificial, chatbots, consejo-medico, seguridad, complacencia, salud]
 formato: corto
-video_youtube: ""
+video_youtube: "https://youtube.com/shorts/E_JYo9lXZ18"
 fuentes:
   - doi: "10.1126/science.ael6556"
     titulo: "Abandonment of safe medical advice by large language models under patient resistance"
@@ -44,5 +44,5 @@ modelo_simulable:
   modelo: "ninguno"
   referencia: "calificaciones de seguridad por respuesta y turno (respuestas_medicos.csv)"
   falta: null
-  corto_id: null
-  corto_video: null
+  corto_id: 3333
+  corto_video: "https://youtube.com/shorts/E_JYo9lXZ18"
